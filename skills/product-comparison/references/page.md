@@ -1,0 +1,118 @@
+# The page
+
+One folder per comparison in `datasets/comparethe`, with a `README.md`. DataHub shows it at `datahub.io/compare/<folder>`. The model to copy is [web-analytics/README.md](../../../web-analytics/README.md).
+
+## Frontmatter
+
+```yaml
+---
+title: "What is the best widget polisher for a small workshop?"
+description: "Tool A, Tool B, Tool C and five more compared on price, noise and upkeep for a workshop of up to five people. Our pick: Tool B. Prices checked 26 December 2026."
+date: 2026-12-26
+source: https://github.com/datasets/comparethe/tree/main/widget-polishers
+hero_image: assets/hero.jpg
+hero_image_alt: "What the picture shows, for someone who cannot see it"
+hero_image_credit: "Author, licence"
+hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
+---
+```
+
+- **title:** the question people type, or "A vs B vs C" for a head-to-head. Short. No "ultimate guide", no year unless the year is the point. Do not start the body with a `# heading`: DataHub prints the title.
+- **description:** up to about 200 characters. The names people search for, who it is for, the pick, the date checked. This is the text search engines and link previews show.
+- **date:** the day the facts were checked, not the day the page was first made.
+- **source:** the folder's address on GitHub.
+
+## Shape
+
+```markdown
+One or two sentences: what these tools are and who this page is for.
+
+## Our pick
+
+**[Name](https://maker.example)**, plan, price. One or two sentences of why, for the named reader.
+
+- **If you want it free:** …
+- **If you want open source / to self-host:** …
+- **If you are on Windows / a bigger team / …:** …
+
+What would change the pick, in a sentence.
+
+## What we compared on
+
+1. **Price** for [the reader's scale].
+2. **[Key criterion]** (the key one): what it means and why it matters here.
+3. …
+
+How we know: we compared these from the makers' pricing pages and documentation on [date]. We have not tested them. We take no money or links from any maker.
+
+## [Pick] vs [the famous default]
+
+| | Pick | Other |
+|---|---|---|
+| **Price, 5 people** | … | … |
+
+**Deciding factor: …** one or two sentences.
+
+## [Pick] vs [the next rival]
+
+…
+
+## All options
+
+✅ good · 🟡 OK · ❌ poor · ❓ not confirmed
+
+| Tool | Price | [Key criterion] | … | Platforms |
+|---|---|---|---|---|
+| **[Pick](https://…)** | ✅ $0 to 5 users; $12/user/mo Team | … | … | … |
+
+### Fine print
+
+- **Name:** plan details, limits, licence, anything that qualifies a cell, each with its link.
+
+## What we did not check
+
+- …
+
+## Checked 26 Dec 2026
+
+Sources: [Maker A pricing](https://…), [Maker A docs](https://…), … one link per maker page used.
+```
+
+Notes on the shape:
+
+- The pick comes before anything else a reader has to scroll past. A reader who stops after "Our pick" should leave with an answer.
+- A head-to-head heading is a search phrase ("Cursor vs Windsurf"). Two or three of them; each ends on a deciding factor.
+- In the big table every cell is a mark plus a few words, never a mark alone. Bold the pick's row. Sort by how well each fits the reader, best first.
+- A cell holds the fact; the fine print holds the qualifications. Keep rows to one line where possible.
+- Old pages often carry screenshots of the makers' sites. Drop them: they date fast and are not ours. The old text stays in git history.
+- Link to another comparison with its full address: `https://datahub.io/compare/<folder>`.
+
+## What breaks a page
+
+Pages are compiled as MDX.
+
+- A bare `<` in text ("&lt;10 users"): write `&lt;`, or reword ("under 10").
+- Curly braces `{ }` in text: reword or put them in backticks.
+- `<style>` blocks and `style="…"` attributes: do not use them.
+- A `# heading` at the top: duplicates the title.
+- Bare `<img>` tags without a closing slash: use Markdown images.
+
+After a push, `scripts/check-live.py <folder>` reports a page error, a wrong title or a broken link.
+
+## Hero image
+
+A picture at the top right gives the page some life and becomes its link-preview picture. (The fields are read by DataHub once datahub-next #1070 is live; before that they are ignored, so adding them does no harm.)
+
+- **What:** a good photograph or drawing of the thing or the activity (a film camera for screen recorders, a telephone switchboard for workflow automation), not a logo, a screenshot or a product shot of one of the options. It should not favour any option.
+- **Where:** [Wikimedia Commons](https://commons.wikimedia.org) first; also museum and library open collections (the Met, Rijksmuseum, Library of Congress, Smithsonian Open Access), NASA, and Unsplash-style sites only where the licence is clearly stated on the image's page.
+- **Licence:** public domain or CC0 first. CC BY or CC BY-SA is allowed with the credit. Nothing "non-commercial", "no derivatives", "all rights reserved" or unclear. Read the licence on the image's own page; do not trust a search result.
+- **File:** save as `assets/hero.jpg` in the folder, about 1280 pixels wide, under 300 KB, landscape (it is cropped to 3:2). A still photo or drawing, not an SVG or an animation.
+- **Credit:** `hero_image_credit` is "Author, licence" (plus the year or place if it helps); `hero_image_credit_url` is the image's own page. `hero_image_alt` says what the picture shows.
+
+To fetch from Commons, ask its API for a 1280-pixel version and identify yourself as `DataHub (datahub.io)` only:
+
+```bash
+curl -s -A "DataHub (datahub.io)" "https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME.jpg&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json"
+```
+
+The answer gives `thumburl` (download that), and `LicenseShortName`, `Artist` and `UsageTerms` for the credit.

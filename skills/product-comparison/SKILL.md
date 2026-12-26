@@ -1,0 +1,51 @@
+---
+name: product-comparison
+description: Writing or refreshing a public product comparison page for datahub.io/compare (the datasets/comparethe repo) — "best X", "X vs Y", "alternatives to X" for readers in general, with one clear pick, a table of every option, dated prices and sources, then an independent check against the makers' own pages. Use when asked to write, remake, refresh or fact-check a comparison page. Not for one person's own buying decision in chat (use tool-evaluation).
+license: CC0-1.0
+metadata:
+  status: draft
+  builds-on: https://github.com/rufuspollock/skills/tree/main/skills/tool-evaluation
+---
+
+# Product comparison
+
+Turn a topic ("screen recorders") into a page a stranger can act on and check: who it is for, one pick, why, every option in one table, each price with a date and a link to the maker's page. A list of names, or a feature table with no pick, is not a comparison.
+
+The method is `tool-evaluation` (job stories, 3 to 5 criteria, a pick and a backup, prices from the maker's page) changed for a public page: the reader is a kind of person, not one person; the result is a file in a repo; a second agent checks it before it goes live. Read `tool-evaluation` too if it is installed; this skill stands without it.
+
+## Steps
+
+1. **Name the reader and the need.** One sentence: "for a small team that wants to send short screen-and-camera videos to colleagues". Choose the need most people searching this category have; if the old page had a clear need, keep it. Write 1 to 3 job stories for yourself ("When…, I want…, so I can…"). Hard limits (platform, budget, team size) go in that sentence.
+2. **Name the category as people search it** ("AI code editor", "Zapier alternatives"). Search that phrase and "best", "vs" and "alternatives" forms to see which names and questions come up. The title and the head-to-head headings use those words.
+3. **List candidates widely, then cut.** 6 to 10 in the table, the 2 to 4 that matter most compared head to head. Include the well-known default, the cheapest or free one, and the open-source one where they exist. One line on any famous name left out. Drop products that have shut down or been folded into another; say so if readers will look for them.
+4. **Set 3 to 5 criteria from the job stories,** and mark one as the key criterion. Price is always one, stated for the reader's scale ("5 people, monthly billing"). Generic rows (features, support, integrations) are a sign the reader is not yet clear.
+5. **Collect the facts from the maker's own pages:** pricing page, docs, changelog, licence file, app store listing. For each fact keep the link. Compare one named plan per product, the cheapest that meets the need. Never write a price or feature from memory: open the page today. If the maker's page will not load or does not say, write "not shown" or "not confirmed" in the cell. Independent reviews may inform what to look at; they are not the source for a fact.
+6. **Decide.** One pick for the named reader, with the reason in a sentence. Then up to three "if you…" alternatives (free, open source, a different platform, a bigger team). Say what would change the pick. If two are close, say so and say what separates them.
+7. **Write the page** to the shape in [references/page.md](references/page.md): pick first, criteria, head-to-heads, one table of every option, fine print, checked date and sources. 600 to 1,500 words before the fine print.
+8. **Choose a hero image** (public domain or CC0 preferred, CC BY allowed, always credited). How: [references/page.md](references/page.md#hero-image).
+9. **Get it checked by a fresh agent** that has the page and not your notes, using [references/check.md](references/check.md). It opens the maker's page for every price and claim. Fix what it finds; cut or mark "not confirmed" what cannot be confirmed. Nothing is published unchecked.
+10. **Publish:** commit to a branch, merge to `main` only once checked, then run `scripts/check-live.py <folder>` a few minutes later. A new folder also needs a row in `items.csv` and `scripts/publish.sh <folder>`.
+
+## Rules
+
+- **Say how we know.** We compare from published information and say so on the page. Never write or imply that we installed, used, tested or timed anything. First-hand notes already on an old page may be kept as a dated quote ("A note from the earlier version of this page, January 2025: …"); never add new ones.
+- **Every price has a plan name, a currency, a billing period and the date checked.** The date goes in the `Checked` heading and the frontmatter `date`. Annual and monthly prices are not mixed in one column.
+- **Every fact that decides something links to the maker's page** it came from, in the cell or in the fine print.
+- **No affiliate links, no tracking parameters** (`?ref=`, `?utm_…`, `?via=`). Link to the plain address. We take nothing from the makers, and the page says so.
+- **Write as "we", plainly.** Lead with the answer. Round numbers as people say them. No hype words ("powerful", "robust", "seamless", "game-changing"), no maker's slogans. They/them for people.
+- **Say what was not checked,** in one short list near the end.
+- **Do not change a folder's name** (old addresses redirect to it) and do not rewrite the four pages Rufus worked himself (electric car guide, Web Analytics, E-book Readers, ChatGPT Atlas) beyond clear faults.
+
+## Refreshing a page
+
+Prices go stale in months. To refresh: run step 9's check on the live page, fix what changed, update `date` and the `Checked` heading, and note anything that changed the pick at the top ("Updated March 2027: …").
+
+## Common mistakes
+
+- A table and no pick, or a pick with no named reader.
+- Prices from memory or from a review site; prices with no date; a "from $X" that is the annual rate shown as monthly.
+- "We tested", "in our experience", "feels fast": claims nobody can check and we did not earn.
+- Twelve criteria, so nothing stands out; or criteria copied from the makers' feature grids.
+- Leaving out the famous default, so the reader cannot place the pick.
+- Skipping the second agent because the page "looks right".
+- A bare `<` or `{` in the text, which breaks the page (see the page reference).
