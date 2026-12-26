@@ -49,5 +49,7 @@ Prices go stale in months. Run step 9's check on the live page, fix what changed
 - "We tested", "in our experience", "feels fast": claims we did not earn.
 - A pick whose stated reason another row also meets.
 - Leaving out the famous default, so the reader cannot place the pick.
+- One pick for a reader on two platforms when a different product wins on one of them: name both in the pick line and the description.
+- Cutting for length and losing a caveat a claim still leans on: why the pick beats its nearest rival, why a product was left out, an unpriced rival that might undercut "cheapest". After a heavy cut, send the page back to its checker.
 - A ❓ where the maker does say, somewhere other than the pricing page.
-- Skipping the second agent because the page "looks right". On the first four pages the check found one to six faults each, and each time one of them changed the argument for the pick.
+- Skipping the second agent because the page "looks right". On the first six pages the check found one to six faults each, and on most of them one changed the argument for the pick.
