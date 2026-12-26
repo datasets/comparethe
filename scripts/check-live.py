@@ -84,6 +84,23 @@ def check(page):
     return url, h1s[0] if h1s else "", len(links), problems
 
 
+def front_page(slugs):
+    """Each item's title and description should show on the publication's front page."""
+    status, body = fetch(f"{SITE}/compare")
+    if status != 200:
+        return [f"HTTP {status}"]
+    shown = html.unescape(re.sub(r"<script\b.*?</script>", "", body, flags=re.S))
+    problems = []
+    for slug in slugs:
+        head = (ROOT / slug / "README.md").read_text().split("\n---", 1)[0]
+        for key in ("title", "description"):
+            m = re.search(rf"^{key}: *(.+?) *$", head, re.M)
+            value = m.group(1).strip('"').replace('\\"', '"') if m else None
+            if not value or value not in shown:
+                problems.append(f"{slug}: {key} not shown ({value!r})")
+    return problems
+
+
 def main():
     want = set(sys.argv[1:])
     slugs = [r["slug"] for r in csv.DictReader(open(ROOT / "items.csv")) if not want or r["slug"] in want]
@@ -95,7 +112,12 @@ def main():
             print(f"{'BROKEN' if problems else 'ok    '} {url}  [{h1}]  {n} same-site links and files", flush=True)
             for p in problems:
                 print("         -", p)
-    print(f"\n{len(slugs)} items, {len(pages)} pages, {bad} with problems")
+    problems = front_page(slugs)
+    bad += bool(problems)
+    print(f"{'BROKEN' if problems else 'ok    '} {SITE}/compare  [front page]")
+    for p in problems:
+        print("         -", p)
+    print(f"\n{len(slugs)} items, {len(pages)} pages and the front page, {bad} with problems")
     return bool(bad)
 
 
