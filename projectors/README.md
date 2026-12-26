@@ -1,72 +1,89 @@
 ---
-title: "Projectors"
-description: "Projectors for home cinema and outdoors, compared on price, lumens and quality."
-date: 2025-08-20
+title: "4K home projectors under $1,500: prices and specs compared"
+description: "Our pick for a first living-room projector with Netflix built in: JMGO N1S 4K, $768 from its maker. Epson, Nebula and ViewSonic compared on price, brightness, light source and sound. Makers' US prices checked 26 December 2026."
+date: 2026-12-26
 created: 2025-08-20
-updated: 2025-08-20
+source: https://github.com/datasets/comparethe/tree/main/projectors
+hero_image: assets/hero.jpg
+hero_image_alt: "A desert scene projected on a large screen in a dark room, with a sofa in the corner"
+hero_image_credit: "Derek Jensen (Tysto), 2006, public domain"
+hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Projection-screen-home2.jpg"
 ---
 
-Projectors for home cinema and outdoors.
+A home projector throws a picture far bigger than a TV's onto a wall or screen. This page is for someone buying their first one for films and TV in a living room, who wants 4K, wants Netflix and other streaming apps built in so no extra box is needed, and has under $1,500 to spend.
 
-<img width="3573" height="1180" alt="projectors-price-vs-quality-frontier" src="https://github.com/user-attachments/assets/3f61370e-738f-4f65-9309-f8ba453c6172" />
+*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
-*Partly re-checked on 26 December 2026 by an AI agent against the makers' own pages. Corrected from those pages: the BenQ X3100i has an LED light source with no lamp to replace; the Xiaomi L1 Pro is 400 ISO lumens and runs Google TV; the Hisense C2 Ultra is 3,000 ANSI lumens; the Anker Mars 3 Air's battery lasts up to 2.5 hours; the LG CineBeam Q has no battery. Not re-done: the prices (they are August 2025 shop prices in euros, and no maker's page showed us a euro price), the scores and the rankings, which were set on the old figures. The JMGO N1 Ultra, XGIMI H2 and Wemax Vogue Pro were no longer on their makers' home pages; Epson's own price for the LS12000 is £4,199.99 in the UK, far above the figure here. Seven makers' shops refused the check, so their rows are unconfirmed. Treat this page as a 2025 snapshot.*
+## Our pick
 
-## 📋 Overall Projector List
+**[JMGO N1S 4K](https://global.jmgo.com/pages/product-comparison)**, $768 from JMGO's own store on the day we looked (shown beside a struck-through $1,077). It has Google TV with Netflix built in, an RGB laser light source and a brightness figure of 1,700 "ISO Lumens". It was the cheapest projector here, $132 under the next with streaming built in, the Epson Lifestudio Flex Plus, which Epson rates at 1,000 lumens to the ISO 21118 standard. JMGO does not name the standard behind its figure, so treat "brighter than the Epson" as likely, not certain. What it does not give you: more than a 10 W speaker (the Nebula has two of 15 W) or more than a 12-month warranty (Epson gives two years). We compared published figures, not picture quality.
 
-with Lumens, Quality Score & Notes
+- **If your room is bright by day:** the [Epson Home Cinema 2350](https://epson.com/For-Home/Projectors/Streaming-Entertainment/Home-Cinema-2350-4K-PRO-UHD-3-Chip-3LCD-Smart-Streaming-Projector/p/V11HA73020), $1,299.99 until 27 December and $1,499.99 after, is rated at 2,800 lumens (ISO rated) and comes with Android TV. It uses a lamp, a part you replace.
+- **If you want better sound from the box itself:** the [Nebula Cosmos 4K SE](https://www.soundcore.com/products/d2342-cosmos-4k-se-projector), $1,099.99 with the maker's coupon until 3 January and $1,299.99 without, has two 15 W speakers.
+- **If you already own a streaming stick:** the [ViewSonic PX701-4K](https://www.viewsonic.com/us/px701-4k-4k-uhd-projector-with-3200-lumens-240hz-4-2ms-for-home-theater-and-gaming.html), $979.99, is rated at 3,200 ANSI lumens, with a lamp and no streaming system named.
 
-| Model                         | Category        | Price (€) | Lumens (ANSI) | Description                                                   | Quality Score | Notes / Potential Issues                                      |
-| ----------------------------- | --------------- | --------- | ------------- | ------------------------------------------------------------- | ------------- | ------------------------------------------------------------- |
-| MAGCUBIC Mini Projector       | Ultra budget    | 65        | 250           | Very compact, 180° rotation, portable, casual/light use only. | 4             | Very dim, low-resolution, weak sound.                         |
-| Xiaomi Smart Projector L1 Pro | Budget smart    | 329       | 400 (ISO)     | Compact, Google TV, best in dark rooms.               | 6.5           | Low brightness, limited sound and color.                      |
-| Dangbei Neo                   | Budget gaming   | 490       | 540           | Low input lag (\~30 ms), quiet, compact.                      | 7             | Modest brightness, average contrast.                          |
-| Optoma HD146X / HD28B         | Budget quality  | 525       | 3600          | Full HD, bright, reliable entry-level home cinema.            | 7.5           | No lens shift, fan noise, average colors.                     |
-| XGIMI H2                      | Mid-range       | 800       | 1350          | Bright, solid audio, versatile.                               | 8             | Older model, limited software updates, average black levels.  |
-| Anker Nebula Mars 3 Air       | Portable        | 550       | 400           | Rugged, battery-powered, Google TV.                           | 7             | Low brightness, muted colors, noticeable input lag (\~44 ms). |
-| Wemax Vogue Pro               | Smart cube      | 600       | 1600          | 1080p LED, auto-focus, Dolby speakers.                        | 7.5           | Moderate brightness and contrast, no lens shift.              |
-| TOPTRO X9                     | Smart cube      | 600       | 1350          | 1080p, smart OS, Wi-Fi 6, auto alignment, Dolby audio.        | 8             | Spec reliability questionable, LCD burn risk, no lens shift.  |
-| BenQ X3100i                   | Mid / Gaming    | 1050      | 3300          | 4K pixel-shift, Android TV, very low latency.                 | 9             | Bulky, not native 4K. LED light source, no lamp to replace. |
-| JMGO N1 Ultra                 | High mid-range  | 950       | 2200          | 4K RGB laser, excellent colors.                               | 8.5           | Motion handling issues, Android UI less polished.             |
-| LG CineBeam Q                 | Portable 4K     | 1000      | 500           | Stylish, 4K, great color.                                     | 8             | Very low brightness for price.                                |
-| Hisense PL2 (UST)             | Premium UST     | 1950      | 2100          | Laser UST, vivid image, built-in OS.                          | 8.5           | Limited OS, weaker contrast than some rivals.                 |
-| Hisense C2 Ultra (Laser 4K)   | Premium         | 2150      | 3000          | 4K laser, Dolby Vision, high-refresh gaming mode (4K at 60 Hz). | 9             | High cost, needs clean screen, not native 4K.                 |
-| Epson LS12000                 | High-end cinema | 2500      | 2700          | Superb 4K HDR, bright, cinematic quality.                     | 9.5           | Very large, expensive, lacks built-in smart OS.               |
+What would change the pick: these are sale prices, and they move. Without the offers, the Epson Flex Plus ($999.99) is $77 under the JMGO's struck-through price ($1,077), with stereo speakers and a longer warranty; if you find them level, the choice is JMGO's higher brightness figure against Epson's sound and warranty.
 
----
+## What we compared on
 
-## 🎬 Home Cinema Ranking (No Gaming)
+1. **Price:** what the maker's own US store charged on 26 December 2026, with its regular or struck-through price beside it. We rank on the day's price, because that is what a buyer pays; offers end, and the dates are given where the maker states them.
+2. **Streaming built in** (the key one): a smart TV system with Netflix inside the projector, so a first-time buyer needs nothing else but a wall.
+3. **Brightness,** in the unit the maker gives. A living room is rarely dark. ANSI lumens and ISO lumens are different measuring standards, so we compare figures only where the unit is the same.
+4. **Light source:** the Epson Flex Plus's LED source is rated at 20,000 hours; a lamp is a part you replace, and ViewSonic rates its at 6,000 hours in normal use.
+5. **Speakers,** for a room with no sound system.
 
-| Rank | Model                         | Price (€) | Lumens (ANSI) | Description                                                             | Cinema Score |
-| ---- | ----------------------------- | --------- | ------------- | ----------------------------------------------------------------------- | ------------ |
-| 1    | Epson LS12000                 | 2500      | 2700          | Superb 4K HDR laser projector, reference-level home cinema.             | 9.5          |
-| 2    | JMGO N1 Ultra                 | 950       | 2200          | 4K RGB laser, excellent colors, cinematic emphasis.                     | 9            |
-| 3    | Hisense PL2 (UST)             | 1950      | 2100          | Ultra short-throw laser, vivid colors, strong for living rooms.         | 8.5          |
-| 4    | Hisense C2 Ultra (Laser 4K)   | 2150      | 3000          | 4K RGB laser, Dolby Vision, strong HDR but gaming edge irrelevant here. | 8.5          |
-| 5    | Optoma HD146X / HD28B         | 525       | 3600          | Full HD, very bright, reliable entry model.                             | 8            |
-| 6    | Wemax Vogue Pro               | 600       | 1600          | Smart 1080p cube, Dolby speakers, compact.                              | 7.5          |
-| 7    | XGIMI H2                      | 800       | 1350          | Bright, versatile, decent sound, but aging.                             | 7.5          |
-| 8    | TOPTRO X9                     | 600       | 1350          | 1080p, Dolby audio, strong features; reliability unproven.              | 7.5          |
-| 9    | LG CineBeam Q                 | 1000      | 500           | Portable 4K cube, excellent colors, but dim.                            | 7            |
-| 10   | Xiaomi Smart Projector L1 Pro | 329       | 400 (ISO)     | Budget smart projector, works only in dark rooms.                | 6.5          |
-| 11   | MAGCUBIC Mini Projector       | 65        | 250           | Ultra budget, casual only.                                              | 4            |
+## JMGO N1S 4K vs Nebula Cosmos 4K SE
 
----
+| | JMGO N1S 4K | Nebula Cosmos 4K SE |
+|---|---|---|
+| **Price on the day** | $768 | $1,099.99 with coupon |
+| **Brightness** | 1,700 ISO lumens | 1,800 ANSI lumens |
+| **Light source** | RGB laser | Laser plus LED |
+| **Speakers** | 10 W | 2 x 15 W, Dolby Audio |
 
-## 🌌 Outdoor / Portable Projectors
+**Deciding factor: price.** Both have Google TV with Netflix. Their brightness figures are in different units, so neither can be called brighter. The JMGO cost $332 less on the day. Take the Nebula if the projector's own speakers are all the sound you will have.
 
-| Rank | Model                   | Price (€) | Lumens (ANSI) | Description                                                                | Portability Score |
-| ---- | ----------------------- | --------- | ------------- | -------------------------------------------------------------------------- | ----------------- |
-| 1    | Anker Nebula Mars 3 Air | 550       | 400           | 1080p, Google TV, rugged, built-in battery (up to 2.5 hours in Eco mode), ideal for backyard use. | 8                 |
-| 2    | Wemax Vogue Pro         | 600       | 1600          | Good brightness + Dolby audio, compact cube; requires power outlet.        | 7.5               |
-| 3    | TOPTRO X9               | 600       | 1350          | 1080p, Wi-Fi 6, Dolby audio, auto focus/keystone; needs mains power.       | 7.5               |
-| 4    | LG CineBeam Q           | 1000      | 500           | Portable 4K cube, stylish, strong colors, brightness limited; no built-in battery. | 7                 |
-| 5    | XGIMI H2                | 800       | 1350          | Portable, decent brightness and audio, aging software.                     | 7                 |
-| 6    | MAGCUBIC Mini Projector | 65        | 250           | Tiny, very portable, only usable in dark conditions.                       | 5                 |
+## JMGO N1S 4K vs Epson Home Cinema 2350
 
----
+| | JMGO N1S 4K | Epson Home Cinema 2350 |
+|---|---|---|
+| **Price on the day** | $768 | $1,299.99 |
+| **Brightness, ISO figures** | 1,700 lumens | 2,800 lumens |
+| **Light source** | RGB laser | Lamp |
+| **Warranty** | 12 months | 2 years; 90 days on the lamp |
 
-## Links
+**Deciding factor: how much daylight reaches your wall.** Epson's figure is about two thirds higher, if JMGO's "ISO Lumens" are measured the same way, for about $530 more and a lamp to replace one day. Both have Netflix and a 10 W speaker. For evening viewing with curtains drawn, we would keep the money.
 
-- https://www.projectorcentral.com/best-cheap-projectors.htm
-- https://www.thesmarthomehookup.com/100-500-budget-home-theater-projectors-tested-2025-edition
+## All options
+
+✅ meets the need · 🟡 does, with the limit named · ❌ does not · ❓ the maker does not say. Prices are what each maker's own US store charged for one projector on 26 December 2026, in US dollars, before tax, with the regular or struck-through price after it; a shop may charge less. Brightness and speakers are as the makers state them and carry no marks, because the units differ.
+
+| Projector | Maker's price on the day | Streaming built in | Brightness | Light source | Speakers |
+|---|---|---|---|---|---|
+| **[JMGO N1S 4K](https://global.jmgo.com/pages/product-comparison)** | ✅ $768; struck-through $1,077 | ✅ Google TV with Netflix | 1,700 ISO lumens | ✅ RGB laser | 10 W |
+| [Epson Lifestudio Flex Plus](https://epson.com/For-Home/Projectors/Streaming-Entertainment/Lifestudio-Flex-Plus-Projector-%E2%80%93-Silver-%E2%80%93-4K-PRO-UHD/p/V11HB76620) (pixel-shifted 4K) | ✅ $899.99 to 27 Dec; then $999.99 | ✅ Google TV with Netflix | 1,000 lumens, ISO rated | ✅ RGB LED, rated 20,000 hours | Stereo, Sound by Bose |
+| [Nebula Cosmos 4K SE](https://www.soundcore.com/products/d2342-cosmos-4k-se-projector) | ✅ $1,099.99 with coupon to 3 Jan; else $1,299.99 | ✅ Google TV with Netflix | 1,800 ANSI lumens | ✅ Laser plus LED | 2 x 15 W |
+| [Epson Home Cinema 2350](https://epson.com/For-Home/Projectors/Streaming-Entertainment/Home-Cinema-2350-4K-PRO-UHD-3-Chip-3LCD-Smart-Streaming-Projector/p/V11HA73020) (pixel-shifted 4K) | ✅ $1,299.99 to 27 Dec; then $1,499.99 | ✅ Android TV with Netflix | 2,800 lumens, ISO rated | 🟡 Lamp, replaceable | 10 W |
+| [ViewSonic PX701-4K](https://www.viewsonic.com/us/px701-4k-4k-uhd-projector-with-3200-lumens-240hz-4-2ms-for-home-theater-and-gaming.html) | ✅ $979.99 | ❓ None named | 3,200 ANSI lumens | 🟡 Lamp, rated 6,000 hours in normal mode | 10 W |
+
+Left out: Samsung's [The Freestyle+](https://www.samsung.com/us/projectors/all-projectors/) ($1,199.99) is Full HD, not 4K. BenQ's newer TK705i [launched at $1,799](https://www.benq.com/en-us/news/prj/tk705-series-4k-projectors-for-hom-entertainment.html), over the budget. BenQ's [GP520](https://www.benq.com/en-us/projector/home-projectors/gp520.html) (Google TV with Netflix, 2,600 ANSI lumens, two 12 W speakers) is marked as no longer available in BenQ's own store. [Optoma](https://www.optomausa.com/products/projectors/home-entertainment) and [Hisense](https://www.hisense.com/us/en/shop-laser-cinema) are not compared: we could read no price on their US pages. JMGO's N3 4K ($999 on the day) is its dearer model.
+
+### Fine print
+
+- **JMGO N1S 4K:** price and specifications are from JMGO's [comparison page](https://global.jmgo.com/pages/product-comparison) on its global store, which prices in US dollars; $1,077 is the struck-through figure beside $768, and JMGO does not call it a list price. JMGO sells the N1S 4K as a portable projector. JMGO's [home page](https://global.jmgo.com/) said "From $729" the same day, and gives the warranty as 12 months.
+- **Epson, both models:** "4K PRO-UHD" is Epson's name for a system that, in its own words, "shifts each pixel to produce an image on screen", not a panel with 4K's full pixel count. The offer prices are Epson's own, valid 20 to 27 December 2026, from its [home projector list](https://epson.com/For-Home/Projectors/c/h3). Epson's white brightness is "ISO Rated" (ISO 21118 on both Epson pages); JMGO writes "ISO Lumens". The 2350's page lists a replacement lamp among its accessories. The Flex Plus light source and life are from its [specification sheet](https://cdn.bfldr.com/MWSKON77/at/vfw7xxrcq7phgft9k7wfb3r4/70577R2_EF72_SPEC_FN.pdf).
+- **Nebula Cosmos 4K SE:** an Anker product, sold on its soundcore site. The page shows $1,299.99 with "$200 off"; its price data gives $1,099.99 with a coupon that ends on 3 January 2027.
+- **ViewSonic PX701-4K:** the lamp is rated 20,000 hours in "Dynamic Eco-Mode". Warranty is three years, one on the lamp.
+
+## What we did not check
+
+- Picture quality, contrast, noise and ease of set-up. Nobody saw any of these projectors, and the brightness figures are the makers' own.
+- XGIMI, LG and Dangbei, three well-known names: their US product pages could not be read on the day, so they are absent, not rejected. Nor could JMGO's own product page; its facts come from two other JMGO pages.
+- Shop prices, which change daily.
+- Rated life for the JMGO, Nebula and Epson 2350 light sources, the Nebula warranty terms, and which standard JMGO's "ISO Lumens" follow.
+- Whether BenQ still sells the GP520 through shops, and what Optoma and Hisense charge.
+- Whether the ViewSonic has any streaming system: its page names none and does not say it has none.
+
+## Checked 26 Dec 2026
+
+Every figure comes from the makers' own pages linked on this page, read on this date.
