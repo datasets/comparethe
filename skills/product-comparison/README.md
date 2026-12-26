@@ -17,6 +17,7 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 **What is in it:**
 
 - [SKILL.md](SKILL.md): the ten steps and the rules.
+- [references/facts.md](references/facts.md): how to read a maker's page, and what to do when it is blocked, silent, in another currency or contradicts itself.
 - [references/page.md](references/page.md): the frontmatter, the shape of a page, what breaks a page on DataHub, and how to choose and credit a hero image.
 - [references/check.md](references/check.md): the brief for the second agent, and what to do with its report.
 
