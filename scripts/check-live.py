@@ -89,6 +89,10 @@ def front_page(slugs):
     status, body = fetch(f"{SITE}/compare")
     if status != 200:
         return [f"HTTP {status}"]
+    page = 2
+    while f"/compare?page={page}\"" in body:  # the last page read links to the next one
+        body += fetch(f"{SITE}/compare?page={page}")[1]
+        page += 1
     shown = html.unescape(re.sub(r"<script\b.*?</script>", "", body, flags=re.S))
     problems = []
     for slug in slugs:
