@@ -1,5 +1,6 @@
 ---
 title: "Buy a Car"
+date: 2026-08-16
 ---
 
 The umbrella page for car-buying research on CompareThe — facts and figures over reviews and opinions, a real price-vs-quality frontier instead of "it depends on your needs." One project lives here so far; more can land here as they happen (other countries, other vehicle types, whatever comes up next).

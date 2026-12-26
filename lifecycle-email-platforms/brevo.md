@@ -1,5 +1,6 @@
 ---
 title: Brevo
+date: 2026-04-18
 website: https://www.brevo.com/
 category: email-marketing-automation
 quality: 3.5

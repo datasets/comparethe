@@ -1,5 +1,6 @@
 ---
 title: Loops
+date: 2026-04-18
 website: https://loops.so/
 category: lifecycle-email
 quality: 4.5

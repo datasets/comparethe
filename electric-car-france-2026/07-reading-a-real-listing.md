@@ -1,5 +1,6 @@
 ---
 title: "Reading a real listing: Model Y vs. Model 3, and is this actually a good deal?"
+date: 2026-08-11
 ---
 
 A real ad turned up on LeBonCoin near me in rural Dordogne while writing this — a good excuse to work through Model Y vs. Model 3 secondhand, and then actually price-check a live listing against the research so far.

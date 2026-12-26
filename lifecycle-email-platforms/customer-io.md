@@ -1,5 +1,6 @@
 ---
 title: Customer.io
+date: 2026-04-18
 website: https://customer.io/
 category: lifecycle-email
 quality: 5.0

@@ -1,5 +1,6 @@
 ---
 title: "Budget/family EV shortlist — full comparison table"
+date: 2026-08-16
 ---
 
 Everything from the budget/short-range track in one table: new and secondhand, price with and without incentive, safety, range, and rough running costs at 10,000km/year. Sorted by price, cheapest first.

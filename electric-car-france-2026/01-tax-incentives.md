@@ -1,5 +1,6 @@
 ---
 title: "Tax Incentives (France, 2026)"
+date: 2026-08-09
 ---
 
 **Bonus écologique** (main purchase subsidy)

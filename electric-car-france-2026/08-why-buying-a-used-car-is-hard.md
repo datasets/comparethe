@@ -1,5 +1,6 @@
 ---
 title: "Why it's hard to tell if a used car is a good deal"
+date: 2026-08-11
 ---
 
 **Stub — this is the seed of what might eventually become its own CompareThe piece, not specific to EVs.** For now it lives alongside the electric-car research since that's where the problem showed up.

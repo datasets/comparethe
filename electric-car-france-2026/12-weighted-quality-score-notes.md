@@ -1,5 +1,6 @@
 ---
 title: "Appendix: notes toward a real price/quality frontier"
+date: 2026-08-16
 ---
 
 Both efficient-frontier charts in this project ([03](https://datahub.io/compare/electric-car-france-2026/_r/-/03-price-range-sketch.html) for new cars, [06](https://datahub.io/compare/electric-car-france-2026/_r/-/06-secondhand-price-vs-mileage.html) for used) have **two axes wrong, not one**: the quality axis (currently WLTP range or mileage as a stand-in) and the price axis (currently sticker price, which is the wrong number to optimize against). Neither is solved here — these are design notes for the next pass, tracked as the top priority, not a computed result.

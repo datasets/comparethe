@@ -1,5 +1,6 @@
 ---
 title: "Secondhand Market Survey (France, 2026)"
+date: 2026-08-16
 ---
 
 First pass at real used-listing price ranges, not aggregate depreciation stats. Pulled from listing-aggregator summaries (La Centrale, AutoScout24, L'Argus Occasion, LeBonCoin, Le Parking) via search — not individually verified per-listing, so treat as ballpark for shortlisting. Same caveat as the other research files: mostly SEO/blog aggregation, not raw marketplace data pulls.

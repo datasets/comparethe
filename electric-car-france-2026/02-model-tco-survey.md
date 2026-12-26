@@ -1,5 +1,6 @@
 ---
 title: "Model & TCO Survey (France, 2026)"
+date: 2026-08-09
 ---
 
 Priority is TCO (depreciation + running costs), not sticker price, per steer: open budget, no segment preference, secondhand acceptable partly to sidestep new-car scratch-anxiety.

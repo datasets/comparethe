@@ -1,5 +1,6 @@
 ---
 title: Kit
+date: 2026-04-18
 website: https://kit.com/
 category: creator-email
 quality: 4.0

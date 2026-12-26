@@ -1,5 +1,6 @@
 ---
 title: Userlist
+date: 2026-04-18
 website: https://userlist.com/
 category: lifecycle-email
 quality: 4.0
