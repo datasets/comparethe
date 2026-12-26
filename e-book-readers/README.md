@@ -3,6 +3,7 @@ title: "E-book Readers (iOS)"
 description: "Which iOS e-book reader has Apple Books-level reading, can highlight and annotate, and gets those highlights out as Markdown, ideally straight into Obsidian? Compared on price and quality."
 date: 2026-08-25
 created: 2026-08-17
+source: https://github.com/datasets/comparethe/tree/main/e-book-readers
 ---
 
 Looking for something with **Apple Books-level reading UX**, that can **highlight and annotate**, and that gets those highlights **out as Markdown** — ideally straight into Obsidian. Free is great; paid is fine if it's worth it. This is not "best e-reader app" in general — it's specifically the price/quality trade-off for people who want their reading notes to become durable, portable notes, not stuck inside one app.
