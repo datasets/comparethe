@@ -48,4 +48,4 @@ Prices go stale in months. Run step 9's check on the live page, fix what changed
 - A pick whose stated reason another row also meets.
 - Leaving out the famous default, so the reader cannot place the pick.
 - A ❓ where the maker does say, somewhere other than the pricing page.
-- Skipping the second agent because the page "looks right". On the first three pages the check found three to six faults each, and each time one of them changed the argument for the pick.
+- Skipping the second agent because the page "looks right". On the first four pages the check found one to six faults each, and each time one of them changed the argument for the pick.
