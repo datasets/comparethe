@@ -1,38 +1,118 @@
 ---
-title: "What is the best AI Code Editor?"
-description: "Options for an AI code editor: Cursor, Windsurf, IDX (from Google), or Visual Studio Code or similar with a plugin."
-date: 2025-01-08
+title: "What is the best AI code editor?"
+description: "VS Code with GitHub Copilot, Cursor (now Grok Build), Windsurf (now Devin Desktop), Zed and five more compared for one developer. Our pick: VS Code with Copilot Pro, $10 a month. Checked 26 December 2026."
+date: 2026-12-26
+source: https://github.com/datasets/comparethe/tree/main/ai-code-editors
+hero_image: assets/hero.jpg
+hero_image_alt: "Two programmers in 1946 standing at the ENIAC computer, setting switches and cables on its panels"
+hero_image_credit: "Unidentified U.S. Army photographer, 1946, public domain"
+hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg"
 ---
 
-Options
+AI code editors are desktop editors with a model built in: it suggests code as you type, and an agent can read the project and change several files at once. This page is for a developer working alone or in a small team who wants one editor and one paid plan, at about $20 a month or less.
 
-- Cursor - https://cursor.com
-- Windsurf - https://codeium.com
-- IDX (from Google) - https://idx.dev
-- Use Visual Studio code or similar with a plugin (e.g. github copilot or just openai)
+Two of the best-known names have changed. Cursor's site now says "Cursor is now Grok Build", and Windsurf's site now leads to Devin Desktop, "the new name for Windsurf".
 
-## Cursor
+## Our pick
 
-![image](https://github.com/user-attachments/assets/75cfb5ef-d1d8-4d7d-bc6a-57d478b085ab)
+**[Visual Studio Code](https://code.visualstudio.com) with [GitHub Copilot Pro](https://github.com/features/copilot/plans)**, $10 per user a month. No plan here costs less for models from several labs (Anthropic, OpenAI, Google, xAI and others), and at that price it includes the most: unlimited completions and $15 of credits a month for chat and agents. The editor itself is free, and it also takes your own API key or a local model, so you are not tied to the plan.
 
-## Windsurf
+- **If you want it free:** stay in VS Code on Copilot Free: 2,000 completions a month and "limited chat and agent usage".
+- **If you want an open-source editor:** [Zed](https://zed.dev), under GPL-3.0-or-later. It is free with your own API keys, or $10 a month for Zed Pro with $5 of model use included.
+- **If you were a Cursor user:** [Grok Build](https://cursor.com) Premium, $30 a month, is the lowest plan that lets you use Claude, Gemini or GPT models, and those are charged on top.
 
-![image](https://github.com/user-attachments/assets/92571fdd-ff5c-467a-bc56-f2b3aac1ffe9)
+What would change the pick: if agents work for you most of the day, $15 of credits will not last the month. Then compare the $20 to $30 plans, and note that only Kiro and Trae say in numbers how much use theirs include.
 
-## IDX
+## What we compared on
 
-![image](https://github.com/user-attachments/assets/5f421557-1ccc-4ec8-9b24-79f31d32f67e)
+1. **Price** for one developer, monthly billing, in US dollars, before tax: the cheapest plan with both completions and an agent.
+2. **Model choice** (the key one): which labs' models the plan includes, and whether you can bring your own API key. The best coding model changes every few months, so a plan tied to one lab's models ties you to that lab.
+3. **Included use:** how much completion and agent use the price covers, and whether the maker states it as a number.
+4. **Open source and platforms:** whether the source is published, and whether it runs on macOS, Windows and Linux.
 
+How we know: we compared these from the makers' pricing pages, documentation and code repositories on 26 December 2026. We have not tested them, so nothing here says how good the suggestions or the agents are. We take no money or links from any maker.
 
-## Comments
+## VS Code with Copilot vs Cursor (now Grok Build)
 
-> After testing all paid AI code editor, I found Windsurf to be the best option, especially for my Ruby on Rails projects. Here's why: When I need to fix a bug, like an issue with the payment system, Windsurf automatically searches through the entire codebase to find not only the relevant file but also all related dependent files. In contrast, Cursor requires you to manually specify the exact files or folders you want to work with, making the process less efficient.
+| | VS Code with Copilot Pro | Grok Build |
+|---|---|---|
+| **Price, 1 developer** | $10 a month | Plus $8 a month; Premium $30 a month |
+| **Models included** | Models from Anthropic, OpenAI, Google, xAI and others; the top Claude Opus models need Pro+ at $39 | Grok and Composer models only |
+| **Other labs' models** | Included, drawn from the monthly credits | From Premium up, at API list price from prepaid credit; not on Plus |
+| **Your own API key** | Yes, in VS Code | Not on Plus |
+| **Included use** | Unlimited completions; $15 of credits a month | A weekly pool; Premium is "4x Plus"; no amount stated |
+| **Platforms** | macOS, Windows, Linux | macOS, Windows, Linux |
 
-## Inspiration from ...
+**Deciding factor: whose models you get for the price.** Grok Build's plans include its own models. Claude, Gemini and GPT start at $30 a month and are billed on top from the first use. Copilot Pro includes several labs' models for $10. If Grok's models are the ones you want, Plus at $8 is the cheapest paid plan on this page.
 
-- https://wip.co/posts/what-is-the-best-ai-code-editor-and-setup-kkk56q
+## VS Code with Copilot vs Windsurf (now Devin Desktop)
 
+| | VS Code with Copilot Pro | Devin Desktop |
+|---|---|---|
+| **Price, 1 developer** | $10 a month | Pro $20 a month |
+| **Free plan** | 2,000 completions a month, limited chat and agents | Unlimited Tab completions and inline edits, a "light quota" for agents |
+| **Models** | Anthropic, OpenAI, Google, xAI and others | Cognition's own SWE models, plus Anthropic, OpenAI and Google |
+| **Included use** | Unlimited completions; $15 of credits a month | Unlimited Tab completions; a quota that refreshes daily and weekly, amount not stated |
+| **Platforms** | macOS, Windows, Linux | macOS, Windows, Linux |
 
-## Relates to
+**Deciding factor: price, against free completions.** Devin Desktop costs twice as much and does not say how much agent use $20 buys. Its free plan is the more generous of the two for completions, with no monthly cap stated. On Pro, Cognition's SWE-2 models are listed as free to use.
 
-- [AI Website builders](https://datahub.io/compare/ai-website-builders)
+## VS Code with Copilot vs Zed
+
+| | VS Code with Copilot Pro | Zed Pro |
+|---|---|---|
+| **Price, 1 developer** | $10 a month | $10 a month |
+| **Free plan** | 2,000 completions a month, limited chat and agents | Personal, $0: the editor, with your own API keys or outside agents |
+| **Models** | Anthropic, OpenAI, Google, xAI and others | Anthropic, OpenAI and Google, or any model through your own key |
+| **Included use** | Unlimited completions; $15 of credits a month | Unlimited edit predictions; $5 of tokens a month, then list price plus 10% |
+| **Open source** | The source is MIT; Microsoft's own build has a product licence | GPL-3.0-or-later, with Apache-2.0 parts |
+
+**Deciding factor: $15 of use against a fully open editor.** At the same $10, Copilot Pro includes three times the dollar value of model use. Choose Zed if you want an editor whose whole source is published, or if you already pay a model maker and want to plug that key into a free editor.
+
+## All options
+
+✅ good · 🟡 OK · ❌ poor · ❓ not confirmed
+
+Prices are for one developer, billed monthly, in US dollars, checked 26 December 2026.
+
+| Tool | Price | Model choice | Included use | Open source | Platforms |
+|---|---|---|---|---|---|
+| **[VS Code with GitHub Copilot](https://github.com/features/copilot/plans)** | ✅ **Pro $10; Free $0** | ✅ **Anthropic, OpenAI, Google, xAI and others; own key or local model** | ✅ **Unlimited completions; $15 of credits** | 🟡 **Editor source MIT** | ✅ **macOS, Windows, Linux** |
+| [Zed](https://zed.dev/pricing) | ✅ Pro $10; Personal $0 | ✅ Anthropic, OpenAI, Google; own keys | 🟡 Unlimited edit predictions; $5 of tokens | ✅ GPL-3.0-or-later | ✅ macOS, Windows, Linux |
+| [Kiro](https://kiro.dev/pricing/) | 🟡 Pro $20; Free $0 | 🟡 Anthropic, OpenAI, xAI, Amazon, open-weight; no Google listed | ✅ 1,000 credits; Free has 50 | ❓ Not stated | ✅ macOS, Windows, Linux |
+| [Devin Desktop](https://devin.ai/desktop) (was Windsurf) | 🟡 Pro $20; Free $0 | ✅ Cognition, Anthropic, OpenAI, Google | 🟡 Unlimited Tab; agent quota not stated | ❓ Not stated | ✅ macOS, Windows, Linux |
+| [Google Antigravity](https://antigravity.google/pricing) | 🟡 Google AI Pro $19.99; Individual $0 | 🟡 Gemini; Claude on paid Pro only | 🟡 Quota refreshed every 5 hours, amount not stated | ❓ Not stated | ✅ macOS, Windows, Linux, Googlebook |
+| [Trae](https://www.trae.ai/pricing) | 🟡 Pro $20; Free $0 | ❓ "All models"; labs not named on the pricing page | ✅ $20 of use; unlimited autocomplete | ❓ Not stated | ✅ macOS, Windows, Linux |
+| [Grok Build](https://cursor.com) (was Cursor) | 🟡 Plus $8; Premium $30 | 🟡 Grok and Composer; other labs from Premium, charged on top | 🟡 Weekly pool, amount not stated | ❓ Not stated | ✅ macOS, Windows, Linux |
+| [Cline](https://github.com/cline/cline) | 🟡 $0 for the extension; model use is extra | ✅ Any provider, including local models | ❌ None; new Cline accounts closed | ✅ Apache 2.0 | 🟡 An extension for VS Code and JetBrains |
+| [JetBrains AI](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html) | ❓ AI Pro $10 or $20; AI Free $0 | ❓ Not confirmed | 🟡 AI Free: 3 credits per 30 days | ❓ Not stated | ❓ Inside JetBrains IDEs |
+
+Left out: Project IDX, on the earlier version of this page, became Firebase Studio, which now says it is "sunsetting" on 22 March 2027 and takes no new workspaces. Claude Code and Codex are agents that run in a terminal or inside these editors, not editors themselves.
+
+### Fine print
+
+- **VS Code with GitHub Copilot:** [Copilot plans](https://github.com/features/copilot/plans): Free $0 with "2,000 completions per month" and "Limited chat and agent usage"; Pro $10 per user a month with "Unlimited code completion and next edit suggestions" and "$15 monthly total credits" ($10 base plus $5 flex); Pro+ $39 adds "premium models including Opus"; Max $100. GitHub's documentation gives Pro's credits as 1,500 (1,000 base plus 500 flex). [VS Code](https://code.visualstudio.com/download) is free on Windows, macOS and Linux. Its [documentation](https://code.visualstudio.com/docs/copilot/overview) says you can use "your existing GitHub Copilot plan, a supported provider account, or an API key", or a local model. The [source](https://github.com/microsoft/vscode) is MIT; the download from Microsoft is under "a traditional Microsoft product license". Copilot also works in JetBrains IDEs, Visual Studio, Xcode, Neovim, Eclipse and Zed.
+- **Zed:** [Pricing](https://zed.dev/pricing): Personal $0 "forever", with your own API keys or outside agents; Pro $10 a month with unlimited edit predictions and $5 of tokens, then use is billed at list price plus 10%, with a spending cap you can set; Business $30 a seat. [Hosted models](https://zed.dev/docs/ai/models) come from Anthropic, OpenAI and Google. [Licence](https://github.com/zed-industries/zed): "primarily under GPL-3.0-or-later, with Apache-2.0 components where marked". [Downloads](https://zed.dev/download) for macOS (Apple Silicon), Windows and Linux.
+- **Kiro:** [Pricing](https://kiro.dev/pricing/): Free 50 credits a month; Pro $20 with 1,000 credits; Pro+ $40 with 2,000; more credits $0.04 each; unused credits do not roll over. A first upgrade to Pro comes with 500 trial credits. [Models](https://kiro.dev/docs/models/): the newest Claude and GPT models there are listed for Enterprise only. [Downloads](https://kiro.dev/downloads/) for macOS, Windows and Linux; use is under the AWS Customer Agreement.
+- **Devin Desktop:** [Pricing](https://devin.ai/pricing): Free $0 with a "Light quota to code with agents", unlimited inline edits and Tab completions; Pro $20 a month with "Increased quotas" and more use at API prices; Max $200; Teams $80 a month with shared credits for up to 100 members. The [product page](https://devin.ai/desktop) says "Devin Desktop is the new name for Windsurf" and names Cognition as the maker. [Models](https://docs.devin.ai/desktop/models): SWE-2 Flash, SWE-2 and SWE-2.1 are free on Pro, Max and Teams. [Platforms](https://docs.devin.ai/desktop/getting-started): macOS, Windows 10 and later, Linux.
+- **Google Antigravity:** [Pricing](https://antigravity.google/pricing): Individual $0 with a quota refreshed weekly and two Gemini models; Google AI Pro $19.99 a month with a larger quota refreshed every 5 hours, more Gemini models, and Claude models on paid, non-trial subscriptions; Google AI Ultra from $99.99. No quota is given as a number. The [IDE](https://antigravity.google/download) is a separate download from the Antigravity app.
+- **Trae:** [Pricing](https://www.trae.ai/pricing): Free $0, Auto mode only, 5,000 autocompletes a month; Pro $20 a month with all models, $20 of use and unlimited autocomplete; Pro+ $60; Ultra $200. Enterprise sales go through BytePlus. [Downloads](https://www.trae.ai/download) for macOS (Apple Silicon), Windows and Linux.
+- **Grok Build:** [Plans](https://docs.grok.com/x-subscription/pricing) are those of "The X Subscription", which covers Grok, Grok Build and X: Free $0; Plus $8 a month; Premium $30; Super $100; Ultra $200; tax not included. [What each includes](https://docs.grok.com/build/agents-window/models-and-pricing): Plus has Grok Build's own models and no "third-party models, or your own API keys"; Premium is "4x Plus" and adds third-party models at API list price from prepaid credit. Existing customers keep the old Cursor plans. The [download page](https://cursor.com/download) lists macOS, Windows and Linux.
+- **Cline:** an Apache 2.0 [extension](https://github.com/cline/cline) for VS Code, with a JetBrains plugin that is not open source, a terminal version and a desktop app. It works with Anthropic, OpenAI, Google, OpenRouter, Ollama and other providers. [Cline's site](https://cline.bot) says the team is joining Replit, new account sign-ups closed on 16 December 2026, and existing Cline credits run until 15 January 2027; the open-source project continues.
+- **JetBrains AI:** the [licensing page](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html) shows two tables that disagree: AI Pro at $10 or $20 and AI Ultimate at $30 or $60. AI Free has 3 credits per 30 days and is not available in the Community Editions of PyCharm and IntelliJ IDEA. The pricing page did not show its plans to us.
+
+## What we did not check
+
+- How good any of them is at writing code. We did not install or run any of them.
+- Grok Build's own pricing page (grok.com/pricing) and the announcement of the change from Cursor, which refused our request. Its prices here come from its documentation.
+- Whether Grok Build's Free and Plus plans include Tab completions.
+- JetBrains AI's current prices, and which models it offers.
+- Whether Devin Desktop, Kiro, Antigravity, Trae and Grok Build publish any source code. Their pages do not say.
+- Whether your own API key covers completions in VS Code, or only chat and agents.
+- Annual prices, team plans beyond the ones named, and prices outside the United States.
+
+See also: [AI website builders](https://datahub.io/compare/ai-website-builders).
+
+## Checked 26 Dec 2026
+
+Sources: [GitHub Copilot plans](https://github.com/features/copilot/plans), [GitHub Copilot plans, documentation](https://docs.github.com/en/copilot/get-started/plans), [VS Code AI overview](https://code.visualstudio.com/docs/copilot/overview), [VS Code language models](https://code.visualstudio.com/docs/copilot/customization/language-models), [VS Code download](https://code.visualstudio.com/download), [VS Code source](https://github.com/microsoft/vscode), [Zed pricing](https://zed.dev/pricing), [Zed models](https://zed.dev/docs/ai/models), [Zed download](https://zed.dev/download), [Zed source](https://github.com/zed-industries/zed), [Kiro pricing](https://kiro.dev/pricing/), [Kiro models](https://kiro.dev/docs/models/), [Kiro downloads](https://kiro.dev/downloads/), [Devin pricing](https://devin.ai/pricing), [Devin Desktop](https://devin.ai/desktop), [Devin Desktop models](https://docs.devin.ai/desktop/models), [Devin Desktop getting started](https://docs.devin.ai/desktop/getting-started), [Antigravity pricing](https://antigravity.google/pricing), [Antigravity download](https://antigravity.google/download), [Trae pricing](https://www.trae.ai/pricing), [Trae download](https://www.trae.ai/download), [Cursor home page](https://cursor.com/), [Cursor download](https://cursor.com/download), [The X Subscription pricing](https://docs.grok.com/x-subscription/pricing), [Grok Build models and pricing](https://docs.grok.com/build/agents-window/models-and-pricing), [Cline site](https://cline.bot/), [Cline pricing](https://cline.bot/pricing), [Cline source](https://github.com/cline/cline), [JetBrains AI licensing](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html), [Firebase Studio](https://firebase.studio/), [Project IDX](https://idx.dev/).

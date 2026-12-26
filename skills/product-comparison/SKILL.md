@@ -24,7 +24,7 @@ The method is `tool-evaluation` (job stories, 3 to 5 criteria, a pick and a back
 7. **Write the page** over the old one (it stays in git history; if the pick differs from the old page's, say so in a sentence under "Our pick") to the shape in [references/page.md](references/page.md): pick first, criteria, head-to-heads, one table of every option, fine print, checked date and sources. 600 to 1,500 words of prose, not counting tables and fine print.
 8. **Choose a hero image** (public domain or CC0 preferred, CC BY allowed, always credited). How: [references/page.md](references/page.md#hero-image).
 9. **Get it checked by a fresh agent** that has the page and not your notes, using [references/check.md](references/check.md). It opens the maker's page for every price and claim. Fix what it finds; cut or mark "not confirmed" what cannot be confirmed. Nothing is published unchecked.
-10. **Publish:** commit to a branch, merge to `main` only once checked, then run `scripts/check-live.py <folder>` a few minutes later. If the title or description changed, change them in `items.csv` and `index.md` too. A new folder also needs a row in `items.csv` and `scripts/publish.sh <folder>`.
+10. **Publish:** commit to a branch, merge to `main` only once checked, then run `scripts/check-live.py <folder>` a few minutes later. If the title or description changed, change them in `items.csv` too. A new folder also needs a row in `items.csv` and `scripts/publish.sh <folder>`.
 
 ## Rules
 
