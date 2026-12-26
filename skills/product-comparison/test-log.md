@@ -37,4 +37,17 @@ All six were cut from about 2,200 to 2,800 words to about 1,400 to 1,500 by an e
 
 Given only the live addresses and told to be a sceptical stranger from a search, with no makers' pages. It would act on five picks and not on four (screen recorders and social scheduling: near-ties presented as picks; AI code editors: the pick scored worse than a same-price rival on the criterion marked as key; AI website builders: the pick rested on one sentence its own fine print undercut). Across all nine: titles asked "what is the best" where the page could only answer "which is cheapest or least limited on paper"; the body narrated our fetching troubles ("showed us prices in yen", "refused our request"); the byline, "we" and "the earlier author" did not add up to an author; descriptions put the pick after the point where search results cut off; marks followed no stated rule. None of this was a factual error, and none was found by nine fact-checks. The skill now has rules for each and a second read as a step.
 
+## 26 December 2026: repairing the four picks the reader would not act on
+
+Each page went to a fresh writer with the skill as changed and the reader's words about that page, then back to its own checker.
+
+| Page | Before | After | What the re-check found |
+|---|---|---|---|
+| AI code editors | One pick (Copilot Pro) that lost to Zed on the key criterion | Two picks at $10 with what tips it: Copilot Pro for the most included use, Zed Pro for the top models | Ready; five small improvements |
+| AI website builders | Wix, on one sentence about its assistant | WordPress.com Personal, $9 a month, which the first version had not looked at though its AI builder is on every paid plan | Every new fact confirmed; "lowest price any of the seven states" overreached, and four marks broke the rule just stated |
+| Screen recorders | Cap, on an open-source reason that rested on an unchecked licence question | Cap as a close call with ScreenPal; the licence question settled from Cap's own licence file; the reason is now a column | Licence claims hold; about eight marks broke the stated rule |
+| Social scheduling | Postiz, tied by Mixpost and possibly undercut by an unpriced Zoho | Cheapest: Zoho Social, $10 a month billed yearly, its price found on Zoho's own comparison page; Postiz or Mixpost where full YouTube videos must be certain | The writer stated Zoho's full-video scheduling as fact; Zoho's plan comparison names only Shorts for that plan, so the pick was recast |
+
+What it showed: three of four first picks did not survive (one became two, two changed). A stated marking rule is broken at once unless someone checks each cell against it. And a repair is where a new unearned claim comes in: the checker caught one on two of the four.
+
 Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill; a physical product.
