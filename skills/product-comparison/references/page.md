@@ -85,7 +85,7 @@ Notes on the shape:
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Columns that only describe (platforms, what kind of thing it is) can be plain text. Bold the pick's row. Sort by how well each fits the reader, best first: the pick, then by the key criterion, then by price.
 - Say once above the table what the prices are ("one person, billed monthly, US dollars, before tax"). A bare "$" on a maker's page is taken as US dollars unless the page says otherwise.
 - A product sold only per person (no team plan) is priced as one plan each: multiply, and say so in the fine print.
-- First-hand notes kept from the old page go in their own short section, "Notes from the earlier version of this page", just before "What we did not check".
+- First-hand notes kept from the old page go in their own short section, "Notes from the earlier version of this page", just before "What we did not check", introduced as the earlier author's notes and not ours.
 - "See also" links to other comparisons go in one line just above the `Checked` heading.
 - A cell holds the fact; the fine print holds the qualifications. Keep rows to one line where possible.
 - Old pages often carry screenshots of the makers' sites. Drop them: they date fast and are not ours. The old text stays in git history.
