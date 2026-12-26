@@ -1,6 +1,6 @@
 ---
 title: "CRM for a small team: prices and limits compared"
-description: "Our pick for a team of five: Bigin by Zoho, $9 a user a month ($45 in all). HubSpot, Twenty, Attio, Salesforce and Capsule compared on price, plan limits and free plans. Prices checked 26 December 2026."
+description: "For a team of four or five: Bigin by Zoho, $9 a user a month, the cheapest we could price. For three or fewer, Attio or HubSpot free. Twenty, Salesforce and Capsule compared; Pipedrive unpriced. Checked 26 December 2026."
 created: 2025-03-22
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/crm
@@ -16,13 +16,13 @@ A CRM (customer relationship management tool) is a shared record of the people a
 
 ## Our pick
 
-**[Bigin by Zoho](https://www.bigin.com/pricing.html)**, Express plan, $9 a user a month billed monthly: $45 a month for five people. It is the lowest price we could read for a plan that connects Gmail or Outlook, and it is the regular price, not an introductory offer. It does not give you unlimited room: Express stops at 50,000 records (Bigin counts every contact, company, deal, activity and note as a record, so that is far fewer than 50,000 contacts; more are sold as an add-on), three team pipelines and ten custom fields per module. This is a pick on price and published limits only; nobody here has used it.
+**[Bigin by Zoho](https://www.bigin.com/pricing.html)**, Express plan, $9 a user a month billed monthly: $45 a month for five people. It is the lowest price we could read for a plan that connects Gmail or Outlook (Pipedrive, the best-known rival at this size, is unpriced here), and applies if you are four or five: smaller teams should look at the free plans below first. It is and it is the regular price, not an introductory offer. It does not give you unlimited room: Express stops at 50,000 records (Bigin counts every contact, company, deal, activity and note as a record, so that is far fewer than 50,000 contacts; more are sold as an add-on), three team pipelines and ten custom fields per module. This is a pick on price and published limits only; nobody here has used it.
 
 - **If you are one or two people:** [HubSpot's free CRM](https://www.hubspot.com/products/crm) covers two users and 1,000 contacts at no cost, with no end date, but without email sync, which starts at Starter. [Salesforce](https://www.salesforce.com/crm/free-crm/) also has a free plan for two users.
-- **If you want open source, or to run it yourself:** [Twenty](https://twenty.com/pricing). Hosted Pro is $9 a user a month on yearly billing with unlimited records; self-hosting the Pro features is free.
+- **If you want open source, or to run it yourself:** [Twenty](https://twenty.com/pricing). Hosted Pro is $9 a user a month on yearly billing, more month by month (the figure is not printed), with unlimited records; self-hosting the Pro features is free.
 - **If you are three or fewer and want more room for free:** [Attio](https://attio.com/pricing) Free has three seats and 50,000 records, though teammates see only the subject lines of each other's email.
 
-Two things would change the pick. If Pipedrive's price, which we could not read, is under $9 a user. Or if HubSpot's Starter offer ($10 a seat) matters more to you than its list price ($20): then the best-known name costs $5 a month more than Bigin for five people.
+What would change the pick: Pipedrive's price, which is not on this page, coming in under $9 a user. And if you would rather have the best-known name, HubSpot Starter costs $5 a month more than Bigin for five people while its offer lasts.
 
 If you are not yet sure you need a CRM, a shared spreadsheet is a fair place to start.
 
@@ -66,19 +66,19 @@ If you are not yet sure you need a CRM, a shared spreadsheet is a fair place to 
 | [Salesforce](https://www.salesforce.com/small-business/pricing/) | 🟡 $125 (Starter Suite, $25/user) | $25/user/mo shown for both | Not read | 2 users, no end date if you log in every 60 days | Hosted only |
 | [Capsule](https://capsulecrm.com/signup/) | ❌ $200 (Growth, $40/user) | $36/user/mo | 60,000 contacts, 5 pipelines | 2 users, 250 contacts | Hosted only |
 | [Attio](https://attio.com/pricing) | ❌ $226 (Plus: $50 with one seat, then $44 a seat) | $40, then $35 a seat | 250,000 records, 10 seats | 3 seats, 50,000 records | Hosted only |
-| [Pipedrive](https://www.pipedrive.com/en/pricing) | ❓ not shown to us | ❓ | ❓ | Not stated; 14-day trial | Hosted only |
+| [Pipedrive](https://www.pipedrive.com/en/pricing) | ❓ not read | ❓ | ❓ | Not stated; 14-day trial | Hosted only |
 
-Left out: [Freshsales](https://www.freshworks.com/crm/pricing/) (Growth, $9 a user a month billed yearly; its monthly rate would not undercut Bigin), Zoho CRM (Bigin's larger sibling, free for three users), monday CRM, Close, Copper and Folk were not compared.
+Left out: [Freshsales](https://www.freshworks.com/crm/pricing/) (Growth, $9 a user a month billed yearly; $11 billed monthly, so dearer than Bigin), Zoho CRM (Bigin's larger sibling, free for three users), monday CRM, Close, Copper and Folk were not compared.
 
 ### Fine print
 
-- **Bigin:** the page shows $9 with the billing switch on monthly and $7 on yearly; we read both from the page's own code. Express lists "Email & WhatsApp Business Integration" with Outlook, Gmail and Zoho Mail. Zoho adds local taxes in some countries.
+- **Bigin:** the page shows $9 with the billing switch on monthly and $7 on yearly. Express lists "Email & WhatsApp Business Integration" with Outlook, Gmail and Zoho Mail. Zoho adds local taxes in some countries.
 - **HubSpot:** the [Starter page](https://www.hubspot.com/products/crm/starter) gives $10 a seat "month-to-month" and $7 with a year paid up front, both for new customers only. It names email sync as something Starter adds to the free plan. The free limits are on the [free CRM page](https://www.hubspot.com/products/crm).
 - **Twenty:** our reading of the 25% saving is a monthly rate of about $12 a user ($60 for five) ❓. Self-hosting is "free" for Pro features, per the pricing page's questions; the server is yours to pay for and run. The code is mostly under the [AGPLv3 licence](https://github.com/twentyhq/twenty/blob/main/LICENSE), with some files under a commercial licence and some packages under MIT.
 - **Salesforce:** $25 is a "starting price", and "transaction fees apply". Gmail or Outlook integration is listed for Starter Suite.
 - **Capsule:** Starter is cheaper ($22 a user) but email sync with Outlook and Gmail is listed from Growth. We priced Growth.
 - **Attio:** Plus is $50 a month with one seat included; four more at $44 each makes $226. Free shares only email "subject lines and metadata" across the team; Plus shares full email.
-- **Pipedrive:** its pricing page refused our request, so nothing in its row is confirmed. Its home page offers a 14-day free trial.
+- **Pipedrive:** we could not read its pricing page, so nothing in its row is confirmed. Its home page offers a 14-day free trial.
 
 ## What we did not check
 
