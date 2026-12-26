@@ -11,4 +11,8 @@ Each folder is one comparison: a `README.md` plus the charts, images and data it
 - Pages are compiled as MDX: write a bare `<` as `&lt;`, avoid `<style>` blocks, and show an HTML chart with `<Iframe data={{ url: "chart.html" }} style={{ width: "100%", height: "900px" }} />`. Link to another comparison, or to a chart file, with its full `https://datahub.io/compare/...` address.
 - Folders not in `items.csv` are stubs waiting to be filled in.
 
+## Writing a comparison
+
+Use the [product-comparison](skills/product-comparison/README.md) skill: who the page is for, one pick, a table of every option, each price dated and linked to the maker's own page, then a second agent's check before it goes live. Install it with `npx skills add datasets/comparethe`, or point your agent at `skills/product-comparison/SKILL.md`. We compare from published information, say so, and take no affiliate links.
+
 Moved here from [comparethe/comparethe](https://github.com/comparethe/comparethe) (the comparethe.co site) in December 2026. Content is CC0.

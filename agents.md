@@ -1,5 +1,9 @@
 # Agent Notes
 
+## Writing or refreshing a comparison
+
+Follow the `product-comparison` skill: [`skills/product-comparison/SKILL.md`](./skills/product-comparison/SKILL.md). A push to `main` republishes a page within about a minute, so merge only work a second agent has checked. Do not rewrite the pages Rufus worked himself (electric car guide, Web Analytics, E-book Readers, ChatGPT Atlas) beyond clear faults.
+
 ## Lifecycle Email Platforms
 
 Primary category for this comparison:
