@@ -1,7 +1,7 @@
 ---
 title: "Digital Asset Management"
 description: "Tools and platforms for Digital Asset Management (DAM)."
-date: 2025-11-25
+date: 2026-12-26
 ---
 
 Tools and platforms for Digital Asset Management (DAM).
@@ -26,11 +26,13 @@ Comparison table of the digital asset management (DAM) options evaluated by **co
 | **Canva Pro**                       | ✅ Free for non-profits ([source](https://www.canva.com/canva-for-nonprofits/)) | ✅ Excellent, built-in templates            | ✅ Good; invite by email or link, decent control  | ✅ Excellent for images; limited video editing      | Strong candidate; already in use                        |
 | **GitHub (w/ LFS)**                 | ⚠️ Free but technical; LFS limited/quota                                       | ❌ Not built for asset creation             | ⚠️ Complicated for non-technical users           | ⚠️ Poor for large video/image handling             | Not ideal for this use case                             |
 | **Cloudflare R2 + custom frontend** | ✅ Very low cost; scales well                                                   | ⚠️ Uploading UX poor unless frontend built | ✅ Can be open/public URLs                        | ✅ Good for serving, but no native editing          | Useful for serving content, not managing it             |
-| **Figma**                           | ✅ Free for up to 3 users; Figma for Edu/Nonprofit plans available              | ✅ Excellent for design assets              | ⚠️ OK sharing, but not ideal for raw media repos | ❌ Poor for video; strong only for design files     | Great for collaborative design, not raw asset mgmt      |
+| **Figma**                           | ✅ Starter plan is free: a single team with one folder and 3 files, unlimited drafts; free for verified students and educators (no nonprofit plan found) | ✅ Excellent for design assets              | ⚠️ OK sharing, but not ideal for raw media repos | ❌ Poor for video; strong only for design files     | Great for collaborative design, not raw asset mgmt      |
 | **Brandfolder**                     | ❌ Expensive; pricing not transparent                                           | ⚠️ Limited creation tools                  | ✅ Excellent sharing, versioning, usage tracking  | ✅ Strong for DAM, incl. video/images               | Popular DAM tool; high-end features, not cost-effective |
 | **Bynder**                          | ❌ Expensive; enterprise-focused                                                | ⚠️ Focused on asset mgmt, not creation     | ✅ Granular permissions, good public sharing      | ✅ Strong DAM incl. versioning, video, usage rights | Overkill for your use case                              |
-| **Google Drive / Shared Drives**    | ✅ Free (esp. with nonprofit G Suite)                                           | ⚠️ Not built for creation                  | ✅ Easy link sharing and permissions              | ⚠️ Limited preview, no tagging/versioning          | Functional, but not a dedicated DAM                     |
-| **Notion**                          | ✅ Free for small teams, nonprofit plan available                               | ⚠️ Image/video editing limited             | ✅ Easy sharing, embed possible                   | ❌ Poor video/image DAM support                     | More for documentation; not ideal here                  |
+| **Google Drive / Shared Drives**    | ✅ Free with Google Workspace for Nonprofits ($0 user/month, up to 2,000 users) | ⚠️ Not built for creation                  | ✅ Easy link sharing and permissions              | ⚠️ Limited preview, no tagging/versioning          | Functional, but not a dedicated DAM                     |
+| **Notion**                          | ⚠️ Free plan is for individuals; Plus is $10 per seat / month for small teams; nonprofits get 50% off the Business Plan | ⚠️ Image/video editing limited             | ✅ Easy sharing, embed possible                   | ❌ Poor video/image DAM support                     | More for documentation; not ideal here                  |
+
+*Re-checked on 26 December 2026 by an AI agent against the makers' own pages: the Figma, Google and Notion rows above were corrected. Canva's site refused the check, so "free for non-profits", which the recommendation below rests on, is not confirmed as of that date. Cloudflare R2 storage rises from $0.015 to $0.0185 per GB-month for new subscriptions from 1 January 2027; downloads stay free. The rest of the page is as written in 2025.*
 
 ## 🏁 Recommendation
 
@@ -43,7 +45,7 @@ Comparison table of the digital asset management (DAM) options evaluated by **co
 
 **Supplement with:**
 
-* **Cloudflare R2 + simple static frontend** (e.g., built with Hugo or FlowerShow): for a **public-facing library or archive**, especially if you want to host lots of images/videos cheaply and make them openly browsable.
+* **Cloudflare R2 + simple static frontend** (e.g., built with Hugo or Flowershow; the people behind this page are involved in Flowershow): for a **public-facing library or archive**, especially if you want to host lots of images/videos cheaply and make them openly browsable.
 * Optionally link to folders in R2 from Canva or Notion.
 
 ## Raw
