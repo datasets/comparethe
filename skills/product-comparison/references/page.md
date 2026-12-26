@@ -17,8 +17,8 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
 ---
 ```
 
-- **title:** the question people type, or "A vs B vs C" for a head-to-head. Short. No "ultimate guide", no year unless the year is the point. Do not start the body with a `# heading`: DataHub prints the title.
-- **description:** about 200 characters, a little more if renamed products need both names. The names people search for, who it is for, the pick, the date checked. This is the text search engines and link previews show.
+- **title:** the question people type, or "A vs B vs C" for a head-to-head. Short: 60 characters at most. No "ultimate guide", no year unless the year is the point. Do not start the body with a `# heading`: DataHub prints the title.
+- **description:** about 200 characters, a little more if renamed products need both names. Search results cut at about 155, so put the pick and the reader first and the list of names after ("Our pick for a team of five: Tool B, $12 a user. Tool A, Tool C and five more compared…"). The names people search for, who it is for, the pick, the date checked. This is the text search engines and link previews show.
 - **date:** the day the facts were checked, not the day the page was first made. Keep an old page's `created` date; drop `updated`.
 - **source:** the folder's address on GitHub.
 
@@ -86,7 +86,8 @@ Notes on the shape:
 - Say once above the table what the prices are ("one person, billed monthly, US dollars, before tax"). A bare "$" on a maker's page is taken as US dollars unless the page says otherwise.
 - A one-off price is written as such ("$25 once"), a tool that comes with the operating system as "Included with macOS"; a maker that sells only in another currency keeps it ("€59 once").
 - A product sold only per person (no team plan) is priced as one plan each: multiply, and say so in the fine print.
-- First-hand notes kept from the old page go in their own short section, "Notes from the earlier version of this page", just before "What we did not check", introduced as the earlier author's notes and not ours.
+- A first-hand note kept from the old page (only one that bears on the choice) goes in the fine print under its product, as a dated quote from "an earlier note on this page, not ours". No section of its own.
+- **Marks.** ✅ means it meets the named reader's need on that criterion, 🟡 that it does with a limit the cell names, ❌ that it does not. Use ❓ only where the maker does not say; a hosted-only service is ❌ on self-hosting, not ❓. Either every cell in a column carries a mark or none does.
 - A product from the old page that has shut down gets a short paragraph after the picks, with the date and a link to the maker's own notice; it does not go in the table.
 - If the pick differs from the old page's, say so in a sentence under "Our pick".
 - "See also" links to other comparisons go in one line just above the `Checked` heading.

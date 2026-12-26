@@ -26,3 +26,8 @@ Verdicts: **wrong** (give the right value, quoted), **out of date**, **could not
 - Do not argue a "wrong" away without opening the page yourself.
 - If the fixes changed the pick or more than a handful of cells, or the checker said "not ready", send the fixed page back to the same checker for a second pass on what changed.
 - Apply one standard to every row: if one product is marked down for a limit (Shorts only, one seat), check each rival for the same limit before the pick leans on it.
+
+## A second read, as a reader
+
+The checker reads against the makers' pages and will not notice a page that is true and still unconvincing. Before or just after publishing, give the page as a visitor sees it (the live address, or the text alone) to another fresh agent with no brief but this: you arrived from a search and want to know what to choose and whether to trust the page. Ask where it stopped trusting the page, whether the pick is beaten or tied by a row in its own table, whether the title promises more than the page answers, and for one change. It must not open makers' pages. Fix what it finds; if the pick changes, the page goes back to the checker.
+
