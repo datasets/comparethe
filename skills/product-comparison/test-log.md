@@ -84,4 +84,9 @@ What it showed: the briefs now carry what the agent running the work used to add
 
 The repair after those two reports was then sent back on the second-pass brief. Every first-pass fault was fixed, and the second pass found four new ones, all in sentences added by the repair (a claim the page itself lists as not checked; "may well be free" with nothing behind it; a title promising alternatives when the answer is the famous default; a caveat dropped from the description). Fixed; the page is on `main`, not registered.
 
+## 26 December 2026: lifecycle sub-pages refreshed, and a page that should not be published (free stock images)
+
+- **Six lifecycle email sub-pages**, checker alone: about 95 claims, 9 wrong, 9 out of date or imprecise. No body price or limit was wrong; the faults were front matter left behind when the body was updated earlier the same day, two dead source links and a few feature cells. Corrected, with a dated note on the three-way page.
+- **Free stock images and videos**, the second page from the rewritten skill, and one where every option is free so the licence decides. The writer reported that Pexels and Pixabay, the two best-known sites, refused requests, and said the page might not be worth publishing. The checker: 78 claims, 9 wrong, mostly the pick sentence saying more than the licence clause (no credit "on anything" where the clause says videos) and marks against the legend. The reader: "as a trial only", because the two obvious rivals are missing. Corrected and left unregistered, marked as not ready. The skill now tells a writer to stop when the names most people would search for cannot be read.
+
 Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.

@@ -25,7 +25,7 @@ Report a table, worst first:
 | # | Where on the page | What is wrong | The maker's exact words, and the page address |
 |---|---|---|---|
 
-Verdicts: **wrong** (give the right value, quoted; a contradiction inside the page or a mark against the legend counts), **out of date**, **the maker does not say** (you read its pages and it is not there), **could not check** (say why), **confirmed**. Then the reader's-eye problems from step 8, and counts: how many claims, how many of each verdict. Say whether the made-by line is true of what you did. End with one line: **ready to publish**, or **not ready** and why.
+Verdicts: **wrong** (give the right value, quoted; a contradiction inside the page or a mark against the legend counts), **says more than the maker** or **says less** (quote the clause), **out of date**, **the maker does not say** (you read its pages and it is not there), **could not check** (say why), **confirmed**. Then the reader's-eye problems from step 8, and counts: how many claims, how many of each verdict. Say whether the made-by line is true of what you did. End with one line: **ready to publish**, or **not ready** and why.
 
 ## Brief for a second pass
 
