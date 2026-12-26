@@ -2,6 +2,7 @@
 title: Web analytics tools compared
 description: "Umami, Google Analytics 4, Plausible and PostHog compared for a small team running many small sites, with AI agents doing the analytics work. Our pick: Umami."
 date: 2026-10-17
+source: https://github.com/datasets/comparethe/tree/main/web-analytics
 ---
 
 Tools that count visitors and pageviews on your website, compared for a small team that launches many small sites (dozens, growing) and wants AI agents to do the analytics work.
