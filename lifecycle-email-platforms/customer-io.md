@@ -35,8 +35,8 @@ That power comes with more setup and more cost. It is not the lightest tool for 
 
 ## Pricing
 
-- `Free tier`: No meaningful free plan.
-- `Typical paid starting point`: quote / sales-led.
+- `Free tier`: Free to start on the Flex plan (250 profiles; push, in-app and Slack free; email is paid per send). Checked 26 December 2026.
+- `Typical paid starting point`: pay as you go on Flex, $0.55 per 1,000 emails plus $0.02 per active profile over 250; Premium starts at $1,000 a month billed yearly. Checked 26 December 2026.
 - `Interpretation`: not ideal for very small projects, but credible for teams where messaging quality materially affects activation or retention.
 
 ## Verdict

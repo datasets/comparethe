@@ -36,7 +36,7 @@ It covers welcome series, nurture flows, broadcasts, and list segmentation well 
 ## Pricing
 
 - `Free tier`: Yes.
-- `Typical paid starting point`: around `$29/mo`.
+- `Typical paid starting point`: `$33/mo` billed annually ($390 a year) for Creator with 1,000 subscribers. Checked 26 December 2026.
 - `Interpretation`: attractive when you want one tool that handles newsletter plus automation without jumping to a heavier platform.
 
 ## Verdict

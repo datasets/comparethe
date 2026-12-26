@@ -69,7 +69,7 @@ Quality ^
 | [Kit](kit.md) | Creator/course email with automations | Yes (up to 10,000 subscribers, but no automations or sequences) | $33/mo billed annually ($390/yr; Creator, 1,000 subscribers) | 4.0 | Best if courses, paid newsletters, or creator funnels matter as much as product journeys |
 | [Brevo](brevo.md) | SMB email marketing with automation and transactional overlap | Yes (300 emails a day) | $18/mo (Standard, 5,000 emails/mo, the first plan listing marketing automation; Starter is $9/mo) | 3.5 | Broad and affordable, but less opinionated around product lifecycle use cases |
 
-*Prices and plans in the table were re-checked against each maker's pricing page on 26 December 2026 by an AI agent; three of the five rows changed (Customer.io, Kit, Brevo). The quality scores and the recommendation are from April 2026, and the linked provider pages have not been re-checked.*
+*Prices and plans in the table were re-checked against each maker's pricing page on 26 December 2026 by an AI agent; three of the five rows changed (Customer.io, Kit, Brevo). The quality scores and the recommendation are from April 2026, and the linked provider pages carry the same new prices but were not otherwise re-checked.*
 
 ## Recommendation
 

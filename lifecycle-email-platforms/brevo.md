@@ -36,7 +36,7 @@ Its strength is value and breadth. A team can use Brevo for campaigns, basic lif
 ## Pricing
 
 - `Free tier`: Yes.
-- `Typical paid starting point`: around `$9/mo`.
+- `Typical paid starting point`: `$9/mo` for Starter; marketing automation is listed from Standard at `$18/mo`. Checked 26 December 2026.
 - `Interpretation`: good entry point when cost matters more than having the cleanest lifecycle-email product.
 
 ## Verdict
