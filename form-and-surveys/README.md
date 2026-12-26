@@ -1,6 +1,6 @@
 ---
-title: "What is the best free online form builder?"
-description: "Tally, Google Forms, Fillout, Typeform, Jotform, Microsoft Forms and OpnForm compared on price and free-plan limits for a small organisation collecting about 300 responses a month. Our pick: Tally. Prices checked 26 December 2026."
+title: "Free form builders: Tally vs Google Forms vs Typeform"
+description: "Our pick for a small organisation collecting about 300 responses a month: Tally, free with no cap on responses. Google Forms, Fillout, Typeform, Jotform, Microsoft Forms and OpnForm compared. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/form-and-surveys
 hero_image: assets/hero.jpg
@@ -34,7 +34,7 @@ What would change the pick: needing teammates on the free plan (Fillout), or pas
 
 | | Tally | Google Forms |
 |---|---|---|
-| **Price, 300 responses a month** | $0, Free plan | $0 with a Google account ❓ |
+| **Price, 300 responses a month** | $0, Free plan | No price stated; used free with a Google account |
 | **Responses on the free plan** | Unlimited, within fair use | 500,000 a form |
 | **File uploads** | Free, up to 10 MB a file; respondents need no account | Respondents must sign in to a Google account |
 | **Where responses go** | Google Sheets, Notion, Airtable, webhooks | Google Sheets |
@@ -61,7 +61,7 @@ What would change the pick: needing teammates on the free plan (Fillout), or pas
 |---|---|---|---|---|
 | **[Tally](https://tally.so/pricing)** | ✅ $0 Free; Pro $29/mo | ✅ Unlimited, within fair use | 🟡 Teammates, custom domain, branding removal | Hosted in the EU |
 | [OpnForm](https://opnform.com/pricing) | ✅ $0 Free; Pro $29/mo | ✅ Unlimited | 🟡 Teammates, password protection, expiry, CAPTCHA, branding removal | Hosted in France, or self-hosted (AGPLv3) |
-| [Google Forms](https://workspace.google.com/products/forms/) | ✅ $0 with a Google account ❓ | ✅ 500,000 a form | 🟡 Uploads need respondents to sign in to Google | Hosted |
+| [Google Forms](https://workspace.google.com/products/forms/) | ❓ No price stated; used free with a Google account | ✅ 500,000 a form | 🟡 Uploads need respondents to sign in to Google | Hosted |
 | [Fillout](https://www.fillout.com/pricing) | ✅ $0 Free; Starter $15/mo billed yearly | 🟡 1,000 a month | 🟡 Signatures, redirect, CAPTCHA, branding removal | Hosted |
 | [Microsoft Forms](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms) | 🟡 $0 with a free Microsoft account, or $9.99/mo Microsoft 365 Personal | ❌ 200 a form in total; 1,000 a form on a paid personal account | ❓ Not read | Hosted |
 | [Jotform](https://www.jotform.com/pricing/) | ❌ $39/mo Bronze | ❌ 100 a month, 5 forms | 🟡 Branding removal; 100 MB of storage | Hosted |
@@ -72,7 +72,7 @@ Left out, not looked at: SurveyMonkey, Zoho Forms, Paperform, Cognito Forms, Wuf
 ### Fine print
 
 - **Tally:** the [fair use policy](https://tally.so/help/fair-use-policy) names 50,000 submissions a month, three or four months running, as the point where it offers a custom paid plan. Its [plans page](https://tally.so/help/plans-and-pricing) gives Pro as $29 a month; or [$290 a year](https://tally.so/help/tally-pro), which is the $24 a month its pricing page shows. Non-profits get 30% off Pro. Inviting team members [is a Pro feature](https://tally.so/help/team-collaboration). That respondents need no Google account is from Tally's [Google Forms comparison](https://tally.so/help/best-google-forms-alternatives).
-- **OpnForm:** Pro is $25 a month billed yearly; the $29 monthly rate was read from the plan data in the pricing page's HTML. The code is under the [AGPLv3 licence](https://github.com/OpnForm/OpnForm/blob/main/LICENSE), except a separately licensed enterprise folder. The free self-hosted edition allows two users and keeps OpnForm's branding.
+- **OpnForm:** Pro is $25 a month billed yearly; the $29 monthly rate is the figure in its pricing page's data. The code is under the [AGPLv3 licence](https://github.com/OpnForm/OpnForm/blob/main/LICENSE), except a separately licensed enterprise folder. The free self-hosted edition allows two users and keeps OpnForm's branding.
 - **Fillout:** the page text gives only yearly billing: Starter $180 a year ($15 a month), Pro $480 ($40 a month). Its struck-through totals work out at $19 and $49 a month billed monthly ❓. The logo carries "by Zite", and sign-up goes to zite.com; the site still calls the product Fillout.
 - **Google Forms:** no Google page we opened states a price for personal accounts, so that is ❓. Its [help on limits](https://support.google.com/docs/answer/139706) says "Each form can now receive up to 500k responses". In a paid [Google Workspace](https://workspace.google.com/pricing) plan, Business Starter is $7 a user a month on a one-year commitment. The sign-in rule is in Google's [help on question types](https://support.google.com/docs/answer/7322334).
 - **Microsoft Forms:** work and school accounts get up to 5 million responses a form. [Microsoft 365 Personal](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) is $9.99 a month or $99.99 a year.
