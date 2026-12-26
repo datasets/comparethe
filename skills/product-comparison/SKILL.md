@@ -1,6 +1,6 @@
 ---
 name: product-comparison
-description: Writing or refreshing a public product comparison page for datahub.io/compare (the datasets/comparethe repo) — "X vs Y", "alternatives to X", "X: prices compared" for readers in general, with a clear answer (one pick, or a choice of two and what tips it), a table of every option, dated prices and sources, then an independent check against the makers' own pages and a reader's read. Use when asked to write, remake, refresh or fact-check a comparison page. Not for one person's own buying decision in chat (use tool-evaluation).
+description: Writing or refreshing a public product comparison page for datahub.io/compare (the datasets/comparethe repo) — "X vs Y", "alternatives to X", "X prices compared" for readers in general, with a clear answer (one pick, or a choice of two and what tips it), a table of every option, dated prices and sources, then an independent check against the makers' own pages and a reader's read. Use when asked to write, remake, refresh or fact-check a comparison page. Not for one person's own buying decision in chat (use tool-evaluation).
 license: CC0-1.0
 metadata:
   status: draft
