@@ -50,4 +50,10 @@ Each page went to a fresh writer with the skill as changed and the reader's word
 
 What it showed: three of four first picks did not survive (one became two, two changed). A stated marking rule is broken at once unless someone checks each cell against it. And a repair is where a new unearned claim comes in: the checker caught one on two of the four.
 
+## 26 December 2026: a second reader, on the four repaired pages and the two written from stubs
+
+A different fresh agent read the six as a visitor. It would act on two without a second look (the form builders and the code editors), three as a trial, and not on the headline pick of the social page (Zoho Social: a year paid up front with the key feature unconfirmed). Faults that recurred: a pick whose own way out covers most readers (Cap, Amazon SES); a criterion marked key that was not what decided; a price that was not the whole price; marks against the legend; fetch narration, still. Fixed the same hour: social leads with Postiz or Mixpost again and gives Zoho as the cheap option; screen recorders is a fork between Cap and ScreenPal; the stub pages lost their old-page notes, got the pick into the first 155 characters of the description and titles that do not say "best". Three of these are now in the skill's common mistakes.
+
+What it showed: one reader's read is not enough after a repair, and the repair writers over-corrected twice (a pick that flipped to the cheapest, unconfirmed option). The reader's read finds different faults from the check every time it is run.
+
 Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill; a physical product.

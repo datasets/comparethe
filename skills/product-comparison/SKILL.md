@@ -49,5 +49,8 @@ Prices go stale in months. Run step 9's check on the live page, fix what changed
 - "We tested", "in our experience", "feels fast": claims we did not earn.
 - Leaving out the famous default, so the reader cannot place the pick.
 - A page twice as long as it needs to be; or one cut for length that lost a caveat a claim still leans on.
+- A pick with a way out that most readers will take ("if you would never run a server, choose B"): then the answer is a fork, so write it as one, in the pick line and the description.
+- A criterion marked key that is not what decides. If price decides, price is the key one.
+- A price that is not the whole price: a domain, a licence or a host product the plan needs.
 - A marking rule stated above the table and broken in the cells below it.
 - Skipping the check because the page "looks right", or the reader's read because the check passed. On the first nine pages the check found one to six faults each, and a fresh reader then would not act on four of the picks; repairing those, three picks changed.
