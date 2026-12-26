@@ -49,18 +49,18 @@ What would change the pick: if you dictate under 2,000 words a week and want pol
 
 ## All options
 
-✅ good · 🟡 OK · ❌ poor · ❓ not confirmed. Prices are for one person, billed monthly, in US dollars, before tax, on the cheapest plan with unlimited dictation.
+✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for one person, billed monthly, in US dollars, before tax, on the cheapest plan with unlimited dictation; the price column carries no marks. Under Where your voice goes, ✅ means speech is turned into text on your own computer; under Without paying, that dictation is free with no word limit; under Clean-up, that tidying the text is included.
 
 | App | Price | Where your voice goes | Without paying | Clean-up | Runs on |
 |---|---|---|---|---|---|
-| **[Superwhisper](https://superwhisper.com/)** | ✅ $0 Free; Pro $8.49/mo | ✅ Your computer, with local models | ✅ Unlimited, local Whisper models | 🟡 Pro only | Mac, Windows, Linux, iOS, Android |
-| [Handy](https://handy.computer/) | ✅ $0, open source | ✅ Your computer | ✅ Everything | 🟡 Experimental; bring your own AI model | Mac, Windows, Linux |
-| [VoiceInk](https://tryvoiceink.com/) | ✅ $25 once, 1 Mac | ✅ Your Mac, with local models | 🟡 7-day trial | ✅ Included; local model or your own API key | Mac only |
-| [Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac) | ✅ $0, comes with the Mac | 🟡 Your Mac or Apple's servers; a setting shows which | ✅ Everything | 🟡 Punctuation; more on newer Macs | Mac |
-| [Windows voice typing](https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc) | ✅ $0, comes with Windows | ❌ Microsoft's online speech service | ✅ Everything | 🟡 Punctuation; more on Copilot+ PCs | Windows |
-| [Willow](https://willowvoice.com/) | 🟡 $15/mo Pro | 🟡 The cloud, nothing kept by default; offline on Mac, Pro only | 🟡 2,000 words a week on the better model, then unlimited on a weaker one | ✅ Included | Mac, Windows, iOS, Android |
-| [Aqua Voice](https://aquavoice.com/) | 🟡 $12/mo Pro | 🟡 The cloud; offline varies | ❌ 2,000 words | ✅ Included | Mac, Windows, iOS, Android |
-| [Wispr Flow](https://wisprflow.ai/) | 🟡 $15/mo Pro | ❌ Always the cloud | 🟡 About 2,000 words a week | ✅ Included on Pro; ❓ on the free plan | Mac, Windows, Linux, iPhone, iPad, Android |
+| **[Superwhisper](https://superwhisper.com/)** | $0 Free; Pro $8.49/mo | ✅ Your computer, with local models | ✅ Unlimited, local Whisper models | 🟡 Pro only | Mac, Windows, Linux, iOS, Android |
+| [Handy](https://handy.computer/) | $0, open source | ✅ Your computer | ✅ Everything | 🟡 Experimental; bring your own AI model | Mac, Windows, Linux |
+| [VoiceInk](https://tryvoiceink.com/) | $25 once, 1 Mac | ✅ Your Mac, with local models | ❌ 7-day trial | ✅ Included; local model or your own API key | Mac only |
+| [Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac) | $0, comes with the Mac | 🟡 Your Mac or Apple's servers; a setting shows which | ✅ Everything | 🟡 Punctuation; more on newer Macs | Mac |
+| [Windows voice typing](https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc) | $0, comes with Windows | ❌ Microsoft's online speech service | ✅ Everything | 🟡 Punctuation; more on Copilot+ PCs | Windows |
+| [Willow](https://willowvoice.com/) | $15/mo Pro | 🟡 The cloud, nothing kept by default; offline on Mac, Pro only | 🟡 2,000 words a week on the better model, then unlimited on a weaker one | ✅ Included | Mac, Windows, iOS, Android |
+| [Aqua Voice](https://aquavoice.com/) | $12/mo Pro | 🟡 The cloud; offline varies | ❌ 2,000 words | ✅ Included | Mac, Windows, iOS, Android |
+| [Wispr Flow](https://wisprflow.ai/) | $15/mo Pro | ❌ Always the cloud | 🟡 About 2,000 words a week | ✅ Included on Pro; ❓ on the free plan | Mac, Windows, Linux, iPhone, iPad, Android |
 
 Left out: **Typeless**, because its Pro plan is $30 a month unless you pay for a year and it transcribes in the cloud ([pricing](https://www.typeless.com/pricing), [data controls](https://www.typeless.com/data-controls)). **MacWhisper**, because its own headline is transcribing recordings, though its page also lists system-wide dictation, with a one-off Pro licence at €64 ([macwhisper.com](https://www.macwhisper.com/)). **Dragon**: not compared. [**Whispering**](https://epicenter.so/whispering/) (now part of Epicenter; free, open source, on your computer) and [**SpeechPulse**](https://speechpulse.com/) (a one-off licence, on your computer) were not compared in detail.
 

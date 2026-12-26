@@ -47,16 +47,16 @@ What would change the pick: a fifth habit. HabitKit then asks you to pay for Pro
 
 ## All options
 
-✅ good · 🟡 OK · ❌ poor · ❓ not confirmed. Prices are for one person, in US dollars, from the maker's site or the US App Store, before tax.
+✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for one person, in US dollars, from the maker's site or the US App Store, before tax; the price column carries no marks, except ❓ where a price is not confirmed. Under Free habits, ✅ means four or more habits free; under What the free version leaves out, that it leaves out nothing.
 
 | App | Price for four habits | Free habits (key) | What the free version leaves out | Runs on |
 |---|---|---|---|---|
-| **[HabitKit](https://habitkit.app/)** | ✅ $0 | ✅ Four, no time limit | 🟡 Widgets, charts, extra reminders | iPhone, Android |
-| [Loop Habit Tracker](https://loophabits.org/) | ✅ $0 | ✅ No limit: "as many habits as you wish" | ✅ Nothing: widgets, reminders, charts included | Android |
-| [Habitica](https://habitica.com/) | ✅ $0 | ✅ No limit stated; "can be fully enjoyed for free" | 🟡 Nothing stated, but it contains ads and is a role-playing game, not a simple list | iPhone, iPad, Android |
-| [Streaks](https://streaks.app/) | 🟡 $5.99 once | ❌ No free version; 24 habits | ✅ Nothing more to buy | iPhone, iPad, Apple Watch, Mac, Apple Vision Pro |
-| [Habitify](https://habitify.me/pricing) | ❌ Paid: $2.49 a month billed yearly ❓ | 🟡 Three, "free forever" | 🟡 Advanced reminders, calendar and Apple Health links | iPhone, iPad, Mac, Apple Watch, Android |
-| [Do Habits](https://apps.apple.com/us/app/do-habits-get-it-done/id1103961876) | ❌ Paid: price not clear ❓ | 🟡 Three | ❓ Not stated beyond the habit limit | iPhone, Apple Watch |
+| **[HabitKit](https://habitkit.app/)** | $0 | ✅ Four, no time limit | 🟡 Widgets, charts, extra reminders | iPhone, Android |
+| [Loop Habit Tracker](https://loophabits.org/) | $0 | ✅ No limit: "as many habits as you wish" | ✅ Nothing: widgets, reminders, charts included | Android |
+| [Habitica](https://habitica.com/) | $0 | ✅ No limit stated; "can be fully enjoyed for free" | 🟡 Nothing stated, but it contains ads and is a role-playing game, not a simple list | iPhone, iPad, Android |
+| [Streaks](https://streaks.app/) | $5.99 once | ❌ No free version; 24 habits | n/a: nothing more to buy | iPhone, iPad, Apple Watch, Mac, Apple Vision Pro |
+| [Habitify](https://habitify.me/pricing) | Paid: $2.49 a month billed yearly ❓ | ❌ Three, "free forever" | 🟡 Advanced reminders, calendar and Apple Health links | iPhone, iPad, Mac, Apple Watch, Android |
+| [Do Habits](https://apps.apple.com/us/app/do-habits-get-it-done/id1103961876) | Paid: price not clear ❓ | ❌ Three | ❓ Not stated beyond the habit limit | iPhone, Apple Watch |
 | [Way of Life](https://wayoflifeapp.com/) | ❓ Depends on a free limit the maker does not give | ❓ Limited; number not shown | ✅ Only unlimited habits, the maker says | iPhone, Android |
 | [Habit Tracker](https://apps.apple.com/us/app/habit-tracker/id1438388363) (InnerGrow) | ❓ Free to download; limit not shown | ❓ Not shown | ❓ Not stated | iPhone, iPad, Apple Watch |
 

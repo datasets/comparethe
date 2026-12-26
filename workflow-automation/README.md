@@ -45,17 +45,17 @@ Three products you may have seen recommended are gone or going. [Val Town is shu
 
 ## All options
 
-✅ good · 🟡 OK · ❌ poor · ❓ not confirmed. Prices are for five people, billed monthly, in US dollars, before tax, on the cheapest plan that allows workflows of more than two steps, unless the cell says otherwise.
+✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for five people, billed monthly, in US dollars, before tax, on the cheapest plan that allows workflows of more than two steps, unless the cell says otherwise; the price column carries no marks, except ❓ where a price is not confirmed. Under How usage is counted, ✅ means the allowance covers a few hundred runs a month of three or four steps; under Seats, that five people can build on the plan priced; under Self-host, that you can run it on your own server. Connectors only describes and carries no ✅ 🟡 ❌.
 
 | Tool | Price, 5 people | How usage is counted | Connectors | Seats | Self-host |
 |---|---|---|---|---|---|
-| **[Activepieces](https://www.activepieces.com/pricing)** | ✅ $0 Free; $20/mo Plus | ✅ Per run: 1,000 free, 10,000 on Plus | 🟡 770+ | ✅ Up to 5 on Free and Plus | 🟡 Yes, MIT core; paid plans add access control |
-| [n8n](https://n8n.io/pricing/) | 🟡 €24/mo Starter ❓ dollar price | ✅ Per run: 2,500 | ✅ 2,000+ | ✅ Unlimited; Starter has 1 shared project | 🟡 Yes, free, without sharing |
-| [Make](https://www.make.com/en/pricing) | ✅ $0 Free; $9/mo Core ❓ billing period | 🟡 Per step: 1,000 credits free, 10,000 on Core | ✅ 3,500+ | ✅ Unlimited | ❓ Not stated |
-| [Pabbly Connect](https://www.pabbly.com/connect/) | 🟡 $19/mo Standard, one person | 🟡 Per action, triggers free: 10,000 tasks | ✅ 2,000+ | ❌ No team members on monthly billing | ❓ Not stated |
-| [Zapier](https://zapier.com/pricing) | ❌ $103.50/mo Team | 🟡 Per action, triggers free: 2,000 tasks | ✅ 10,000+ | 🟡 25 on Team; 1 on Free and Professional | ❓ Not stated |
-| [Power Automate](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing) | ❌ $75/mo: Premium at $15 a user, billed yearly | 🟡 Per user, not per run | ❓ Not counted | 🟡 One licence each | ❓ Not stated |
-| [IFTTT](https://ifttt.ai/plans) | 🟡 $0 Free; $7.99/mo Pro, one account | ❓ Credits: 1,000 free, 20,000 on Pro | 🟡 1,000+ | ❌ Team plan "coming soon" | ❓ Not stated |
+| **[Activepieces](https://www.activepieces.com/pricing)** | $0 Free; $20/mo Plus | ✅ Per run: 1,000 free, 10,000 on Plus | 770+ | ✅ Up to 5 on Free and Plus | 🟡 Yes, MIT core; paid plans add access control |
+| [n8n](https://n8n.io/pricing/) | €24/mo Starter ❓ dollar price | ✅ Per run: 2,500 | 2,000+ | ✅ Unlimited; Starter has 1 shared project | 🟡 Yes, free, without sharing |
+| [Make](https://www.make.com/en/pricing) | $0 Free; $9/mo Core ❓ billing period | 🟡 Per step: 1,000 credits free, 10,000 on Core | 3,500+ | ✅ Unlimited | ❓ Not stated |
+| [Pabbly Connect](https://www.pabbly.com/connect/) | $19/mo Standard, one person | ✅ Per action, triggers free: 10,000 tasks | 2,000+ | ❌ No team members on monthly billing | ❓ Not stated |
+| [Zapier](https://zapier.com/pricing) | $103.50/mo Team | ✅ Per action, triggers free: 2,000 tasks | 10,000+ | ✅ 25 on Team; 1 on Free and Professional | ❓ Not stated |
+| [Power Automate](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing) | $75/mo: Premium at $15 a user, billed yearly | ❓ Per user, not per run; no run allowance stated | ❓ Not counted | ✅ One licence each | ❓ Not stated |
+| [IFTTT](https://ifttt.ai/plans) | $0 Free; $7.99/mo Pro, one account | ❓ Credits: 1,000 free, 20,000 on Pro | 1,000+ | ❌ Team plan "coming soon" | ❓ Not stated |
 
 Left out: Zoho Flow (its pricing page showed us plans but no amounts), Workato and Tray (sold to large companies through sales), and the newer AI agent builders such as Gumloop, Lindy and Bardeen.
 

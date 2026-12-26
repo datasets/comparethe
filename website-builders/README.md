@@ -45,17 +45,17 @@ What would change the pick: selling online. Personal has no payment buttons, sev
 
 ## All options
 
-✅ good · 🟡 OK · ❌ poor · ❓ not confirmed. Prices are for one site, billed monthly, in US dollars, before tax; the yearly rate is in brackets. Each row is the maker's cheapest plan that puts a site with a blog on your own domain.
+✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for one site, billed monthly, in US dollars, before tax; the yearly rate is in brackets. The price column carries no marks, except ❓ where a price is not confirmed. Each row is the maker's cheapest plan that puts a site with a blog on your own domain. Under Pages and posts, ✅ means room for a few pages and a blog that keeps growing; under Who can edit, that two people can (🟡 where only one can without paying more); under Taking it elsewhere, that the maker says you can export the site.
 
 | Tool | Price | Pages and posts | Who can edit | Taking it elsewhere |
 |---|---|---|---|---|
-| **[WordPress.com](https://wordpress.com/pricing/) Personal** | ✅ $9 ($4 billed yearly) | ✅ No limits; 6 GB storage | ✅ Unlimited users | ✅ Content export; open-source software |
-| [Squarespace](https://www.squarespace.com/pricing) Basic | 🟡 $25 ❓ ($19 billed yearly) | ✅ 1,000 pages; no limit on posts | 🟡 2 contributors | 🟡 Partial export, in WordPress format |
-| [Hostinger](https://www.hostinger.com/website-builder) Premium | 🟡 $143.52 paid at once for 48 months | ✅ No limit on pages; 20 GB | ❓ Not stated | 🟡 Copy by hand, or a WordPress export |
-| [Ghost(Pro)](https://ghost.org/pricing/) Starter | 🟡 $18 ($15 billed yearly) | ❓ No page limit stated; 1,000 members | 🟡 1 staff user | ✅ Open source, can be self-hosted |
-| [Webflow](https://webflow.com/pricing) Premium | ❌ $39 ($25 billed yearly) | ✅ 20,000 CMS items | 🟡 1 full seat | 🟡 Code export on paid Workspace plans only |
-| [Wix](https://www.wix.com/plans) Light | 🟡 $24 ($17 billed yearly) | 🟡 100 static pages, 298 in all; 2 GB | 🟡 2 collaborators | ❌ Must stay on Wix's servers |
-| [Framer](https://www.framer.com/pricing) Basic | ❓ Monthly rate not shown ($10 billed yearly) | ❌ 30 pages; 1,000 CMS items | 🟡 Owner; $20 a month per extra editor | ❓ Framer's help pages disagree |
+| **[WordPress.com](https://wordpress.com/pricing/) Personal** | $9 ($4 billed yearly) | ✅ No limits; 6 GB storage | ✅ Unlimited users | ✅ Content export; open-source software |
+| [Squarespace](https://www.squarespace.com/pricing) Basic | $25 ❓ ($19 billed yearly) | ✅ 1,000 pages; no limit on posts | ✅ 2 contributors | 🟡 Partial export, in WordPress format |
+| [Hostinger](https://www.hostinger.com/website-builder) Premium | $143.52 paid at once for 48 months | ✅ No limit on pages; 20 GB | ❓ Not stated | 🟡 Copy by hand, or a WordPress export |
+| [Ghost(Pro)](https://ghost.org/pricing/) Starter | $18 ($15 billed yearly) | ❓ No page limit stated; 1,000 members | 🟡 1 staff user | ✅ Open source, can be self-hosted |
+| [Webflow](https://webflow.com/pricing) Premium | $39 ($25 billed yearly) | ✅ 20,000 CMS items | 🟡 1 full seat | 🟡 Code export on paid Workspace plans only |
+| [Wix](https://www.wix.com/plans) Light | $24 ($17 billed yearly) | ✅ 100 static pages, 298 in all, blog posts counted separately; 2 GB | ✅ 2 collaborators | ❌ Must stay on Wix's servers |
+| [Framer](https://www.framer.com/pricing) Basic | ❓ Monthly rate not shown ($10 billed yearly) | 🟡 30 pages; 1,000 CMS items | 🟡 Owner; $20 a month per extra editor | ❓ Framer's help pages disagree |
 
 Left out: [Carrd](https://carrd.com/pro) (from $19 a year, but it makes one-page sites), [Weebly](https://www.weebly.com/pricing), Google Sites and Shopify (not looked at), [Divhunt](https://divhunt.com/pricing) (now AI-built sites) and [Swipe Pages](https://swipepages.com/pricing/) (landing pages).
 
