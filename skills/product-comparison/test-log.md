@@ -95,4 +95,10 @@ The repair after those two reports was then sent back on the second-pass brief. 
 - **A second reader on five remade pages** that had had one read: act on three, trial on two. It named four missing facts; an agent found three (Make's monthly price stayed out of reach) and a fresh checker found the additions said less than the maker in the place that mattered: on Windows ARM the pick's free on-device case is not offered at all. Additions need the same check as a page.
 - **Third pass on the product launch page**, a fresh checker on the brief as written: 68 claims, none wrong, "ready to publish"; four small says-less points applied.
 
+## 27 December 2026: the last two stubs (Markdown editors, applicant tracking)
+
+- **Markdown editors.** Writer picked MarkText and broke a three-way tie among free in-place editors with a column drawn from each maker's description of itself. Checker: 78 claims, 6 wrong (marks and legend), "not ready"; reader: Zettlr is level on every marked column and the tie-break is a label. The page now says so and the column carries no marks. Second pass: ready. The skill now says a tie-break criterion must not be drawn around the pick.
+- **Applicant tracking.** Writer answered "a choice of two" (Dover free, Manatal $57) tipped by a clause in Dover's terms, under a title naming Lever, Greenhouse and JazzHR, two of which publish no price. Checker: 78 claims, "not ready": one maker was judged on its privacy policy and the rest on their terms, and the Dover clause was cut short of two facts. Reader: would take Manatal, never Dover. Recast with Manatal as the pick and a category title; second pass "not ready, narrowly" (two sentences), third pass ready. The check brief now says which documents count as terms, the same for every maker.
+- Both writers pointed out that the made-by line is untrue until the checker has run, and that a title of famous names fails when none of them is the answer.
+
 Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.

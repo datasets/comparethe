@@ -29,4 +29,4 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 
 The page shape is taken from [Web analytics tools compared](https://datahub.io/compare/web-analytics).
 
-**Status:** draft, December 2026. First used on 26 December 2026 to remake ten pages (one of them hardware), refresh two and write four from stubs; a reader's read sent four of the first nine back for repair, and the skill was then rewritten on a fresh agent's critique; see [test-log.md](test-log.md).
+**Status:** draft, December 2026. First used on 26 December 2026 to remake ten pages (one of them hardware), refresh two (and correct four older pages a person wrote) and write eight from stubs, none of them published; a reader's read sent four of the first nine back for repair, and the skill was then rewritten on a fresh agent's critique; see [test-log.md](test-log.md).
