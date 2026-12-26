@@ -1,6 +1,6 @@
 ---
 title: "Cap vs Loom vs ScreenPal: screen recorders for a small team"
-description: "Our pick for a team of five sending screen videos by link: Cap Pro, $12 a user a month, just ahead of ScreenPal. Loom, Zight, Tella, Screen Studio, Screenity and OBS compared. Prices checked 26 December 2026."
+description: "For a team of five sending screen videos by link: Cap Pro or ScreenPal, $12 a user a month each. Cap if you may ever self-host, ScreenPal for phone apps. Loom, Zight, Tella and others compared. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/screen-recorder
 hero_image: assets/hero.jpg
@@ -17,7 +17,7 @@ Screen recorders capture your screen, with your face in a corner if you want it,
 
 **[Cap](https://cap.so)**, Cap Pro plan, $12 per user a month billed monthly ($60 a month for five people). It gives unlimited share links of any length and costs a third less than Loom.
 
-It is a close call with [ScreenPal](https://screenpal.com/plans) Team Business, which costs the same (for three users or more), has a roomier free plan (we did not confirm it may be used at work) and adds phone apps. One thing tips it to Cap: Cap is open source, and its maker publishes the server software and a guide to running it yourself, so your team can carry on if Cap's prices or owners change. It has costs: a server and someone to look after it, no support from Cap, and a $29 a year licence per person for the desktop app at work. If your team would never run a server, choose ScreenPal.
+It is a close call with [ScreenPal](https://screenpal.com/plans) Team Business, which costs the same (for three users or more), has a roomier free plan (we did not confirm it may be used at work) and adds phone apps. Choose between them on one question: might your team ever want to keep its videos on its own server? If yes, take Cap: it is open source, and its maker publishes the server software and a guide to running it, so you can carry on if Cap's prices or owners change. Doing that would need a server, someone to look after it and a $29 a year licence per person for the desktop app, with no support from Cap; none of that applies while you pay for Cap Pro. If no, ScreenPal is as good a choice, and the one with phone apps.
 
 - **If you want it free:** [Loom](https://www.atlassian.com/software/loom) Starter allows 25 recordings of up to 5 minutes each, for up to 10 people. Cap's free plan is for personal use only.
 - **If you are on a Mac and making demos to publish:** [Screen Studio](https://screen.studio) zooms in on your clicks automatically and exports files at up to 4K (its share links play at 1080p). It costs $9 a month billed yearly, or $29 billed monthly.
