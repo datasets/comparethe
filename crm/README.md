@@ -18,7 +18,7 @@ A CRM (customer relationship management tool) is a shared record of the people a
 
 **[Bigin by Zoho](https://www.bigin.com/pricing.html)**, Express plan, $9 a user a month billed monthly: $45 a month for five people. It is the lowest price we could read for a plan that connects Gmail or Outlook (Pipedrive, the best-known rival at this size, is unpriced here), and applies if you are four or five: smaller teams should look at the free plans below first. It is the regular price, not an introductory offer. It does not give you unlimited room: Express stops at 50,000 records (Bigin counts every contact, company, deal, activity and note as a record, so that is far fewer than 50,000 contacts; more are sold as an add-on), three team pipelines and ten custom fields per module. This is a pick on price and published limits only; nobody here has used it.
 
-- **If you are one or two people and can do without email sync:** [HubSpot's free CRM](https://www.hubspot.com/products/crm) covers two users and 1,000 contacts at no cost, with no end date, but without email sync, which starts at Starter. [Salesforce](https://www.salesforce.com/crm/free-crm/) also has a free plan for two users.
+- **If you are one or two people and can do without email sync:** [HubSpot's free CRM](https://www.hubspot.com/products/crm) covers two users and 1,000 contacts at no cost, with no end date, but without email sync, which starts at Starter. [Salesforce](https://www.salesforce.com/crm/free-crm/) also has a free plan for two users; its page does not say whether Gmail or Outlook connects.
 - **If you want open source, or to run it yourself:** [Twenty](https://twenty.com/pricing). Hosted Pro is $9 a user a month on yearly billing, more month by month (the figure is not printed), with unlimited records; self-hosting the Pro features is free.
 - **If you are three or fewer and want email connected for free:** [Attio](https://attio.com/pricing) Free has three seats and 50,000 records and builds its records from your email and calendar, though teammates see only the subject lines of each other's email.
 
@@ -66,9 +66,9 @@ If you are not yet sure you need a CRM, a shared spreadsheet is a fair place to 
 | [Salesforce](https://www.salesforce.com/small-business/pricing/) | 🟡 $125 (Starter Suite, $25/user) | $25/user/mo shown for both | Record limit not stated ❓; no user maximum | 2 users, no end date if you log in every 60 days | Hosted only |
 | [Capsule](https://capsulecrm.com/signup/) | ❌ $200 (Growth, $40/user) | $36/user/mo | 60,000 contacts, 5 pipelines | 2 users, 250 contacts | Hosted only |
 | [Attio](https://attio.com/pricing) | ❌ $226 (Plus: $50 with one seat, then $44 a seat) | $40, then $35 a seat | 250,000 records, 10 seats | 3 seats, 50,000 records | Hosted only |
-| [Pipedrive](https://www.pipedrive.com/en/pricing) | ❓ price not confirmed (Growth, its cheapest plan with email sync) | ❓ | 5,000 leads and deals a user | Not stated; 14-day trial | Hosted only |
+| [Pipedrive](https://www.pipedrive.com/en/pricing) | ❓ price not confirmed (Growth, the lowest plan with email sync) | ❓ | 5,000 leads and deals a user | Not stated; 14-day trial | Hosted only |
 
-Left out of the table: [Freshsales](https://www.freshworks.com/crm/pricing/) (Growth is $11 a user a month billed monthly, $9 billed yearly; we did not read whether that plan syncs Gmail or Outlook); [Zoho CRM](https://www.zoho.com/crm/zohocrm-pricing.html), Bigin's larger sibling (its free edition is "Forever free, for 3 users" with 5,000 records, but its [feature list](https://www.zoho.com/crm/complete-feature-list.html) gives email integration with Gmail or Outlook only from the paid Standard edition, so it is not among the free plans above); and monday CRM, Close, Copper and Folk, which were not compared.
+Left out of the table: [Freshsales](https://www.freshworks.com/crm/pricing/) (Growth is $11 a user a month billed monthly, $9 billed yearly; we did not read whether that plan syncs Gmail or Outlook); [Zoho CRM](https://www.zoho.com/crm/zohocrm-pricing.html), Bigin's larger sibling (its free edition is "Forever free, for 3 users", but its [feature list](https://www.zoho.com/crm/complete-feature-list.html) gives email integration with Gmail or Outlook only from the paid Standard edition, so it is not among the free plans above); and monday CRM, Close, Copper and Folk, which were not compared.
 
 ### Fine print
 
@@ -78,7 +78,7 @@ Left out of the table: [Freshsales](https://www.freshworks.com/crm/pricing/) (Gr
 - **Salesforce:** $25 is a "starting price", and "transaction fees apply". Gmail or Outlook integration is listed for Starter Suite. The pricing page gives no record limit, and says "There is no user maximum".
 - **Capsule:** Starter is cheaper ($22 a user) but email sync with Outlook and Gmail is listed from Growth. We priced Growth.
 - **Attio:** Plus is $50 a month with one seat included; four more at $44 each makes $226. Free shares only email "subject lines and metadata" across the team; Plus shares full email.
-- **Pipedrive:** its help centre names four plans, Lite, Growth, Premium and Ultimate, and says [email sync](https://support.pipedrive.com/en/article/email-sync) "is available on Growth and higher plans", so Lite, the cheapest, does not meet the need. The help centre prints no prices and points to the pricing page, which we could not read, so no price in its row is confirmed. The Growth limit is from its [article on the new plans](https://support.pipedrive.com/en/article/new-pipedrive-plans). Its home page offers a 14-day free trial.
+- **Pipedrive:** its help centre names four plans, Lite, Growth, Premium and Ultimate, and says [email sync](https://support.pipedrive.com/en/article/email-sync) "is available on Growth and higher plans", so Lite, the first plan listed, does not meet the need. The help articles we read print no prices and point to the pricing page, which we could not read, so no price in its row is confirmed. The Growth limit is from its [article on the new plans](https://support.pipedrive.com/en/article/new-pipedrive-plans). Its home page offers a 14-day free trial.
 
 ## What we did not check
 
@@ -90,4 +90,4 @@ Left out of the table: [Freshsales](https://www.freshworks.com/crm/pricing/) (Gr
 
 ## Checked 26 Dec 2026
 
-Every figure comes from the makers' own pages linked on this page, read on this date, except where marked as our reading. The Pipedrive help centre, Zoho CRM and Freshsales facts, and the HubSpot and Salesforce limits, were read on 27 December 2026.
+Every figure comes from the makers' own pages linked on this page, read on this date, except where marked as our reading. The Pipedrive help centre, Zoho CRM, Freshsales and Attio free-plan facts, and the HubSpot and Salesforce limits, were read on 27 December 2026.
