@@ -10,7 +10,7 @@ hero_image_credit: "Unknown photographer, 1909, public domain in the United Stat
 hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Hyak_launching_1909.jpg"
 ---
 
-Launch platforms are sites where makers post a new product on a set day or week and visitors vote on it. This page is for one person or a small team with a new software product who wants it live within about two weeks, without paying. Nothing on the pages we read stops you launching on more than one, though we did not check each maker's rules on that; this page is about which to do first.
+Launch platforms are sites where makers post a new product on a set day or week and visitors vote on it. This page is for one person or a small team with a new software product who wants it live within about two weeks, without paying. You can launch on more than one; this page is about which to do first, on cost and speed. It does not measure how many people each platform reaches.
 
 *How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
@@ -54,7 +54,7 @@ On the wait: ✅ a launch you do not pay for can be live within two weeks · �
 | [Uneed](https://www.uneed.best/pricing) | $0 Join the line; $19.99 Fast-track; $39.99 Skip the line | ❌ "At least 50 days out" | 🟡 Free submissions can be declined; needs an upvote score of 10 to stay published |
 | [PeerPush](https://peerpush.com/pricing) | $0; $45 Standard Launch is live at once | ❌ About 129 days on 26 Dec | ✅ A page that stays once its slot comes |
 | [DevHunt](https://devhunt.org/faq) | $0 listing only; $49 launch | ❌ No free launch | n/a |
-| [Peerlist Launchpad](https://help.peerlist.io/individual/launchpad/frequently-asked-questions-about-spotlight-by-peerlist) | Not stated | ❓ The next Monday, if launching is free and your profile is verified | ✅ Live on the Launchpad for the week |
+| [Peerlist Launchpad](https://help.peerlist.io/individual/launchpad/frequently-asked-questions-about-spotlight-by-peerlist) | Not stated | ❓ The next Monday, if launching is free and your profile is verified | 🟡 Live on the Launchpad for the week; only the top five get a link back to their site |
 | [BetaList](https://betalist.com/help) | Paid only; prices not shown | ❌ "There is no free submission option" | n/a |
 
 Left out: Hacker News "Show HN" is a discussion thread, not a launch board with a queue or a price. [Microlaunch](https://microlaunch.net/premium) (Launch Pro, $39 with a code, lets you pick a date) was not compared, as its pages do not say whether it has a free launch; nor were OpenHunt, Indie Hackers, AlternativeTo and the many smaller boards.

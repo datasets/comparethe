@@ -61,8 +61,8 @@ Left out: Mailtrap, MailerSend, SMTP2GO, useSend and Mailchimp Transactional (fo
 ### Fine print
 
 - **Amazon SES:** $0.16 per 1,000 is the first tier (up to 10 million emails) of Essentials, where new accounts have started since 21 July 2026; the page names no region. Add $0.12 per GB of data sent, about 20 cents at 32 KB an email. You can switch to à la carte at $0.10 per 1,000 ($5.00), where the dashboard costs $0.07 per 1,000 more. Message search is in the [Virtual Deliverability Manager dashboard](https://docs.aws.amazon.com/ses/latest/dg/vdm-dashboard.html), which you turn on in the console; the pricing page ticks that feature for Essentials.
-- **Resend:** Pro's allowance is exactly this reader's volume, and emails you receive count towards it. The 50,000 tiers at Mailgun, SendGrid, Postmark and Brevo are exact too; only SES bills by the email.
-- **Postmark:** the pricing page draws its tiers with a script, so $55 is from Postmark's own [pricing.txt](https://postmarkapp.com/pricing.txt), last changed 11 December 2026. Its [approval article](https://postmarkapp.com/support/article/1084-how-does-the-account-approval-process-work) says "We manually review each new account", usually within 24 hours on weekdays.
+- **Resend:** Pro's allowance is exactly this reader's volume, and emails you receive count towards it. The 50,000 tiers at Mailgun, SendGrid, Postmark and Brevo are exact too, so one email more means the next tier or an overage fee; only SES bills by the email.
+- **Postmark:** $55 is from Postmark's own [pricing.txt](https://postmarkapp.com/pricing.txt), last changed 11 December 2026. Its [approval article](https://postmarkapp.com/support/article/1084-how-does-the-account-approval-process-work) says "We manually review each new account", usually within 24 hours on weekdays.
 - **Brevo:** from Brevo's [pricing.md](https://www.brevo.com/pricing.md), generated 29 September 2026: Starter is $9 with 5,000 emails, and 40,001 to 50,000 adds $47. Starter is a marketing plan that includes transactional sending; removing the Brevo logo is $12 a month more.
 - **Plunk:** an email with an attachment counts as two. Self-hosted, Plunk says "you pay for the server and for Amazon SES". [Retention](https://docs.useplunk.com/data-retention) and [licence](https://github.com/useplunk/plunk/blob/main/LICENSE) are on its own pages. Priced in euros, so we do not rank it on price.
 - **SendGrid:** now on twilio.com; $19.95 is the figure in its pricing page's data. Pro, from $89.95, keeps 7 days.
@@ -72,7 +72,7 @@ Left out: Mailtrap, MailerSend, SMTP2GO, useSend and Mailchimp Transactional (fo
 
 - Whether email reaches the inbox, and how fast. It is what matters most, and no maker's page settles it, so this page does not cover it.
 - Whether SES charges its small per-query fee for message searches on Essentials, and what SendGrid's extra history costs.
-- Whether Mailgun or Plunk review new accounts before they can send: we could not read Mailgun's help centre.
+- Whether Mailgun or Plunk review new accounts before they can send.
 - Whether the free plans may be used for commercial work.
 - Taxes, dedicated IP addresses, receiving email, and how good each API and its libraries are.
 

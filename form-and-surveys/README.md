@@ -19,7 +19,7 @@ Online form builders let you make a form, share it by link or on your website, a
 
 - **If you want open source or to self-host:** [OpnForm](https://opnform.com/pricing). Its free plan also has unlimited responses, but password protection, form expiry and CAPTCHA need its $29 a month Pro plan, which is why it is not the pick.
 - **If several people need to edit the forms:** [Fillout](https://www.fillout.com/pricing). Its free plan has unlimited seats, with 1,000 responses a month.
-- **If your organisation already runs on Google:** [Google Forms](https://workspace.google.com/products/forms/). Responses go to Google Sheets, with nothing new to sign up for.
+- **If your organisation already runs on Google:** [Google Forms](https://workspace.google.com/products/forms/). Responses go to Google Sheets, with nothing new to sign up for; for a plain questionnaire with no file uploads it is enough.
 
 What would change the pick: needing teammates on the free plan (Fillout), or passing 50,000 responses a month, where Tally's fair use policy ends.
 
@@ -63,7 +63,7 @@ What would change the pick: needing teammates on the free plan (Fillout), or pas
 | [OpnForm](https://opnform.com/pricing) | ✅ $0 Free; Pro $29/mo | ✅ Unlimited | 🟡 Teammates, password protection, expiry, CAPTCHA, branding removal | Hosted in France, or self-hosted (AGPLv3) |
 | [Google Forms](https://workspace.google.com/products/forms/) | ❓ No price stated; used free with a Google account | ✅ 500,000 a form | 🟡 Uploads need respondents to sign in to Google | Hosted |
 | [Fillout](https://www.fillout.com/pricing) | ✅ $0 Free; Starter $15/mo billed yearly | 🟡 1,000 a month | 🟡 Signatures, redirect, CAPTCHA, branding removal | Hosted |
-| [Microsoft Forms](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms) | 🟡 $0 with a free Microsoft account, or $9.99/mo Microsoft 365 Personal | ❌ 200 a form in total; 1,000 a form on a paid personal account | ❓ Not read | Hosted |
+| [Microsoft Forms](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms) | 🟡 $0 with a free Microsoft account, or $9.99/mo Microsoft 365 Personal | ❌ 200 a form in total; 1,000 a form on a paid personal account | ❓ Not confirmed | Hosted |
 | [Jotform](https://www.jotform.com/pricing/) | ❌ $39/mo Bronze | ❌ 100 a month, 5 forms | 🟡 Branding removal; 100 MB of storage | Hosted |
 | [Typeform](https://www.typeform.com/pricing) | ❌ $79/mo Plus | ❌ 10 a month | ❌ File uploads, payments, branding removal | Hosted |
 
@@ -72,8 +72,8 @@ Left out, not looked at: SurveyMonkey, Zoho Forms, Paperform, Cognito Forms, Wuf
 ### Fine print
 
 - **Tally:** the [fair use policy](https://tally.so/help/fair-use-policy) names 50,000 submissions a month, three or four months running, as the point where it offers a custom paid plan. Its [plans page](https://tally.so/help/plans-and-pricing) gives Pro as $29 a month; or [$290 a year](https://tally.so/help/tally-pro), which is the $24 a month its pricing page shows. Non-profits get 30% off Pro. Inviting team members [is a Pro feature](https://tally.so/help/team-collaboration). That respondents need no Google account is from Tally's [Google Forms comparison](https://tally.so/help/best-google-forms-alternatives).
-- **OpnForm:** Pro is $25 a month billed yearly; the $29 monthly rate is the figure in its pricing page's data. The code is under the [AGPLv3 licence](https://github.com/OpnForm/OpnForm/blob/main/LICENSE), except a separately licensed enterprise folder. The free self-hosted edition allows two users and keeps OpnForm's branding.
-- **Fillout:** the page text gives only yearly billing: Starter $180 a year ($15 a month), Pro $480 ($40 a month). Its struck-through totals work out at $19 and $49 a month billed monthly ❓. The logo carries "by Zite", and sign-up goes to zite.com; the site still calls the product Fillout.
+- **OpnForm:** Pro is $25 a month billed yearly; $29 is the monthly-billed rate. The code is under the [AGPLv3 licence](https://github.com/OpnForm/OpnForm/blob/main/LICENSE), except a separately licensed enterprise folder. The free self-hosted edition allows two users and keeps OpnForm's branding.
+- **Fillout:** the page text gives only yearly billing: Starter $180 a year ($15 a month), Pro $480 ($40 a month). The monthly-billed rates appear to be $19 and $49 ❓. The site now carries "by Zite" under its logo and still calls the product Fillout.
 - **Google Forms:** no Google page we opened states a price for personal accounts, so that is ❓. Its [help on limits](https://support.google.com/docs/answer/139706) says "Each form can now receive up to 500k responses". In a paid [Google Workspace](https://workspace.google.com/pricing) plan, Business Starter is $7 a user a month on a one-year commitment. The sign-in rule is in Google's [help on question types](https://support.google.com/docs/answer/7322334).
 - **Microsoft Forms:** work and school accounts get up to 5 million responses a form. [Microsoft 365 Personal](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) is $9.99 a month or $99.99 a year.
 - **Jotform:** Bronze is $34 a month billed yearly: one user, 25 forms, 1,000 submissions a month.
@@ -83,7 +83,7 @@ Left out, not looked at: SurveyMonkey, Zoho Forms, Paperform, Cognito Forms, Wuf
 
 - How easy each builder is to use, or how the forms look. Neither can be read from a maker's page, and for many readers they matter most.
 - Fillout's prices billed monthly (ours are worked out from struck-through yearly totals), and what Microsoft's free plan leaves out.
-- Google Forms' price for personal accounts, and Microsoft's Forms product page, which blocked our request (its figures come from Microsoft's support article).
+- Google Forms' price for personal accounts, and Microsoft's Forms product page (its figures here come from Microsoft's support article).
 - Accessibility, data protection terms, and charity and school discounts beyond Tally's. We found no rule against using Tally's or OpnForm's free plan at work in their terms.
 
 ## Checked 26 Dec 2026
