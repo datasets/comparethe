@@ -21,7 +21,7 @@ Readwise Reader (what prompted this — "Weedwise" 😄) does the export side be
 
 ## The efficient frontier: price vs. quality
 
-<Iframe data={{ url: "ebook-readers-price-vs-quality.html" }} style={{ width: "100%", height: "660px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "ebook-readers-price-vs-quality.html" }} style={{ width: "100%", height: "1550px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 [Open the interactive chart →](https://datahub.io/compare/e-book-readers/_r/-/ebook-readers-price-vs-quality.html)
 

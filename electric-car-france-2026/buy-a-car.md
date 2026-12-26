@@ -2,7 +2,7 @@
 title: "Buy a Car"
 ---
 
-The umbrella page for car-buying research on CompareThe＿ — facts and figures over reviews and opinions, a real price-vs-quality frontier instead of "it depends on your needs." One project lives here so far; more can land here as they happen (other countries, other vehicle types, whatever comes up next).
+The umbrella page for car-buying research on CompareThe — facts and figures over reviews and opinions, a real price-vs-quality frontier instead of "it depends on your needs." One project lives here so far; more can land here as they happen (other countries, other vehicle types, whatever comes up next).
 
 <p style={{ fontSize: "11px", fontWeight: "700", letterSpacing: "0.06em", textTransform: "uppercase", color: "#2a78d6", margin: "0 0 12px" }}>Current project</p>
 

@@ -4,7 +4,7 @@ description: "Facts and figures, sourced, on buying an EV in France, new or seco
 date: 2026-08-16
 ---
 
-*Part of [Buy a Car](buy-a-car.md) — CompareThe＿'s umbrella page for car-buying research.*
+*Part of [Buy a Car](buy-a-car.md) — CompareThe's umbrella page for car-buying research.*
 
 Facts and figures, sourced, instead of spammy SEO listicles or "it depends on your needs." I'm in the market for an EV in France — new or secondhand, open budget, no segment preference — and the real picture turned out to be two households' worth of car, not one: a cheap runabout for short local trips, and a nicer everyday family car. Of the 24 new-car trims surveyed, only 8 are actually efficient — everything else is beaten on both price *and* range by something already on this list. That frontier, and Euro NCAP safety data that reshuffled the "obvious" cheap picks more than price did, are the two things that decided this.
 
@@ -56,7 +56,7 @@ Twenty-four new-car trims, city car to premium SUV, plotted on starting price ag
 
 **A necessary caveat before reading too much into that ★ list: both axes on this chart are stand-ins, not the real thing.** The Dacia Spring anchors this frontier's cheap end on price and range alone — and it's a 1-star Euro NCAP car, ruled out for family use in Track A below. The used-market version of this same chart ([06](https://datahub.io/compare/electric-car-france-2026/_r/-/06-secondhand-price-vs-mileage.html)) makes it starker: once real secondhand listings are added, its frontier collapses to just two points, Dolphin Surf and Dacia Spring, with the Spring dominating on price at every mileage out to 160,000km. And "price" itself is the wrong x-axis on both charts — it's sticker price, not annualized cost of ownership, so a car with steep depreciation can look like a bargain here and not be one. Full notes on both problems: [12 — toward a real price/quality frontier](12-weighted-quality-score-notes.md).
 
-<Iframe data={{ url: "03-price-range-sketch.html" }} style={{ width: "100%", height: "660px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "03-price-range-sketch.html" }} style={{ width: "100%", height: "2040px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 [Open the interactive chart →](https://datahub.io/compare/electric-car-france-2026/_r/-/03-price-range-sketch.html)
 
@@ -96,7 +96,7 @@ Trim matters enormously with the Model 3/Y — Grande Autonomie or Performance i
 
 Sticker price isn't the number that matters — depreciation over those 5 years usually dwarfs everything else. Entry basis matches how this project actually recommends buying each car (new where that's the pick, near-new secondhand for the Leaf, which isn't sold new in France in 2026). Two findings worth flagging, not settling: a secondhand **Leaf comes out cheapest of all 8**, beating even the Dacia Spring, because entering already-depreciated avoids the steep early loss every new-bought car takes; and **Model Y currently beats Model 3** on 5-year cost — real but thin data (one listing each), so treat that one as provisional.
 
-<Iframe data={{ url: "13-five-year-cost-of-ownership.html" }} style={{ width: "100%", height: "760px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "13-five-year-cost-of-ownership.html" }} style={{ width: "100%", height: "1810px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 [Open the interactive chart →](https://datahub.io/compare/electric-car-france-2026/_r/-/13-five-year-cost-of-ownership.html)
 
