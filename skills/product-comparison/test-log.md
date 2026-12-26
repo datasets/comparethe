@@ -72,4 +72,14 @@ What it showed: the skill works for hardware with a paragraph of extra rules, no
 
 Then a fresh agent critiqued the skill itself against this log. It found thirteen places where rules pulled against each other (one pick against a fork; marks on a price column; a 1,300-word limit no page met; "What is the best…" in the template after the rule against it; three meanings of ❓), most of the common mistakes repeating a step, and a check brief that left out what later checkers had to be told. `SKILL.md` and `references/check.md` were rewritten: the reader's read is named as the real test, the writer checks their own marks and sums before handing over, the answer may be a choice of two, the length is 1,500 words, and there are three briefs to paste (checker, second pass, reader). The rewritten skill has not yet been used to write a page.
 
-Not yet tested: the rewritten skill on a new page; a page on a topic with no folder at all; a refresh of a page made with the skill.
+## 26 December 2026: the rewritten skill, first use (product launch platforms)
+
+A fresh writer got only the rewritten skill and a 26-word stub, and stopped after its own self-check (step 8). A fresh checker and a fresh reader were then given the new briefs as written, with nothing added.
+
+- **The writer** produced a page with the answer in the first 155 characters, a title without "best", no testing claims and almost no fetch narration: the faults the rewrite aimed at. It reported sixteen places where the method did not fit or was unclear; the main ones (options that add up, so the answer is "which first"; where a ❓ price sorts; whether switching tools after a refusal is working round it; a `created` date for a stub; cells where a column does not apply) are now in the skill.
+- **The checker**, on the brief alone: 63 claims, 3 wrong, 3 saying more or less than the maker, 5 could not check, 4 marks against the legend. It found, unprompted, what earlier checkers had to be told to look for: the feature confirmed for the wrong plan (the paid alternative "to be sure of a date" was a plan where the maker assigns the date), marks against the legend, a left-out product whose stated reason was false, and the pick resting on two ❓. It ended with "not ready", as the brief asks.
+- **The reader:** "as a trial only". The pick rested on a rival's price being unstated, not on a difference between the products.
+
+What it showed: the briefs now carry what the conductor used to add by hand. The self-check step did not stop four marks breaking the legend, because the legend itself could not fit every column; that is now a rule. A first draft still does not pass the reader. Three agents and a repair remain the method, not a safety net.
+
+Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.

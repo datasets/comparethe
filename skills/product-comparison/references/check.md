@@ -6,7 +6,7 @@ Two fresh agents see the page before it goes live. Neither gets the writer's not
 
 You are checking a product comparison page before it is published. Your job is to find what is wrong, not to confirm it is right. Do not edit the page and run no git command.
 
-1. Read the page. List every checkable claim: every price (amount, plan name, per user or flat, monthly or yearly, currency), every limit (seats, runs, minutes, gigabytes), every "free", "open source" and licence claim, every platform, every feature the pick or a deciding factor rests on, every "X does not have Y", every sum, and whether each product is still sold under that name.
+1. Read the page. List every checkable claim: every price (amount, plan name, per user or flat, monthly or yearly, currency), every limit (seats, runs, minutes, gigabytes), every "free", "open source" and licence claim, every platform, every feature the pick or a deciding factor rests on, every "X does not have Y", every sum, every reason given for leaving a product out, and whether each product is still sold under that name. The title and description are in scope.
 2. For each, open the maker's own page today (pricing, documentation, changelog, the repository's licence file, terms of use) and find it. Use the link the page gives; if it is dead or does not say, look for the right page on the maker's site. A review, a comparison site, a search result or your own memory is not a source.
 3. Be hardest on the pick:
    - Is each feature confirmed for the plan the page prices, not just for the product? Read that plan's column to the bottom.
@@ -14,7 +14,7 @@ You are checking a product comparison page before it is published. Your job is t
    - Does it rest on a ❓ or on anything under "What we did not check"?
    - Is the page's way out ("if you…, choose B") one most readers would take?
 4. Apply one standard to every row. If one product is marked down for a limit, check each rival for the same limit. If the page says what one maker's terms allow, read the same point in every maker's terms.
-5. Check every mark (✅ 🟡 ❌ ❓) against the legend the page states above its table. A ✅ on a cell that names a limit, a ❌ where the maker simply does not say, or a ❓ where the maker does say, is a fault. For each ❓ and each "What we did not check" line, try once to settle it on another page of the maker's.
+5. Check every mark (✅ 🟡 ❌ ❓) against the legend the page states above its table, column by column: one legend that cannot apply to every marked column is a fault of the page. A ✅ on a cell that names a limit, a ❌ where the maker simply does not say, or a ❓ where the maker does say, is a fault. For each ❓ and each "What we did not check" line, try once to settle it on another page of the maker's.
 6. Redo every sum and unit conversion. Check that a quoted page says as much as the claim it supports, and no more. Where a maker's two pages disagree, say so.
 7. Open every link. Flag dead links, redirects to something else, affiliate or tracking parameters. If there is a hero image, confirm its licence and credit on the image's own page.
 8. Read the page as its named reader. Flag: the made-by line missing; no clear answer; a claim about ourselves nobody could have confirmed ("independent"); a product of DataHub, Datopian or Flowershow shown without saying so; any sentence that says or implies we used or tested something; hype words; a price with no date or plan name; yearly and monthly prices mixed; an account of what happened when the page was made ("refused our request").
@@ -25,7 +25,7 @@ Report a table, worst first:
 | # | Where on the page | What is wrong | The maker's exact words, and the page address |
 |---|---|---|---|
 
-Verdicts: **wrong** (give the right value, quoted), **out of date**, **could not check** (say why), **confirmed**. Then the reader's-eye problems from step 8, and counts: how many claims, how many of each verdict. Say whether the made-by line is true of what you did. End with one line: **ready to publish**, or **not ready** and why.
+Verdicts: **wrong** (give the right value, quoted; a contradiction inside the page or a mark against the legend counts), **out of date**, **the maker does not say** (you read its pages and it is not there), **could not check** (say why), **confirmed**. Then the reader's-eye problems from step 8, and counts: how many claims, how many of each verdict. Say whether the made-by line is true of what you did. End with one line: **ready to publish**, or **not ready** and why.
 
 ## Brief for a second pass
 
