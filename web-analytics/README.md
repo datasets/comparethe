@@ -7,6 +7,12 @@ source: https://github.com/datasets/comparethe/tree/main/web-analytics
 
 Tools that count visitors and pageviews on your website, compared for a small team that launches many small sites (dozens, growing) and wants AI agents to do the analytics work.
 
+*Changed since this page was written (found by an AI agent checking the makers' pages on 27 December 2026; the text below is not yet updated):*
+
+- *Umami Cloud Pro now takes [extra sites at $10 a month per 20](https://umami.is/pricing), so 60 sites would be about $40 a month, not $200. Umami also now has [session replay](https://docs.umami.is/docs/replays) and, on Cloud, a [Search Console link](https://docs.umami.is/docs/cloud/google-search-console).*
+- *Plausible now has its [own MCP server](https://plausible.io/docs/mcp), read-only, on all plans.*
+- *Google's [Analytics MCP](https://github.com/googleanalytics/google-analytics-mcp) can now run as a remote server for several accounts and is no longer labelled experimental.*
+
 ## Our pick
 
 **[Umami](https://umami.is).** One API key lets an agent read stats and create sites. It has an official MCP server, sets no cookies (so no consent banner), and [Flowershow](https://flowershow.app) supports it natively.

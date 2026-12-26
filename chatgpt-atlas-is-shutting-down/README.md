@@ -9,6 +9,8 @@ source: https://github.com/datasets/comparethe/tree/main/chatgpt-atlas-is-shutti
 
 ChatGPT Atlas is shutting down. More precisely, OpenAI says Atlas is scheduled to stop working on **9 August 2026**—not the 20th, as I first thought. I need to move my bookmarks and important open tabs before then because they will not transfer automatically.
 
+*Changed since this was written on 29 July 2026 (found by an AI agent checking the makers' pages on 27 December 2026; the text below is not updated): Atlas [has been retired](https://help.openai.com/en/articles/20001371). [Dia](https://www.diabrowser.com/) is now available for Windows as well as macOS. OpenAI's [cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt) now works on signed-in websites and can use a saved 1Password login. Microsoft says its "Browse with Copilot" preview [has ended](https://support.microsoft.com/en-us/edge/copilot/browse-with-copilot) and moved into Copilot Cowork.*
+
 The obvious question is: what browser should I use instead?
 
 What I liked about Atlas was not merely that it could summarize a webpage. ChatGPT actually lived in the browser. My chats were beside the web, and moving between browsing and talking felt natural. Atlas could also take over the browser for agentic tasks. I did not use that as often, but it was useful and felt like a glimpse of where browsers were going.
