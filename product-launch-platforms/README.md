@@ -10,7 +10,7 @@ hero_image_credit: "Unknown photographer, 1909, public domain in the United Stat
 hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Hyak_launching_1909.jpg"
 ---
 
-Launch platforms are sites where makers post a new product on a set day or week and visitors vote on it. This page is for one person or a small team with a new software product who wants it live within about two weeks, without paying. You can launch on more than one; this page is about which to do first, on cost and speed. It does not measure how many people each platform reaches.
+Launch platforms are sites where makers post a new product on a set day or week and visitors vote on it. This page is for one person or a small team with a new software product who wants it live within about two weeks, without paying. Makers often launch on more than one; this page is about which to do first, on cost and speed. It does not measure how many people each platform reaches.
 
 *How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
