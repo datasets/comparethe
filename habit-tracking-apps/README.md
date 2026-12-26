@@ -69,7 +69,7 @@ Left out: we could not find **Habituator** in the US App Store on 26 December 20
 - **Habitica:** the [App Store listing](https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113) says it "can be fully enjoyed for free". Its [Google Play listing](https://play.google.com/store/apps/details?id=com.habitrpg.android.habitica) is marked "Contains ads". We could not confirm whether it needs an account.
 - **Streaks:** $5.99 on the [US App Store](https://apps.apple.com/us/app/streaks/id963034692); its own site calls it "a one-time purchase, with no subscription". Its [support page](https://streaks.app/support/) says tasks sync through your own iCloud account.
 - **Habitify:** its pricing page gives Premium as $2.49 a month billed yearly or $59.99 once. Its [App Store listing](https://apps.apple.com/us/app/habitify-habit-tracker/id1111447047) shows other prices (Pro monthly $8.99, yearly $49.99, lifetime $59.99 and $119.99). The maker's pages disagree, so the paid price is ❓.
-- **Habit Tracker (InnerGrow):** a note on this page from December 2024, not ours, said "Up to five habits on free plan". Its listing states no limit today, so we could not confirm it; if it holds, it allows one more free habit than HabitKit on iPhone.
+- **Habit Tracker (InnerGrow):** its listing states no free-plan limit today; an older note gave five habits, which we could not confirm; if it holds, it allows one more free habit than HabitKit on iPhone.
 - **Way of Life:** its [App Store listing](https://apps.apple.com/us/app/way-of-life-habit-tracker/id393159800) says "No maze of paywalls. Everything above is included. Premium simply unlocks unlimited habits", but neither the listing nor its site says how many habits are free. [Google Play listing](https://play.google.com/store/apps/details?id=com.wayoflife.app).
 
 ## What we did not check
@@ -78,7 +78,7 @@ Left out: we could not find **Habituator** in the US App Store on 26 December 20
 - Which of the several App Store prices for HabitKit Pro, Habitify, Do Habits and Way of Life is the current one.
 - How many habits Way of Life and Habit Tracker (InnerGrow) allow free, and what Do Habits' free version leaves out: their makers do not say.
 - Whether Habitica, Habitify, Do Habits, Way of Life and Habit Tracker (InnerGrow) need an account. HabitKit, Loop and Streaks say they do not.
-- Why Habituator is no longer in the US App Store, and what stickK offers: its site refused our request.
+- What stickK offers, and why Habituator is no longer in the US App Store.
 
 ## Checked 26 Dec 2026
 

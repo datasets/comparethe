@@ -15,7 +15,7 @@ Workflow automation tools (Zapier and its alternatives) watch one app for an eve
 
 ## Our pick
 
-**[Activepieces](https://www.activepieces.com/pricing)**, Free plan, $0 for up to 5 users and 1,000 runs a month; then Plus, $20 a month flat for 10,000 runs. It is the only option here whose free plan covers five people and any number of workflows, and it counts a whole run as one credit, so adding a step does not add to the bill. Activepieces itself describes Free as "meant for exploring the product and building lightweight automations", with community support only, and runs past the 1,000 wait for the next month, which is about what this reader needs; a sixth person means the Team plan at $200 a month.
+**[Activepieces](https://www.activepieces.com/pricing)**, Free plan, $0 for up to 5 users and 1,000 runs a month; then Plus, $20 a month flat for 10,000 runs. It is the only option here whose free plan covers five people and any number of workflows, and it counts a whole run as one credit, so adding a step does not add to the bill. Activepieces itself describes Free as "meant for exploring the product and building lightweight automations", with community support only, and runs past the 1,000 wait for the next month: enough for a few workflows that run a few hundred times a month between them, not for one that must never miss; a sixth person means the Team plan at $200 a month.
 
 - **If an app you use is not on [Activepieces' list](https://www.activepieces.com/pieces):** [Make](https://www.make.com/en/pricing), Core plan, shown at $9 a month for 10,000 credits. About 3,500 apps and no charge per user. The two are close, and Make is the cheaper paid plan, but its free plan stops at two active scenarios and it [counts each step](https://help.make.com/how-features-use-credits), not each run.
 - **If you need the longest list of apps and can pay for it:** [Zapier](https://zapier.com/pricing), Team plan, $103.50 a month for 2,000 tasks and 25 users. Its $29.99 Professional plan has one seat.
@@ -62,16 +62,16 @@ Left out: Zoho Flow (its pricing page showed us plans but no amounts), Workato a
 ### Fine print
 
 - **Activepieces:** on Free, runs past the allowance wait for the next month. The [licence file](https://github.com/activepieces/activepieces/blob/main/LICENSE) puts the code under MIT except the enterprise folders; the maker says the self-hosted Community Edition is "the automation core on its own", so do not assume it matches the hosted plans.
-- **n8n:** the pricing page showed us euros, with €24 billed monthly in the page's own plan data; we could not find a dollar price. The [Community Edition](https://docs.n8n.io/deploy/host-n8n/community-edition-features) leaves out sharing, and its [licence](https://github.com/n8n-io/n8n/blob/master/LICENSE.md) allows use "only for your own internal business purposes or for non-commercial or personal use". Connector count from its [integrations page](https://n8n.io/integrations/).
+- **n8n:** the price we could read is in euros, €24 billed monthly; we found no dollar price. The [Community Edition](https://docs.n8n.io/deploy/host-n8n/community-edition-features) leaves out sharing, and its [licence](https://github.com/n8n-io/n8n/blob/master/LICENSE.md) allows use "only for your own internal business purposes or for non-commercial or personal use". Connector count from its [integrations page](https://n8n.io/integrations/).
 - **Make:** the pricing page shows Core's $9 beside a monthly or annual switch. We read that as the yearly-billing rate and could not confirm the monthly-billing price, which will be higher. Its figures were confirmed once, not twice.
 - **Pabbly Connect:** the plan cards say "Unlimited Team Members", but a note on the Free and Standard cards reads "You won't be able to access the team member feature in the monthly plans".
-- **Zapier:** the page shows the annual rates ($69 for Team); the monthly figures are in its plan data.
+- **Zapier:** the page shows the annual rates ($69 for Team); the monthly figures are on the same page, behind its billing switch.
 - **Power Automate:** Premium is "$15.00 user/month, paid yearly"; we multiplied by five.
 - **IFTTT:** the page does not say how many credits a run takes.
 
 ## What we did not check
 
-- Make's pricing page a second time: it refused our independent check, so Make's prices and limits here were read once. Its monthly-billed price, n8n's price in dollars and how many credits an IFTTT run uses are not confirmed.
+- Make's prices and limits a second time: they were confirmed once. Its monthly-billed price, n8n's price in dollars and how many credits an IFTTT run uses are not confirmed.
 - Which is easiest for a non-developer: we did not build a workflow in any of them.
 - Whether each tool has a connector for the apps you use. The counts are the makers' own and they count differently.
 - Whether Activepieces' Free plan and the free plans of Make, Zapier and IFTTT may be used for business: the pricing pages do not restrict it, but we did not read the terms of service.

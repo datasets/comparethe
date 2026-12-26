@@ -21,7 +21,7 @@ Hosted website builders let you make and run a site without a server of your own
 - **If you want open source or to self-host:** WordPress itself is [GPL software](https://wordpress.org/about/license/) you can run on any host. [Ghost](https://ghost.org/pricing/) is also open source, and is sold hosted as Ghost(Pro).
 - **If you would rather have no storage cap and can pay more:** Squarespace Basic, $19 a month billed yearly; its pricing page promises "no caps on your bandwidth or storage usage".
 
-What would change the pick: selling online, since several of these plans limit or charge extra for payments.
+What would change the pick: selling online. Personal has no payment buttons, several of these plans limit or charge extra for payments, and we did not compare store fees, so this page does not name a pick for a shop.
 
 ## What we compared on
 
@@ -65,8 +65,8 @@ Left out: [Carrd](https://carrd.com/pro) (from $19 a year, but it makes one-page
 - **Squarespace:** the dollar figures are from [Squarespace's own cost guide](https://www.squarespace.com/blog/how-much-does-a-website-cost) of 21 December 2026: "$19 to $99 per month when billed annually, or $25 to $139 per month when billed monthly". We infer that $25 is Basic, hence the ❓. Basic adds a 2% fee on store sales. [Page limits](https://support.squarespace.com/hc/en-us/articles/206543087-Page-limits); [export](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content).
 - **Wix:** dollar prices are from [Wix's plans guide](https://www.wix.com/blog/wix-premium-plans) of 16 December 2026. Light cannot accept payments. [Page limits](https://support.wix.com/en/article/cms-creating-unlimited-site-pages-with-a-dynamic-page); [hosting](https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere): a site "needs to be hosted and operated on Wix's servers".
 - **Hostinger:** its page prices only a 48-month term, paid at once. $143.52 for 48 months works out at $2.99 a month, then "renews at $10.99/mo for 12 months". Its help pages now call the product Hostinger AI Builder. [Moving content](https://www.hostinger.com/support/11767392-hostinger-ai-builder-manual-mode-moving-your-content/).
-- **Ghost(Pro):** the pricing page's markup holds both rates, $18 billed monthly and $15 billed yearly; Ghost's [comparison with WordPress](https://ghost.org/vs/wordpress/) also says $15. Starter has one built-in theme; custom themes start at the Publisher plan.
-- **Webflow:** the $15 Basic plan ($25 billed monthly) is "for simple sites that don't need a CMS", so a blog needs Premium. The monthly rates sit in the pricing page's markup, behind its billing switch. Exported code leaves CMS content out.
+- **Ghost(Pro):** the pricing page gives both rates, $18 billed monthly and $15 billed yearly; Ghost's [comparison with WordPress](https://ghost.org/vs/wordpress/) also says $15. Starter has one built-in theme; custom themes start at the Publisher plan.
+- **Webflow:** the $15 Basic plan ($25 billed monthly) is "for simple sites that don't need a CMS", so a blog needs Premium. The monthly rates are on the pricing page, behind its billing switch. Exported code leaves CMS content out.
 - **Framer:** [Framer's comparison page](https://www.framer.com/compare/framer-vs-webflow) gives Basic as "$10 per month billed yearly". One help page says Framer "does not offer [HTML export](https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/) for self-hosting"; [another](https://www.framer.com/help/articles/porting-your-data-from-framer/) says you can download a site's files and move them.
 
 ## What we did not check
@@ -75,7 +75,7 @@ Left out: [Carrd](https://carrd.com/pro) (from $19 a year, but it makes one-page
 - Month-to-month dollar prices for Squarespace Basic and Framer Basic.
 - How many people can edit a Hostinger site, whether Ghost limits pages, and which of Framer's two export statements is right.
 - Whether WordPress.com's Free plan may be used for a business.
-- Webflow's help centre refused our request, so its export terms are from its pricing page alone.
+- Webflow's export terms beyond what its pricing page says.
 - Store and payment fees, domain renewal prices and taxes.
 
 See also: [AI website builders](https://datahub.io/compare/ai-website-builders).
