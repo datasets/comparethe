@@ -1,6 +1,6 @@
 # The page
 
-One folder per comparison in `datasets/comparethe`, with a `README.md`. DataHub shows it at `datahub.io/compare/<folder>`. The model to copy is [web-analytics/README.md](../../../web-analytics/README.md).
+One folder per comparison in `datasets/comparethe`, with a `README.md`. DataHub shows it at `datahub.io/compare/<folder>`. The shape comes from [web-analytics/README.md](../../../web-analytics/README.md) (which predates this skill: it calls its head-to-heads "bake-offs" and scores features 1 to 5; follow the shape below where they differ).
 
 ## Frontmatter
 
@@ -84,6 +84,8 @@ Notes on the shape:
 - A head-to-head heading is a search phrase ("Cursor vs Windsurf"). Two or three of them; each ends on a deciding factor.
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Columns that only describe (platforms, what kind of thing it is) can be plain text. Bold the pick's row. Sort by how well each fits the reader, best first: the pick, then by the key criterion, then by price.
 - Say once above the table what the prices are ("one person, billed monthly, US dollars, before tax"). A bare "$" on a maker's page is taken as US dollars unless the page says otherwise.
+- A product sold only per person (no team plan) is priced as one plan each: multiply, and say so in the fine print.
+- First-hand notes kept from the old page go in their own short section, "Notes from the earlier version of this page", just before "What we did not check".
 - "See also" links to other comparisons go in one line just above the `Checked` heading.
 - A cell holds the fact; the fine print holds the qualifications. Keep rows to one line where possible.
 - Old pages often carry screenshots of the makers' sites. Drop them: they date fast and are not ours. The old text stays in git history.
@@ -91,6 +93,7 @@ Notes on the shape:
 
 ## Hard cases
 
+- **The pricing page shows a local currency, or hides the other billing period behind a switch.** Fetch the page itself (`curl -sL -A "DataHub (datahub.io)"`) and search its text and embedded data for the dollar and monthly figures. Say in the fine print where the figure came from. If you cannot find it, ❓.
 - **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it, link it, and say under "What we did not check" that the pricing page itself could not be opened.
 - **No maker page gives it.** Write "not shown" with ❓. Do not fill the gap from a review.
 - **The maker's pages disagree** (two price tables, a feature list against a comparison grid). Give both figures with ❓, link both, and list it under "What we did not check".
@@ -116,7 +119,7 @@ A picture at the top right gives the page some life and becomes its link-preview
 - **What:** a good photograph or drawing of the thing or the activity (a film camera for screen recorders, a telephone switchboard for workflow automation), not a logo, a screenshot or a product shot of one of the options. It should not favour any option. For software, where the thing itself is a screenshot, a historical photograph of the activity is the usual answer (programmers at an early computer for code editors).
 - **Where:** [Wikimedia Commons](https://commons.wikimedia.org) first; also museum and library open collections (the Met, Rijksmuseum, Library of Congress, Smithsonian Open Access), NASA, and Unsplash-style sites only where the licence is clearly stated on the image's page.
 - **Licence:** public domain or CC0 first. CC BY or CC BY-SA is allowed with the credit. Nothing "non-commercial", "no derivatives", "all rights reserved" or unclear. Read the licence on the image's own page; do not trust a search result.
-- **File:** save as `assets/hero.jpg` in the folder, about 1280 pixels wide, under 300 KB, landscape (it is cropped to 3:2). A still photo or drawing, not an SVG or an animation.
+- **File:** save as `assets/hero.jpg` in the folder, about 1280 pixels wide, under 300 KB, landscape. DataHub crops it to 3:2 from the centre, so choose a picture whose subject survives that, or crop it yourself. If it will not fit in 300 KB, lower the quality before the width. A still photo or drawing, not an SVG or an animation.
 - **Credit:** `hero_image_credit` is "Author, licence" (plus the year or place if it helps); `hero_image_credit_url` is the image's own page. `hero_image_alt` says what the picture shows.
 
 To fetch from Commons, ask its API for a 1280-pixel version and identify yourself as `DataHub (datahub.io)` only:
@@ -125,4 +128,4 @@ To fetch from Commons, ask its API for a 1280-pixel version and identify yoursel
 curl -s -A "DataHub (datahub.io)" "https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME.jpg&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json"
 ```
 
-The answer gives `thumburl` (download that; it may carry `?utm_…` parameters, which is fine for a download but never paste it into the page), and `LicenseShortName`, `Artist` and `UsageTerms` for the credit. If the file is over 300 KB, shrink it: `sips -s format jpeg -s formatOptions 70 --resampleWidth 1280 in.jpg --out assets/hero.jpg`.
+If Commons search says it is busy, list a category instead (`generator=categorymembers&gcmtitle=Category:NAME&gcmtype=file`). The answer gives `thumburl` (download that; it may carry `?utm_…` parameters, which is fine for a download but never paste it into the page), and `LicenseShortName`, `Artist` and `UsageTerms` for the credit. If the file is over 300 KB, shrink it: `sips -s format jpeg -s formatOptions 70 --resampleWidth 1280 in.jpg --out assets/hero.jpg`.
