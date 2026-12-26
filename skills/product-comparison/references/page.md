@@ -20,7 +20,7 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
 
 - **title:** the names people search ("A vs B vs C: …") or the category with what the page answers ("…: prices and limits compared"). Not "What is the best…": nobody tested anything. Short: 60 characters at most. No "ultimate guide", no year unless the year is the point. Do not start the body with a `# heading`: DataHub prints the title.
 - **description:** about 200 characters, a little more if renamed products need both names. Search results cut at about 155, so put the pick and the reader first and the list of names after ("Our pick for a team of five: Tool B, $12 a user. Tool A, Tool C and five more compared…"). The names people search for, who it is for, the pick, the date checked. This is the text search engines and link previews show.
-- **date:** the day the facts were checked, not the day the page was first made. `created` is the day the page was first made: keep an old page's, and for a stub use the date of the file's first commit. Drop `updated`.
+- **date:** the day the facts were checked, not the day the page was first made. `created` is the day the page was first made: keep an old page's, and for a stub use the date of the file's first commit (`git log --follow`, in case the folder was renamed). If the work runs past midnight, print the day the facts were read. Drop `updated`.
 - **source:** the folder's address on GitHub.
 
 ## Shape
