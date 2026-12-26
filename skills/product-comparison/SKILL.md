@@ -20,7 +20,7 @@ Turn a topic ("screen recorders") into a page a stranger can act on and check: w
 
 ## Steps
 
-1. **Name the reader and the need** in one sentence, hard limits included: "a team of up to five who send screen-and-camera videos by link, on Mac or Windows". Take the need most people searching the category have. Where the bill depends on size (people, emails, gigabytes), give the reader a number, chosen where the makers' free and cheapest plans divide.
+1. **Name the reader and the need** in one sentence, hard limits included: "a team of up to five who send screen-and-camera videos by link, on Mac or Windows". Take the need most people searching the category have. Where the bill depends on size (people, emails, gigabytes), give the reader a number, chosen where the makers' free and cheapest plans divide; where it depends on something else (a deadline, a budget), give that.
 2. **Name the category as people search it** and search it with "vs" and "alternatives", for names and questions only: prices in search results are stale. Title the page "A vs B vs C: …" or "…: prices and limits compared", never "What is the best…".
 3. **List candidates widely, then cut** to 5 to 8 for the table. Include the well-known default, the cheapest or free one and an open-source one if there is one. Give one line to each famous name left out, with the honest reason ("not looked at", "its pages could not be read").
 4. **Set 3 to 5 criteria** that a maker's page can answer, and mark the one that decides as key. Price is always one, for the reader's scale ("5 people, billed monthly"), and is often the key one. If what readers care about most cannot be read anywhere (picture quality, ease of use), say so first under "What we did not check".
@@ -29,8 +29,9 @@ Turn a topic ("screen recorders") into a page a stranger can act on and check: w
    - No row may tie or beat it on price and on the key criterion. If one does, name what else decides it and make that a criterion with a column, or change the answer.
    - It may not rest on a ❓ or on anything under "What we did not check".
    - If the way out you offer ("if you would never run a server, choose B") is one most readers would take, B is the answer or the page is a choice of two: write it that way in the pick line and the description.
+   - Where the options add up and a reader may use several (places to launch, places to post), answer "which first" and say so.
    - Say what the pick does not give you, up to three "if you…" alternatives, and what would change it.
-7. **Write the page** to the shape in [references/page.md](references/page.md).
+7. **Write the page** to the shape in [references/page.md](references/page.md), with a credited public-domain hero image if one is quick to find.
 8. **Check your own page before handing it over:** each mark against the legend above the table; every sum and unit; the answer inside the first 155 characters of the description; the word count; every ❓ and every "not checked" line tried once more on another page of the maker's.
 9. **Get it checked by a fresh agent** given only the page and the checker's brief in [references/check.md](references/check.md). Fix what it finds. If the answer or more than a handful of cells change, or it said "not ready", send it back to the same checker.
 10. **Get it read by another fresh agent** as a visitor, with the reader's brief in the same file. Fix what it finds; if the answer changes, back to step 9. After any repair or heavy cut, run both again: a repair is where a new unearned claim comes in.

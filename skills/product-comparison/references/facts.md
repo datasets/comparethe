@@ -11,7 +11,7 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 - **Check both sides of any difference you claim.** "A says an empty check is free" is a difference only if B's pages say otherwise.
 - **For tools a team would use, check whether a free plan may be used at work,** on the pricing page or in the terms, for the pick and the free alternative. If they do not say, list it as not checked.
 - **Tabs are not contradictions.** "Individuals" and "organisations" tabs give two prices for two buyers.
-- If a site blocks you, wants a login or shows a CAPTCHA, do not work round it. Use another page on the maker's site, or mark the fact ❓.
+- If a site blocks you, wants a login or shows a CAPTCHA, do not work round it: a refusal to one tool is a refusal, so do not switch tools or user agents to get past it. Use another page of the maker's (its help centre or documentation on a subdomain counts), or mark the fact ❓.
 
 ## Hard cases
 
@@ -41,4 +41,6 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 - **An offer price beside a regular one** ("$10 a month, normally $20, new customers only"). Show both and say who gets the offer and until when. Rank on what the named reader would pay today, and say in "what would change the pick" what happens when the offer ends.
 - **Where a figure came from, without a story.** The fine print may say which of the maker's pages a figure is on ("from its comparison page"); it does not say what happened to us on the way (blocked, redirected, drawn by script).
 - **The catch is in the terms of use, not the price** (a free plan that licenses your content, for AI training or anything else). Quote the clause; do not paraphrase it into something narrower or wider ("its AI" when the licence can be passed on). Then read the same point in every other maker's terms and give it a column, so no maker is singled out for what others also do. "The terms do not mention it" is not "it does not". Say we took no legal advice.
+- **A maker's own audience or success figures** (visitors, subscribers, "the largest"). They are self-reported and in different units: leave them out, or give one as "by its own count", and never rank on them.
+- **A figure that moves daily** (a queue length, stock, an offer): date it in the cell ("about 129 days on 26 Dec") and do not rest the answer on it.
 - **A physical product.** There is no plan or billing period: use the maker's own US price for one unit, and say so once above the table. Where the maker shows a struck-through price and a lower offer, give both, with the offer's end date if stated; rank on one and say which. Many makers show no price at all (it is left to shops): write "no price shown" with ❓, and the pick cannot claim to be cheapest. Give each specification in the maker's unit (ANSI lumens, ISO lumens) and do not mark or rank across units. A specification sheet or PDF linked from the maker's product page counts as the maker's page. A feature inferred from another ("Netflix" from "Google TV", "no lamp" from "laser") is not the maker's word: find the words or say it is our reading.
