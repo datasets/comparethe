@@ -1,4 +1,8 @@
-# Image storage and hosting
+---
+title: "Image storage and hosting"
+description: "What hosted services are there for hosting and serving images, and potentially other assets like videos or PDFs?"
+date: 2025-01-04
+---
 
 What hosted services are there for hosting and serving images (and potentially other assets like videos or pdfs).
 
@@ -34,10 +38,10 @@ here's the result
 
 ![image](https://github.com/life-itself/community/assets/180658/cd1e3dd7-2104-4bf5-8a7e-4f5f3c2c2575)
 
-# Related
+## Related
 
 Relates to DAMs and digital asset management
 
-# Inbox
+## Inbox
 
 https://github.com/orgs/life-itself/discussions/436

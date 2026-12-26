@@ -11,8 +11,6 @@ event_based_automation: strong
 transactional_overlap: low
 ---
 
-# Userlist
-
 ![Userlist homepage screenshot](https://screenshotit.app/userlist.com)
 
 ## Snapshot

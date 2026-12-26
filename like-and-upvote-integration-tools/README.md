@@ -1,3 +1,9 @@
+---
+title: "Like and Upvote Integration Tools"
+description: "Services (SaaS) that let you quickly add likes, hearts, or upvotes to your website or app."
+date: 2025-08-19
+---
+
 These services (SaaS) let you quickly add likes, hearts, or upvotes to your website or app — the same kind of simple interaction you see on social platforms. Instead of building your own React/Next.js component from scratch, these SaaS offerings provide plug-and-play solutions with tracking, dashboards, and flexible integration options.
  
 ## ClickVote

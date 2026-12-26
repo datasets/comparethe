@@ -1,11 +1,10 @@
 ---
-title: ChatGPT Atlas Is Shutting Down. What Browser Should I Use Instead?
-description: A first-person comparison of ChatGPT's browser, Dia, Comet, Zen, Brave Leo, Chrome AI extensions, and Edge Copilot after Atlas.
+title: "ChatGPT Atlas Is Shutting Down. What Browser Should I Use Instead?"
+description: "A first-person comparison of ChatGPT's browser, Dia, Comet, Zen, Brave Leo, Chrome AI extensions, and Edge Copilot after Atlas."
+date: 2026-07-29
 created: 2026-07-29
 updated: 2026-07-29
 ---
-
-# ChatGPT Atlas Is Shutting Down. What Browser Should I Use Instead?
 
 ChatGPT Atlas is shutting down. More precisely, OpenAI says Atlas is scheduled to stop working on **9 August 2026**—not the 20th, as I first thought. I need to move my bookmarks and important open tabs before then because they will not transfer automatically.
 

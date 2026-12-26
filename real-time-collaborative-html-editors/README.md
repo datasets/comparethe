@@ -1,3 +1,9 @@
+---
+title: "Real-time Collaborative HTML Editors"
+description: "Collaborative editors for creating and previewing live HTML pages or websites, ideally browser-based, real-time, multi-file, and free."
+date: 2025-10-12
+---
+
 Collaborative editors for creating and previewing live HTML pages or websites — ideally browser-based, real-time, multi-file, and free.
 
 In a perfect world this would be "paste-and-go": I just paste, get a url, share it and we're live editing.
@@ -33,7 +39,7 @@ NB: when we say VS Code you can also include all visual studio derived apps e.g.
 
 | Tool                     | Platform                     | Collaboration                          | Live Preview                    | Scope          | Free Tier               | Pros                                                  | Cons / Friction Points                                   |
 | ------------------------ | ---------------------------- | -------------------------------------- | ------------------------------- | -------------- | ----------------------- | ----------------------------------------------------- | -------------------------------------------------------- |
-| **GitHub Codespaces**    | Browser (VS Code-in-browser) | ✅ Via [VS Code Live Share ]([url](https://docs.github.com/en/codespaces/developing-in-a-codespace/working-collaboratively-in-a-codespace))              | ✅ Full web server preview       | Multiple files | ✅ (limited hours/month) | Real VS Code in browser; integrates with GitHub repos | Requires GitHub setup; slower startup                    |
+| **GitHub Codespaces**    | Browser (VS Code-in-browser) | ✅ Via [VS Code Live Share](https://docs.github.com/en/codespaces/developing-in-a-codespace/working-collaboratively-in-a-codespace)              | ✅ Full web server preview       | Multiple files | ✅ (limited hours/month) | Real VS Code in browser; integrates with GitHub repos | Requires GitHub setup; slower startup                    |
 | **CodeSandbox** | Browser IDE | ✅ Real-time collaboration      | ✅ Live preview      | Multiple files | ✅ (limited resources)           | Excellent for frontend projects; slightly heavier |
 
 ### Secondary Options (Online)

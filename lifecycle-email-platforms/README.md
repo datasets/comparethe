@@ -1,13 +1,12 @@
 ---
-title: Lifecycle Email Platforms
-description: Compare lifecycle email tools for onboarding, follow-ups, broadcasts, and event-triggered messaging.
+title: "Lifecycle Email Platforms"
+description: "Compare lifecycle email tools for onboarding, follow-ups, broadcasts, and event-triggered messaging."
+date: 2026-04-18
 ---
-
-# Lifecycle Email Platforms
 
 Lifecycle email platforms help you send the right email to the right person based on signup state, product behavior, list membership, or time-based rules. They sit between raw delivery APIs such as Amazon SES or Postmark and newsletter-first tools that focus on one-off broadcasts. The core job is customer journeys: welcome sequences, onboarding nudges, follow-ups, event-triggered email, and light audience segmentation for SaaS products, courses, and memberships.
 
-Examples in this category include [[Loops]], [[Customer.io]], [[Userlist]], [[Kit]], and [[Brevo]]. Adjacent categories include transactional email APIs such as SES, Resend, and Postmark, plus newsletter and creator platforms such as Beehiiv and Mailchimp.
+Examples in this category include [Loops](loops.md), [Customer.io](customer-io.md), [Userlist](userlist.md), [Kit](kit.md), and [Brevo](brevo.md). Adjacent categories include transactional email APIs such as SES, Resend, and Postmark, plus newsletter and creator platforms such as Beehiiv and Mailchimp.
 
 ## Product Space
 
@@ -64,11 +63,11 @@ Quality ^
 
 | Tool | Sweet spot | Free tier | Typical entry price | Quality | Notes |
 | --- | --- | --- | ---: | ---: | --- |
-| [[Loops]] | Modern SaaS lifecycle email with light newsletters | Yes | ~$49/mo | 4.5 | Clean product, strong fit for startups, good overlap between journeys and broadcasts |
-| [[Customer.io]] | Advanced lifecycle orchestration for product teams | No free plan | Quote / sales-led | 5.0 | Most powerful of this set, but heavier and pricier |
-| [[Userlist]] | SaaS lifecycle email with simpler mental model | Trial only | ~$149/mo | 4.0 | Focused product with strong SaaS fit, but pricey for smaller teams |
-| [[Kit]] | Creator/course email with automations | Yes | ~$29/mo | 4.0 | Best if courses, paid newsletters, or creator funnels matter as much as product journeys |
-| [[Brevo]] | SMB email marketing with automation and transactional overlap | Yes | ~$9/mo | 3.5 | Broad and affordable, but less opinionated around product lifecycle use cases |
+| [Loops](loops.md) | Modern SaaS lifecycle email with light newsletters | Yes | ~$49/mo | 4.5 | Clean product, strong fit for startups, good overlap between journeys and broadcasts |
+| [Customer.io](customer-io.md) | Advanced lifecycle orchestration for product teams | No free plan | Quote / sales-led | 5.0 | Most powerful of this set, but heavier and pricier |
+| [Userlist](userlist.md) | SaaS lifecycle email with simpler mental model | Trial only | ~$149/mo | 4.0 | Focused product with strong SaaS fit, but pricey for smaller teams |
+| [Kit](kit.md) | Creator/course email with automations | Yes | ~$29/mo | 4.0 | Best if courses, paid newsletters, or creator funnels matter as much as product journeys |
+| [Brevo](brevo.md) | SMB email marketing with automation and transactional overlap | Yes | ~$9/mo | 3.5 | Broad and affordable, but less opinionated around product lifecycle use cases |
 
 ## Recommendation
 
@@ -90,11 +89,12 @@ Mailchimp and HubSpot matter as reference points, but they are not the center of
 
 ## Provider Pages
 
-- [[Loops]]
-- [[Customer.io]]
-- [[Userlist]]
-- [[Kit]]
-- [[Brevo]]
+- [Loops](loops.md)
+- [Customer.io](customer-io.md)
+- [Userlist](userlist.md)
+- [Kit](kit.md)
+- [Brevo](brevo.md)
+- [Loops vs Resend vs Brevo](loops-vs-resend-vs-brevo.md)
 
 ## Sources
 

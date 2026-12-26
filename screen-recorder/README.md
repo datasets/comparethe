@@ -1,4 +1,8 @@
-# Screen Recorder apps
+---
+title: "Screen Recorder apps"
+description: "Screen recording tools for capturing, editing, and sharing video messages that combine screen content with webcam footage."
+date: 2025-07-13
+---
 
 Screen recording tools for capturing, editing, and sharing video messages that combine screen content with webcam footage.
 
@@ -104,7 +108,7 @@ https://clickup.com/features/clips
 
 [^1]: "Clips are available on every plan. If you're on the Free Forever Plan, Clip recordings use storage space." -- https://help.clickup.com/hc/en-us/articles/6311242882967-Record-and-manage-Clip-screen-recordings
 
-# Inbox
+## Inbox
 
 Other options i have not yet investigated.
 

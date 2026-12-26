@@ -1,11 +1,14 @@
 ---
+title: "Cloud Storage Pricing"
+description: "Storage and download prices for cloud storage providers like Amazon S3, Cloudflare R2 etc."
+date: 2025-12-08
 syntax: mdx
 ---
 
 Cloud storage providers like Amazon S3, Cloudflare R2 etc.
 
 <FlatUiTable
-    data={{ url: "/data/cloud-storage-pricing.csv" }}
+    data={{ url: "data/cloud-storage-pricing.csv" }}
 />
 
 ## Data

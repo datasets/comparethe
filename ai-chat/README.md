@@ -1,4 +1,7 @@
 ---
+title: "AI Chat"
+description: "Compare AI chat like ChatGPT, Gemini, Claude etc."
+date: 2025-11-27
 created: 2024-01-06
 updated: 2025-11-27
 ---
@@ -13,7 +16,7 @@ They have a leaderboard where they compute the LLMs ELO and other metrics.
 
 ![image](https://github.com/comparethe/.github/assets/180658/06d669d0-bce4-459c-8954-304201c93c9b)
 
-# Jan 2024
+## Jan 2024
 
 With release of Gemini seen a lot of discussion of type "Is Gemini better/worse than ChatGPT". Also personally interested as i use both an a bit tedious to copy and paste prompts between and then compare.
 

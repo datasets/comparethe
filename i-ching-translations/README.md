@@ -1,3 +1,9 @@
+---
+title: "I Ching Translations"
+description: "Looking for good translations of the I Ching into English, and websites where you can access it and use it."
+date: 2025-10-19
+---
+
 Looking for good translations of the I-Ching into English and/or websites where you can access it and use it.
 
 <img width="320" height="528" alt="I Ching" src="https://github.com/user-attachments/assets/0b22881b-7d82-450f-818d-33419156a774" align="center" />

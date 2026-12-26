@@ -1,8 +1,9 @@
 ---
+title: "E-book Readers (iOS)"
+description: "Which iOS e-book reader has Apple Books-level reading, can highlight and annotate, and gets those highlights out as Markdown, ideally straight into Obsidian? Compared on price and quality."
+date: 2026-08-25
 created: 2026-08-17
 ---
-
-# E-book Readers (iOS)
 
 Looking for something with **Apple Books-level reading UX**, that can **highlight and annotate**, and that gets those highlights **out as Markdown** — ideally straight into Obsidian. Free is great; paid is fine if it's worth it. This is not "best e-reader app" in general — it's specifically the price/quality trade-off for people who want their reading notes to become durable, portable notes, not stuck inside one app.
 
@@ -20,11 +21,9 @@ Readwise Reader (what prompted this — "Weedwise" 😄) does the export side be
 
 ## The efficient frontier: price vs. quality
 
-<div style="margin: 20px 0;">
-  <iframe src="ebook-readers-price-vs-quality.html" style="width:100%; height:660px; border:1px solid #dde1e4; border-radius:10px;" loading="lazy" title="Efficient frontier: price vs. quality, 9 iOS e-book readers"></iframe>
-</div>
+<Iframe data={{ url: "ebook-readers-price-vs-quality.html" }} style={{ width: "100%", height: "660px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-[Open the interactive chart →](ebook-readers-price-vs-quality.html)
+[Open the interactive chart →](https://datahub.io/compare/e-book-readers/_r/-/ebook-readers-price-vs-quality.html)
 
 Three apps sit on the frontier: **Readest** (free, 8.2), **justRead.app** ($30/yr, 8.4), and **Readwise Reader** ($120/yr, 8.8). Apple Books, BookFusion, Kindle, Google Play Books, Neat Reader, and KOReader are all dominated in this scoring — something cheaper (or free) here scores as high or higher.
 

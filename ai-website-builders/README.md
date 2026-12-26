@@ -1,9 +1,10 @@
 ---
+title: "AI Website Builders & Designers"
+description: "Notes on AI website builders and designers: Stitch from Google, lovable.dev, Relume, v0.dev, Framer and screenshot-to-code."
+date: 2025-11-28
 created: 2024-12-06
 updated: 2025-11-28
 ---
-
-# AI Website Builders & Designers
 
 ## Latest 2025-11-28
 

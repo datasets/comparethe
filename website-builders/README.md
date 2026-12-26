@@ -1,4 +1,8 @@
-# Website builders like Squarespace, Framer, Webflow, Wordpress and more ...
+---
+title: "Website builders like Squarespace, Framer, Webflow, Wordpress and more ..."
+description: "Notes on website builders like Squarespace, Framer, Webflow and Wordpress, with pricing and existing comparisons that are good."
+date: 2024-12-22
+---
 
 - https://divhunt.com/
 - Wordpress
@@ -32,7 +36,7 @@ This is a good site ... and a good example of doing comparison (there's this nif
 | Commerce Advanced    | €36          | Save 14% annually | All the tools necessary for the more advanced seller. No transaction fees. |
 
 
-# Dumping stuff here
+## Dumping stuff here
 
 https://www.webcreate.io/website-builders-comparison-hi/
 
@@ -66,7 +70,7 @@ here most people advocated webflow. interesting side comment about framer being 
 
 > Fix is owned by a zio, Framer is just a splash page drag and drop, Webflow lets you create everything you could dream of, and the hosting and all that shit is all on it, no need to separate all your stuff like on Wordpress like its 2009.
 
-# 2024-08-27
+## 2024-08-27
 
 ## Attempt to find a rigorous comparison e.g. someone taking a standard page and implementing it in 3 or 4 different tools
 

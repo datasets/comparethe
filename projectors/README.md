@@ -1,4 +1,7 @@
 ---
+title: "Projectors"
+description: "Projectors for home cinema and outdoors, compared on price, lumens and quality."
+date: 2025-08-20
 created: 2025-08-20
 updated: 2025-08-20
 ---

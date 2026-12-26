@@ -11,8 +11,6 @@ event_based_automation: moderate
 transactional_overlap: low
 ---
 
-# Kit
-
 ![Kit homepage screenshot](https://screenshotit.app/kit.com)
 
 ## Snapshot

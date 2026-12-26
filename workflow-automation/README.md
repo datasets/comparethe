@@ -1,4 +1,8 @@
-# Workflow Automation Tools
+---
+title: "Workflow Automation Tools"
+description: "Workflow automation platforms enable people and organizations to streamline routine digital tasks by connecting different tools and services into coherent, self-running processes."
+date: 2025-10-04
+---
 
 Workflow automation platforms enable people and organizations to streamline routine digital tasks by connecting different tools and services into coherent, self-running processes. They allow users to define triggers (“when this happens”) and actions (“do that”), creating automated chains that move information, send notifications, update databases, or synchronize records across systems.
 
@@ -22,7 +26,7 @@ A new kid in town with a focus on pure typescript/javascript.
 
 <img width="3039" height="2088" alt="image" src="https://github.com/user-attachments/assets/45387d16-3bb4-4ca5-88a2-8cc43085d896" />
 
-# Dimensions (wip)
+## Dimensions (wip)
 
 - Price
 - No-code | Low-code | Know-code

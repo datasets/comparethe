@@ -11,8 +11,6 @@ event_based_automation: excellent
 transactional_overlap: moderate
 ---
 
-# Customer.io
-
 ![Customer.io homepage screenshot](https://screenshotit.app/customer.io)
 
 ## Snapshot

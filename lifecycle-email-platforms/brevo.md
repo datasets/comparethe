@@ -11,8 +11,6 @@ event_based_automation: moderate
 transactional_overlap: strong
 ---
 
-# Brevo
-
 ![Brevo homepage screenshot](https://screenshotit.app/brevo.com)
 
 ## Snapshot

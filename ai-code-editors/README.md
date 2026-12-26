@@ -1,4 +1,8 @@
-# What is the best AI Code Editor?
+---
+title: "What is the best AI Code Editor?"
+description: "Options for an AI code editor: Cursor, Windsurf, IDX (from Google), or Visual Studio Code or similar with a plugin."
+date: 2025-01-08
+---
 
 Options
 
@@ -31,4 +35,4 @@ Options
 
 ## Relates to
 
-- [[AI Website builders]]
+- [AI Website builders](https://datahub.io/compare/ai-website-builders)

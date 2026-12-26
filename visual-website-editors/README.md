@@ -1,3 +1,9 @@
+---
+title: "Visual Website Editors"
+description: "What tools allow for a \"wysiwyg\" like experience with websites, especially jamstack ones?"
+date: 2025-09-01
+---
+
 Visual website editors especially in place editable.
 
 What tools allow for a "wysiwyg" like experience with websites especially jamstack ones?
@@ -44,6 +50,6 @@ https://tiptap.dev
 - TipTap is interesting both in what it is and in its business model
 - Core opensource framework with a paid cloud and pro version
 
-# Other lists
+## Other lists
 
 - https://github.com/stars/anuveyatsu/lists/cms

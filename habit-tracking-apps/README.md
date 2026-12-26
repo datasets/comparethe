@@ -1,8 +1,9 @@
 ---
+title: "Habit tracking apps"
+description: "Looking for something super simple, and preferably free, for tracking just a few habits."
+date: 2024-12-09
 created: 2024-12-07
 ---
-
-# Habit tracking apps
 
 NB: I was looking for something super simple, and preferably free for just a few habits.
 

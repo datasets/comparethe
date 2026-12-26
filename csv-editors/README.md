@@ -1,4 +1,8 @@
-# CSV Editors and Viewers
+---
+title: "CSV Editors and Viewers"
+description: "Ideas for simple apps with good UX for creating and editing tables and CSVs, something like an \"Obsidian for tables\". Even better if open source or able to work offline."
+date: 2025-01-30
+---
 
 Ideas for simple app(s) with good UX for creating & editing tables/csv's 📝 Something like an "Obsidian for tables".
 

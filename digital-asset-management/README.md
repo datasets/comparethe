@@ -1,3 +1,9 @@
+---
+title: "Digital Asset Management"
+description: "Tools and platforms for Digital Asset Management (DAM)."
+date: 2025-11-25
+---
+
 Tools and platforms for Digital Asset Management (DAM).
 
 - Frame.io - is it really a DAM? Does it work for images as well as videos?

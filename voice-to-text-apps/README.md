@@ -1,4 +1,8 @@
-# Voice to Text Apps
+---
+title: "Voice to Text Apps"
+description: "Voice-to-text applications convert spoken language into written text, to support dictation, note-taking, coding, and documentation workflows."
+date: 2025-12-28
+---
 
 Voice-to-text applications convert spoken language into written text, increasingly using modern ASR and LLM tooling to support dictation, note-taking, coding, and documentation workflows.
 

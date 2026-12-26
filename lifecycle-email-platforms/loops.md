@@ -11,8 +11,6 @@ event_based_automation: good
 transactional_overlap: moderate
 ---
 
-# Loops
-
 ![Loops homepage screenshot](https://screenshotit.app/loops.so)
 
 ## Snapshot

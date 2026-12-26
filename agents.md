@@ -12,7 +12,7 @@ Adjacent categories to keep separate:
 - `Newsletter / creator email platforms`: Beehiiv, Substack, Mailchimp, Kit.
 - `CRM / marketing suites`: HubSpot, ActiveCampaign.
 
-Current focus lives in [`Lifecycle Email Platforms/README.md`](./Lifecycle%20Email%20Platforms/README.md).
+Current focus lives in [`lifecycle-email-platforms/README.md`](./lifecycle-email-platforms/README.md).
 
 ## Short Description
 

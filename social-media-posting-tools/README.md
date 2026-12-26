@@ -1,4 +1,8 @@
-# What is the best tool for social media posting?
+---
+title: "What is the best tool for social media posting?"
+description: "Looking for a tool that helps you author social media posts, and schedule and post them on LinkedIn, Facebook, Twitter, Instagram, YouTube and more."
+date: 2025-08-19
+---
 
 **Update: (2025-08-19) https://postiz.com/ is looking pretty good as an open source option. $29/mo**
 
