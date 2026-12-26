@@ -1,5 +1,5 @@
 ---
-title: "Remote podcast recording software: prices compared"
+title: "Zencastr vs Riverside vs Iris.fm: remote podcast recording"
 description: "Cheapest for a host recording remote guests five hours a month: Zencastr, free, if you accept a wide licence over your recordings, AI training included. If not, Iris.fm at $9 a month or Descript at $24. Riverside and others compared. Checked 26 December 2026."
 created: 2026-12-26
 date: 2026-12-26
@@ -18,7 +18,7 @@ Remote podcast recording software lets a host and guests in different places tal
 
 **[Zencastr](https://zencastr.com/pricing)**, its free "Vibecastr" plan, $0, if you accept the licence its terms take over your recordings; if you do not, **[Iris.fm](https://iris.fm/pricing)** Starter at $9 a month or **[Descript](https://www.descript.com/pricing)** Hobbyist at $24.
 
-Zencastr's one self-serve plan is "Free forever" with "Unlimited recording and hosting", "4K video and 48kHz audio" and up to 6 participants, each [recorded on their own device on a separate track](https://zencastr.com/feature/recording). No other product here that meets the need costs less than $9 a month. Zencastr's [terms](https://zencastr.com/terms-of-service) give it, its affiliates and those it licenses to a "transferable, and sublicensable" right to use, publish, distribute and "monetize" your content, "including without limitation for the training, operation, improvement, and fine-tuning of artificial intelligence or machine learning models". We found no way to opt out in the terms; removing a recording does not end rights already granted; and you "represent and warrant" that every guest has consented. In return Zencastr may issue credit, the amount "in its sole and absolute discretion", and guarantees none. Read the terms before you record a guest.
+Zencastr's one self-serve plan is "Free forever" with "Unlimited recording and hosting", "4K video and 48kHz audio" and up to 6 participants, each [recorded on their own device on a separate track](https://zencastr.com/feature/recording). No other product here that meets the need costs less than $9 a month. Zencastr's [terms](https://zencastr.com/terms-of-service) give it, its affiliates and those it licenses to a "transferable, and sublicensable" right to use, publish, distribute and "monetize" your content, "including without limitation for the training, operation, improvement, and fine-tuning of artificial intelligence or machine learning models". We found no way to opt out in the terms; after you remove a recording, rights granted before removal "will continue"; and you "represent and warrant" that every guest has consented. In return Zencastr may issue credit redeemable for cash, the amount "in its sole and absolute discretion", and guarantees none. Read the terms before you record a guest.
 
 - **If you will not grant that, and want the lowest price:** Iris.fm Starter, $9 a month, includes exactly 5 hours, with a separate audio and video file for each of up to 9 people; more time is $5 an hour. Its [terms](https://iris.fm/terms), dated 2020, and [privacy page](https://iris.fm/privacy) do not mention AI training, which is less than a promise not to.
 - **If you want a stated opt-out:** Descript Hobbyist, $24 a month, 5 hours. Its [terms](https://www.descript.com/terms) let it train on what goes into and comes out of its AI tools "unless you have opted out of such use"; they do not say how.
@@ -43,7 +43,7 @@ The pick would change if Zencastr starts charging, or if you or a guest will not
 | **Recording time** | Unlimited | Unlimited, but separate files can be downloaded for 15 hours a month by its plan card (5 by its comparison grid) |
 | **Separate file each, on own device** | Yes | Yes, [recorded locally](https://riverside.com/faq) |
 | **People in a session** | 6 | 10 (9 guests and the host) |
-| **Licence for AI training** | Yes: to Zencastr and anyone it sublicenses to, for any models; no opt-out found | Yes: to Riverside, for its own models; business plans can opt out by written agreement, by its [privacy policy](https://riverside.com/privacy-policy) |
+| **Licence for AI training** | Yes: to Zencastr and anyone it sublicenses to, for AI models generally, "including those that power Zencastr"; no opt-out found | Yes: to Riverside, for its own models; business plans can opt out by written agreement, by its [privacy policy](https://riverside.com/privacy-policy) |
 
 **Deciding factor: price against terms.** Both meet the need, and Zencastr costs $29 a month less. Both makers' terms license your recordings for AI training, but not alike: [Riverside's](https://riverside.com/terms-conditions) is a "limited" licence for "training, testing, developing, and improving Riverside's artificial intelligence and machine learning models", and says third-party providers may not train on what you put into or get out of its AI tools; Zencastr's can be passed on to others.
 
@@ -54,13 +54,13 @@ The pick would change if Zencastr starts charging, or if you or a guest will not
 | Tool | Price | Recording time | Separate file each, on own device | People | AI training in its terms |
 |---|---|---|---|---|---|
 | **[Zencastr](https://zencastr.com/pricing)** | **$0, Vibecastr plan** | ✅ Unlimited | ✅ Audio and video | 6 | ❌ Licensed, and sublicensable; no opt-out found |
-| [Iris.fm](https://iris.fm/pricing) | $9/mo, Starter | 🟡 5 hours, exactly the need; then $5 an hour | ✅ Audio and video | 9 | ❓ Not mentioned (terms dated 2020) |
+| [Iris.fm](https://iris.fm/pricing) | $9/mo, Starter | 🟡 5 hours, exactly the need; then $5 an hour | 🟡 Audio and video, by its home page; not stated plan by plan | 9 | ❓ Not mentioned (terms dated 2020) |
 | [StreamYard](https://streamyard.com/pricing) | $18.99/mo, Essential ($14.99 billed yearly) | ❓ Unlimited on "paid plans" on one page; listed only from Core, $44.99/mo, on another | ✅ Audio and video | 6 on one page, 10 on another | ❓ Not read |
 | [Descript](https://www.descript.com/pricing) (SquadCast is now part of it) | $24/mo, Hobbyist ($16 billed yearly) | 🟡 5 hours, exactly the need | ✅ Audio and video | 10 | 🟡 Its AI tools' input and output, with an opt-out |
 | [Riverside](https://riverside.com/pricing) | $29/mo, Pro ($24 billed yearly) | 🟡 Unlimited, but separate files for 15 hours a month (5 by its grid) | ✅ Audio and video | 10 | 🟡 Licensed for Riverside's own models |
 | [Async](https://async.com/pricing) (podcastle.ai now leads here) | $39.99/mo, Pro | ✅ 20 hours | ❓ Separate tracks, yes; on each device, not readable | 10 | 🟡 Licensed, with an opt-out by email |
-| [Cleanfeed](https://cleanfeed.net/pricing) | $36/mo, Pro, for businesses; $23/mo at its reduced rate | ✅ Unlimited | ❌ Sound only, recorded at the host's end; a track per guest | 32 guests | ✅ Claims no rights; keeps no media |
-| [Zoom](https://www.zoom.com/en/products/virtual-meetings/) | $0, Basic | 🟡 "40 minutes max per meeting" | ❌ [A separate audio file each](https://www.zoom.com/en/blog/using-zoom-for-podcasts/) only, by a 2023 post; video and device not stated | 100 | ✅ Not unless your account authorises it |
+| [Cleanfeed](https://cleanfeed.net/pricing) | $36/mo, Pro (the free Lite plan has no separate tracks), for businesses; $23/mo at its reduced rate | ✅ Unlimited | ❌ Sound only, recorded at the host's end; a track per guest | 32 guests | ✅ Claims no rights; keeps no media |
+| [Zoom](https://www.zoom.com/en/products/virtual-meetings/) | $0, Basic | ❌ "40 minutes max per meeting" | ❌ [A separate audio file each](https://www.zoom.com/en/blog/using-zoom-for-podcasts/) only, by a 2023 post; video and device not stated | 100 | ✅ Not unless your account authorises it |
 
 Left out, not looked at: Google Meet, Microsoft Teams and the open-source Jitsi Meet (meeting tools), and Audacity and GarageBand (they record one computer, not remote guests).
 
@@ -84,4 +84,4 @@ Left out, not looked at: Google Meet, Microsoft Teams and the open-source Jitsi 
 
 ## Checked 26 Dec 2026
 
-Every figure comes from the makers' own pages linked on this page, read on this date.
+Every figure comes from the makers' own pages linked on this page, read on this date. The quotations from makers' terms were checked against those terms the same day.
