@@ -55,7 +55,7 @@ What would change the pick, in a sentence.
 
 ## All options
 
-✅ good · 🟡 OK · ❌ poor · ❓ not confirmed. Prices are for [scale], billed monthly, in US dollars, before tax.
+✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ the maker does not say. Prices are for [scale], billed monthly, in US dollars, before tax.
 
 | Tool | Price | [Key criterion] | … | Platforms |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ Notes on the shape:
 - A one-off price is written as such ("$25 once"), a tool that comes with the operating system as "Included with macOS"; a maker that sells only in another currency keeps it ("€59 once").
 - A product sold only per person (no team plan) is priced as one plan each: multiply, and say so in the fine print.
 - A first-hand note kept from the old page (only one that bears on the choice) goes in the fine print under its product, as a dated quote from "an earlier note on this page, not ours". No section of its own.
-- **Marks.** ✅ means it meets the named reader's need on that criterion, 🟡 that it does with a limit the cell names, ❌ that it does not. Use ❓ only where the maker does not say; a hosted-only service is ❌ on self-hosting, not ❓. Either every cell in a column carries a mark or none does.
+- **Marks.** ✅ means it meets the named reader's need on that criterion, 🟡 that it does with a limit the cell names, ❌ that it does not. Use ❓ only where the maker does not say; a hosted-only service is ❌ on self-hosting, not ❓. Either every cell in a column carries a mark or none does. On price, state the bands above the table ("✅ is $60 a month or less, 🟡 up to $90") or leave the price column unmarked. A row whose price is ❓ sorts last and can never be called dearer or cheaper.
 - A product from the old page that has shut down gets a short paragraph after the picks, with the date and a link to the maker's own notice; it does not go in the table.
 - If the pick differs from the old page's, say so in a sentence under "Our pick".
 - "See also" links to other comparisons go in one line just above the `Checked` heading.

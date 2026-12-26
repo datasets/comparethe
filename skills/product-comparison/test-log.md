@@ -56,4 +56,12 @@ A different fresh agent read the six as a visitor. It would act on two without a
 
 What it showed: one reader's read is not enough after a repair, and the repair writers over-corrected twice (a pick that flipped to the cheapest, unconfirmed option). The reader's read finds different faults from the check every time it is run.
 
-Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill; a physical product.
+## 26 December 2026: a physical product (projectors)
+
+The 2025 projectors page (euro shop prices, scores with no source, three models gone) was remade by a fresh writer with the skill and a few lines on hardware. Reader: a first living-room projector with 4K and Netflix built in, under $1,500. Pick: JMGO N1S 4K.
+
+The check: 68 claims, 1 wrong, 1 out of date, 4 could not check. Not ready at first, for three reasons special to hardware: a row the maker's own store marks as no longer available; a struck-through figure called a "list price", which the maker never calls it, and which the page ranked on (ranked on the day's price the order changed, though not the pick); and two makers' "ISO" brightness figures treated as one unit when only one names the standard. Reworked to rank on what each maker's store charged that day, with end dates; the second pass said ready.
+
+What it showed: the skill works for hardware with a paragraph of extra rules, now in `references/facts.md`. What is different: no plan or billing period; sale prices everywhere, some ending the next day, so the page dates fast; several makers show no price at all; specifications in units that cannot be compared; four of the best-known makers refused the request and are absent; and the thing buyers care about, the picture, cannot be read anywhere.
+
+Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.
