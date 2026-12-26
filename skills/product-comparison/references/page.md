@@ -84,6 +84,7 @@ Notes on the shape:
 - A head-to-head heading is a search phrase ("Cursor vs Windsurf"). Two or three of them; each ends on a deciding factor.
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Columns that only describe (platforms, what kind of thing it is) can be plain text. Bold the pick's row. Sort by how well each fits the reader, best first: the pick, then by the key criterion, then by price.
 - Say once above the table what the prices are ("one person, billed monthly, US dollars, before tax"). A bare "$" on a maker's page is taken as US dollars unless the page says otherwise.
+- A one-off price is written as such ("$25 once"), a tool that comes with the operating system as "Included with macOS"; a maker that sells only in another currency keeps it ("€59 once").
 - A product sold only per person (no team plan) is priced as one plan each: multiply, and say so in the fine print.
 - First-hand notes kept from the old page go in their own short section, "Notes from the earlier version of this page", just before "What we did not check", introduced as the earlier author's notes and not ours.
 - "See also" links to other comparisons go in one line just above the `Checked` heading.
@@ -96,10 +97,11 @@ Notes on the shape:
 - **The pricing page shows a local currency, or hides the other billing period behind a switch.** Fetch the page itself (`curl -sL -A "DataHub (datahub.io)"`) and search its text and embedded data for the dollar and monthly figures. Say in the fine print where the figure came from. If you cannot find it, ❓.
 - **You cannot tell which billing period a figure is for,** or the only figure is in another currency. Give what the page shows, in its own currency, with ❓ and a few words ("€24, billed monthly, as shown to us"). Do not convert.
 - **Your web tool and the fetched page disagree.** The fetched page wins. A figure only the tool's summary gives is ❓.
+- **Ticks in a plan grid are icons,** so the page text does not show which plan has which feature. Use the maker's help or docs article on plans, and look for prices in the page's embedded `offers` data.
 - **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it, link it, and say under "What we did not check" that the pricing page itself could not be opened.
 - **No maker page gives it.** Write "not shown" with ❓. Do not fill the gap from a review.
 - **The maker's pages disagree** (two price tables, a feature list against a comparison grid). Give both figures with ❓, link both, and list it under "What we did not check".
-- **A negative** ("no free plan", "not open source"). Makers rarely say what they lack. Write "Not stated" with ❓ unless a maker page says it (a licence file, a plan grid with the row unticked, a docs page). Where the maker plainly sells only one thing (a hosted service, with no download or licence anywhere on its site), "Hosted only" needs no ❓. If a column would be mostly ❓, drop the column and put the two or three real answers in the fine print.
+- **A negative** ("no free plan", "not open source"). Makers rarely say what they lack. A maker's positive statement that rules it out is enough for ❌ ("Transcription always happens in the cloud" means not on the device). Otherwise write "Not stated" with ❓ unless a maker page says it (a licence file, a plan grid with the row unticked, a docs page). Where the maker plainly sells only one thing (a hosted service, with no download or licence anywhere on its site), "Hosted only" needs no ❓. If a column would be mostly ❓, drop the column and put the two or three real answers in the fine print.
 - **A product on the old page has shut down, or dropped the product in question.** Say so in a short paragraph after the picks, with the date and a link to the maker's own notice. It does not go in the table.
 - **A first-hand note on the old page.** Keep it as a dated quote only if the product still has the same name and owner and the note is clearly the page author's. Otherwise leave it in git history.
 

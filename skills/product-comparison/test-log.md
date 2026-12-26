@@ -1,6 +1,6 @@
 # Test log
 
-## 26 December 2026: first three pages
+## 26 December 2026: first pages
 
 Each page was remade by a fresh agent given only this skill and the old page, then checked by a second fresh agent given only the page and [references/check.md](references/check.md). The writers' feedback and the checkers' findings went back into the skill between runs.
 
@@ -8,6 +8,7 @@ Each page was remade by a fresh agent given only this skill and the old page, th
 |---|---|---|---|---|---|
 | [AI code editors](https://datahub.io/compare/ai-code-editors) | 170 words, four names, screenshots | VS Code with GitHub Copilot Pro | 53 rows, about 90 facts | 6 wrong, 1 out of date, 4 moved links | The pick's plan leaves out each lab's top models, which the page had understated; the page now says so and calls Zed close. A "contradiction" on JetBrains' page was two tabs. |
 | [Screen recorders](https://datahub.io/compare/screen-recorder) | 430 words, a pick with no prices dated | Cap Pro | 37 rows, about 95 facts | 5 wrong, 1 out of date; no wrong price | Two prices marked "not confirmed" were on the makers' own sites; one (ScreenPal) ties the pick on price, so the pick now rests on open source, not cost. |
+| [Workflow automation](https://datahub.io/compare/workflow-automation) | 280 words, three products (two since closed) | Activepieces | 34 rows, about 60 facts | 3 wrong; 9 could not be checked (Make's pricing page refused the checker) | A deciding argument against Make was wrong: both makers treat an empty trigger check as free. A "not confirmed" on Pabbly's seats resolved against it. Make's figures are marked as read once. |
 
 What the writers could not do from the first draft of the skill, now covered: renamed products (Cursor, Windsurf), redirects, a blocked pricing page, a maker whose pages disagree, negatives no maker states, local currencies and yearly-only prices, free plans not licensed for work, where old first-hand notes go.
 
