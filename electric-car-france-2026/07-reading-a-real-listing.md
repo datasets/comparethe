@@ -1,4 +1,6 @@
-# Reading a real listing: Model Y vs. Model 3, and is this actually a good deal?
+---
+title: "Reading a real listing: Model Y vs. Model 3, and is this actually a good deal?"
+---
 
 A real ad turned up on LeBonCoin near me in rural Dordogne while writing this — a good excuse to work through Model Y vs. Model 3 secondhand, and then actually price-check a live listing against the research so far.
 
@@ -6,7 +8,7 @@ A real ad turned up on LeBonCoin near me in rural Dordogne while writing this �
 
 The Y is the Model 3 platform stretched into a compact SUV — same drivetrain family, same Supercharger network, same software, but a hatchback boot and a much bigger load bay (2,100L seats-down vs. the 3's ~650L split trunk/frunk). For a lot of buyers that's the whole decision: SUV-shaped practicality without giving up the EV tech. It's also the best-selling EV in Europe by a wide margin — huge used supply and easy parts/service access, but the least distinctive choice on the road.
 
-Weaknesses next to the 3: worse aerodynamics and more mass for the same battery means roughly 10-15% less real-world range per kWh. It commands a real price premium used — my banded data in [05-secondhand-price-bands.html](05-secondhand-price-bands.html) has the Y running about €4-6k above the equivalent-trim, equivalent-year Model 3 at every point. Bigger tires and brakes push maintenance and tire costs up slightly too.
+Weaknesses next to the 3: worse aerodynamics and more mass for the same battery means roughly 10-15% less real-world range per kWh. It commands a real price premium used — my banded data in [05-secondhand-price-bands.html](https://datahub.io/compare/electric-car-france-2026/_r/-/05-secondhand-price-bands.html) has the Y running about €4-6k above the equivalent-trim, equivalent-year Model 3 at every point. Bigger tires and brakes push maintenance and tire costs up slightly too.
 
 Would I consider it secondhand? Yes — but I'd steer away from **Performance** unless the acceleration itself is the point. Performance adds real cost (purchase price, and French insurance — high-power EVs land in higher tariff bands) for a spec that doesn't touch daily TCO at all: similar-to-slightly-worse range than Long Range AWD (extra weight from the performance hardware, wider tires with more rolling resistance), and tires that wear faster and cost more to replace. Long Range AWD beats Performance on every axis except a 3-second 0-100 you'll use approximately never on French roads. Base Propulsion (RWD) is the cheapest entry but loses AWD traction, which matters more for an SUV than a sedan anywhere with real winters or unpaved roads.
 
@@ -16,7 +18,7 @@ Would I consider it secondhand? Yes — but I'd steer away from **Performance** 
 
 **2023 Model Y, "534ch Performance," 79kWh, 50,589km, €34,990, Pro seller, Dordogne.** First hurdle for anyone not already deep in EV specs: "534ch Performance, 79kWh" needs decoding before you can compare it to anything. The number is a French fiscal/marketing power figure, not literal horsepower — it decodes as the dual-motor **Performance** trim on the Long Range battery pack.
 
-Against the sourced band for Performance 2022-2023 in [05-secondhand-price-bands.html](05-secondhand-price-bands.html) — **€38,000-47,000, 20-50k km** — this listing is priced meaningfully below the band, by roughly €3-12k depending on where a 50,589km car should sit within it. Two independent signals point the same direction: LeBonCoin's own "Bonne affaire" badge (trained on live comparable listings, not aggregator summaries), and the fact that it undercuts my own sourced numbers. That's a reasonable basis to think it's genuinely underpriced — held lightly, since my bands are themselves aggregator-summary estimates, not live-market ground truth.
+Against the sourced band for Performance 2022-2023 in [05-secondhand-price-bands.html](https://datahub.io/compare/electric-car-france-2026/_r/-/05-secondhand-price-bands.html) — **€38,000-47,000, 20-50k km** — this listing is priced meaningfully below the band, by roughly €3-12k depending on where a 50,589km car should sit within it. Two independent signals point the same direction: LeBonCoin's own "Bonne affaire" badge (trained on live comparable listings, not aggregator summaries), and the fact that it undercuts my own sourced numbers. That's a reasonable basis to think it's genuinely underpriced — held lightly, since my bands are themselves aggregator-summary estimates, not live-market ground truth.
 
 **What could explain the gap, without it being a red flag:**
 

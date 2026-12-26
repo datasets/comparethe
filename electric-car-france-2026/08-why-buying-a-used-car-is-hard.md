@@ -1,4 +1,6 @@
-# Why it's hard to tell if a used car is a good deal
+---
+title: "Why it's hard to tell if a used car is a good deal"
+---
 
 **Stub — this is the seed of what might eventually become its own CompareThe piece, not specific to EVs.** For now it lives alongside the electric-car research since that's where the problem showed up.
 
@@ -7,7 +9,7 @@
 A used-car ad gives you a spec string, a price, and a few photos. Working out whether that price is actually good requires things the ad never gives you:
 
 - **Jargon decoding.** "534ch Performance, 79kWh" isn't self-explanatory — it takes knowing the model line to translate a marketing spec into an actual trim and battery pack. See the worked example in [07-reading-a-real-listing.md](07-reading-a-real-listing.md).
-- **A fair-price benchmark.** Without knowing what comparable trims at comparable mileage/age actually sell for, "€34,990" is just a number. This project had to go build that benchmark itself — see [05-secondhand-price-bands.html](05-secondhand-price-bands.html) — before the listing in 07 could be judged at all.
+- **A fair-price benchmark.** Without knowing what comparable trims at comparable mileage/age actually sell for, "€34,990" is just a number. This project had to go build that benchmark itself — see [05-secondhand-price-bands.html](https://datahub.io/compare/electric-car-france-2026/_r/-/05-secondhand-price-bands.html) — before the listing in 07 could be judged at all.
 - **Condition signals an ad doesn't surface.** Battery State of Health, accident/repair history, fast-charging habits — the single biggest driver of used-EV value (per [02-model-tco-survey.md](02-model-tco-survey.md)) isn't in the ad and usually isn't offered up by the seller.
 - **Legal/market context specific to the country.** Whether a seller is a private individual or a professional changes the legal protection you get (France's *garantie légale de conformité* for professional sellers) — a fact that changes how much risk a given price represents, and one a buyer has to already know to even think to check.
 - **Regional variation.** The same car can be a good deal in one region and an average one in another, for reasons that have nothing to do with the car itself.
@@ -20,6 +22,6 @@ Worth naming directly, since it's part of the motivation: an AI assistant can de
 
 - A worked-example library (more listings like 07, across more models/trims) rather than one data point.
 - A clearer checklist format: what to ask/check before any used-car purchase, EV or not (Histovec, SOH tools, professional-vs-private-seller protections, regional pricing context).
-- Whether "appreciation database" is even the right frame — probably closer to a living, sourced price-band dataset per model/trim, kept current, which is what [05-secondhand-price-bands.html](05-secondhand-price-bands.html) is a first sketch of.
+- Whether "appreciation database" is even the right frame — probably closer to a living, sourced price-band dataset per model/trim, kept current, which is what [05-secondhand-price-bands.html](https://datahub.io/compare/electric-car-france-2026/_r/-/05-secondhand-price-bands.html) is a first sketch of.
 
 Not written yet. Flagging it here so it's not lost, and so [07](07-reading-a-real-listing.md) has somewhere to point.

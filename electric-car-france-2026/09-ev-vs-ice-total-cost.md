@@ -1,4 +1,6 @@
-# Is an EV actually better value than petrol, once everything is counted?
+---
+title: "Is an EV actually better value than petrol, once everything is counted?"
+---
 
 The running-cost numbers in [02-model-tco-survey.md](02-model-tco-survey.md) already show EVs cheaper to run day-to-day. But "cheaper to run" isn't the same as "better value" — EVs also cost more to buy new and depreciate faster (50-60% over 3 years vs. 30-40% for petrol, per 02). This piece puts purchase price, depreciation, and running costs together to answer the actual question: **if I factor in everything, would a cheap petrol car beat an EV on value right now?**
 

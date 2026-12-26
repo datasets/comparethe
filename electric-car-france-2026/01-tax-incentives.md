@@ -1,9 +1,11 @@
-# Tax Incentives (France, 2026)
+---
+title: "Tax Incentives (France, 2026)"
+---
 
 **Bonus écologique** (main purchase subsidy)
 
 - €3,500-€5,700 depending on income (RFR/part): ≤€16,300 → €5,700; €16,300-€26,300 → €4,700; above → €3,500
-- Eligibility: 100% electric only, price <€47,000, weight <2,400kg, ADEME environmental score ≥60/80
+- Eligibility: 100% electric only, price &lt;€47,000, weight &lt;2,400kg, ADEME environmental score ≥60/80
 
 **Surbonus batterie européenne**
 
