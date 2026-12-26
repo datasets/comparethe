@@ -5,7 +5,7 @@ website: https://kit.com/
 category: creator-email
 quality: 4.0
 free_tier: yes
-entry_price_usd_month: 29
+entry_price_usd_month: 33
 best_for: creators, courses, memberships
 broadcasts: excellent
 event_based_automation: moderate
@@ -35,7 +35,7 @@ It covers welcome series, nurture flows, broadcasts, and list segmentation well 
 
 ## Pricing
 
-- `Free tier`: Yes.
+- `Free tier`: Yes (up to 10,000 subscribers, but no automations or sequences). Checked 26 December 2026.
 - `Typical paid starting point`: `$33/mo` billed annually ($390 a year) for Creator with 1,000 subscribers. Checked 26 December 2026.
 - `Interpretation`: attractive when you want one tool that handles newsletter plus automation without jumping to a heavier platform.
 

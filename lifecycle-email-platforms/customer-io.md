@@ -4,7 +4,7 @@ date: 2026-04-18
 website: https://customer.io/
 category: lifecycle-email
 quality: 5.0
-free_tier: no
+free_tier: yes
 entry_price_usd_month: null
 best_for: product teams with serious event-driven messaging
 broadcasts: strong
@@ -36,7 +36,7 @@ That power comes with more setup and more cost. It is not the lightest tool for 
 ## Pricing
 
 - `Free tier`: Free to start on the Flex plan (250 profiles; push, in-app and Slack free; email is paid per send). Checked 26 December 2026.
-- `Typical paid starting point`: pay as you go on Flex, $0.55 per 1,000 emails plus $0.02 per active profile over 250; Premium starts at $1,000 a month billed yearly. Checked 26 December 2026.
+- `Typical paid starting point`: pay as you go on Flex, $0.55 per 1,000 emails plus $0.02 per active profile over 250 and stored-profile packs from $30 per 5,000; Premium starts at $1,000 a month billed yearly. Checked 26 December 2026.
 - `Interpretation`: not ideal for very small projects, but credible for teams where messaging quality materially affects activation or retention.
 
 ## Verdict
@@ -46,4 +46,4 @@ Choose Customer.io when lifecycle messaging is not just “send a few emails,”
 ## Sources
 
 - [Pricing](https://customer.io/pricing)
-- [Platform overview](https://customer.io/product/journeys/)
+- [Journeys](https://customer.io/platform/journeys)

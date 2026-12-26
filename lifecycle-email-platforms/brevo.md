@@ -30,7 +30,7 @@ Its strength is value and breadth. A team can use Brevo for campaigns, basic lif
 
 - Cheapest serious option in this set.
 - Broader than Loops or Userlist.
-- Better transactional overlap than Kit or Userlist.
+- Better transactional overlap than Kit.
 - Less focused on product journeys than Loops or Customer.io.
 
 ## Pricing
@@ -46,4 +46,4 @@ Brevo is a value pick, not a category leader. It makes sense when budget and bre
 ## Sources
 
 - [Pricing](https://www.brevo.com/pricing/)
-- [Marketing automation](https://www.brevo.com/marketing-platform/marketing-automation/)
+- [Marketing automation](https://www.brevo.com/features/automation/)

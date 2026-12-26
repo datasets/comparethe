@@ -35,8 +35,8 @@ That focus is appealing, but the price point is harder to justify for very small
 
 ## Pricing
 
-- `Free tier`: No.
-- `Typical paid starting point`: around `$149/mo`.
+- `Free tier`: No (14-day trial, card required). Checked 26 December 2026.
+- `Typical paid starting point`: `$149/mo` (Basic, 10,000 users, billed monthly). Checked 26 December 2026.
 - `Interpretation`: best for teams that already know lifecycle email is important enough to pay for a dedicated tool.
 
 ## Verdict

@@ -35,8 +35,8 @@ Its main strength is focus. It is easier to grasp than a larger marketing suite,
 
 ## Pricing
 
-- `Free tier`: Yes.
-- `Typical paid starting point`: around `$49/mo`.
+- `Free tier`: Yes (1,000 subscribed contacts, 4,000 sends per 30 days). Checked 26 December 2026.
+- `Typical paid starting point`: `$49/mo` (Growth, up to 5,000 subscribed contacts). Checked 26 December 2026.
 - `Interpretation`: attractive for startups that have outgrown a free plan but are not ready for enterprise-style pricing.
 
 ## Verdict

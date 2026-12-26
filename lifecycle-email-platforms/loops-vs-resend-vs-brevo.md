@@ -6,17 +6,19 @@ website: "https://loops.so/"
 category: lifecycle-email
 quality: 4.5
 free_tier: yes
-entry_price_usd_month: 40
+entry_price_usd_month: 49
 best_for: AI-friendly email capture and CRM routing
 ---
 
 If you have fewer than 10,000 contacts, send about 5,000 emails a month, and want new signups routed quickly into a CRM, **Loops is the strongest fit**. Resend is better as a developer-first transactional email API. Brevo is broad and inexpensive, but its workflow and interface can feel cumbersome.
 
+*Prices, limits and links on this page were re-checked on 26 December 2026 by an AI agent against the makers' own pages; a few cells and links were corrected. Not reflected: Resend now includes automations on every plan (10,000 runs a month) and Loops has an MCP server, so read "developer-first transactional email API" for Resend as the position when this page was written. The scores and judgements were not re-checked.*
+
 ## Quick Comparison
 
 | Tool | Free plan | 1,000–5,000 contacts | 5,000–10,000 contacts | Best fit |
 | --- | --- | ---: | ---: | --- |
-| [Loops](loops.md) | 1,000 subscribers, 4,000 sends/month | `$49/mo` | `$99/mo` | Fast forms, lists, lifecycle email, and AI-assisted workflows |
+| [Loops](loops.md) | 1,000 subscribers, 4,000 sends per 30 days | `$49/mo` | `$99/mo` | Fast forms, lists, lifecycle email, and AI-assisted workflows |
 | Resend | 1,000 marketing contacts | `$40/mo` | `$80/mo` | Developer-led marketing and transactional email |
 | [Brevo](brevo.md) | 100,000 stored contacts, 300 emails/day | Tiered pricing | Tiered pricing | Broad email marketing and CRM-adjacent tools |
 
@@ -32,15 +34,15 @@ Assumptions: fewer than 10,000 contacts, around 5,000 monthly sends, multiple gr
 | Multiple lists or groups | Mailing lists and user groups | Segments and topics | Lists and segments |
 | Add signup to a chosen list | Yes | Through custom code/API | Yes |
 | API for contact capture | Yes | Yes | Yes |
-| Webhooks | Yes; one webhook endpoint per account | Yes | Available through plan/integration options |
+| Webhooks | Yes; one webhook endpoint per account | Yes | Yes; up to 40 webhooks |
 | Zapier / Make routing | Yes | Usually custom API workflow | Yes |
 | Double opt-in | Supported for forms | Requires implementation | Built into signup forms |
-| CLI / AI-agent support | CLI and agent skills | CLI and AI tooling | CLI and MCP server |
-| No backend required for basic form | Yes | Usually no | Yes |
+| CLI / AI-agent support | CLI and agent skills | CLI and AI tooling | MCP server; its CLI is for building apps |
+| No backend required for basic form | Yes | No; needs your own code | Yes |
 
 Loops can generate a form that adds contacts to public mailing lists and assigns a user-group value. It also supports API contact creation, webhooks, and Zapier or Make integrations. [Loops forms](https://loops.so/docs/forms/simple-form), [Loops API](https://loops.so/docs/api-reference/intro), [Loops webhooks](https://loops.so/docs/webhooks)
 
-Resend has contact, segment, topic, Broadcast, and API features, but its model is more developer-oriented. A custom form or server-side integration is normally needed for a tailored signup-to-CRM flow. [Resend Audiences](https://resend.com/docs/dashboard/audiences/introduction), [Resend API](https://resend.com/docs/knowledge-base/introduction)
+Resend has contact, segment, topic, Broadcast, and API features, but its model is more developer-oriented. A custom form or server-side integration is normally needed for a tailored signup-to-CRM flow. [Resend Contacts](https://resend.com/docs/dashboard/contacts/introduction), [Resend API](https://resend.com/docs/api-reference/introduction)
 
 Brevo has the most complete no-code form and campaign surface. Its forms can add contacts to selected lists and support double opt-in, but the overall product is broader and more operationally heavy. [Brevo signup forms](https://help.brevo.com/hc/en-us/articles/208771869-Create-a-sign-up-form-in-Brevo)
 
@@ -50,7 +52,7 @@ Brevo has the most complete no-code form and campaign surface. Its forms can add
 
 | Plan | Price | Subscribers | Sends |
 | --- | ---: | ---: | ---: |
-| Free | `$0/mo` | Up to 1,000 | 4,000/month |
+| Free | `$0/mo` | Up to 1,000 | 4,000 per 30 days |
 | 1K–5K | `$49/mo` | 1,000–5,000 | Unlimited |
 | 5K–10K | `$99/mo` | 5,000–10,000 | Unlimited |
 
@@ -84,7 +86,7 @@ Brevo's free plan can store many contacts, but a single 5,000-person campaign ca
 | --- | --- |
 | Loops | CLI, agent skills, REST API, generated forms, and webhooks. Good for asking an AI coding agent to implement and maintain the integration. |
 | Resend | Strong API, SDKs, CLI, MCP/AI tooling, and excellent developer documentation. Best when email is part of an application backend. |
-| Brevo | REST API, SDKs, CLI, and an official MCP server, but the wider product surface adds more configuration and concepts. |
+| Brevo | REST API, SDKs and an official MCP server (its CLI is for building OAuth apps), but the wider product surface adds more configuration and concepts. |
 
 The important distinction is that “AI-able” does not just mean having an API. For this use case, the useful combination is: an agent-readable API, a form that can be embedded quickly, clear list semantics, and a webhook or integration for CRM routing. Loops has the best balance of those pieces.
 
@@ -109,6 +111,6 @@ Choose **Brevo** only if its broader marketing and CRM features justify the addi
 - [Loops API](https://loops.so/docs/api-reference/intro)
 - [Loops webhooks](https://loops.so/docs/webhooks)
 - [Resend pricing](https://resend.com/docs/knowledge-base/what-is-resend-pricing)
-- [Resend Audiences](https://resend.com/docs/dashboard/audiences/introduction)
+- [Resend Contacts](https://resend.com/docs/dashboard/contacts/introduction)
 - [Brevo pricing](https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans)
 - [Brevo signup forms](https://help.brevo.com/hc/en-us/articles/208771869-Create-a-sign-up-form-in-Brevo)
