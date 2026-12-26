@@ -29,4 +29,4 @@ All six were cut from about 2,200 to 2,800 words to about 1,400 to 1,500 by an e
 
 [Lifecycle email platforms](https://datahub.io/compare/lifecycle-email-platforms), written in April 2026, was given to a checker alone, with no rewrite. Of 18 claims, 5 were out of date and 1 was the wrong plan for the page's use: three of the five price rows had changed in eight months (Customer.io now has a free-to-start plan; Kit's price rose; Brevo's automation starts on a dearer plan). The table and two sentences were updated, with a dated line saying what was re-checked and what was not. That took one agent and a few minutes, against two agents and about half an hour for a remake.
 
-Not yet tested: a brand new page (no old page to start from); a physical product.
+Not yet tested: a brand new page (no old page to start from); a refresh of a page made with the skill; a physical product.
