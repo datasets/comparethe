@@ -27,9 +27,11 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
 ```markdown
 One or two sentences: what these tools are and who this page is for.
 
+*How this page was made: AI agents compared these products from the makers' own pricing pages and documentation on 26 December 2026, and a second agent checked each price and claim against those pages. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+
 ## Our pick
 
-**[Name](https://maker.example)**, plan, price. One or two sentences of why, for the named reader.
+**[Name](https://maker.example)**, plan, price. One or two sentences of why, for the named reader, and what it does not give you.
 
 - **If you want it free:** …
 - **If you want open source / to self-host:** …
@@ -40,12 +42,10 @@ What would change the pick, in a sentence.
 ## What we compared on
 
 1. **Price** for [the reader's scale].
-2. **[Key criterion]** (the key one): what it means and why it matters here.
+2. **[Key criterion]** (the key one): what it means and why it matters here, in a sentence.
 3. …
 
-How we know: we compared these from the makers' pricing pages and documentation on [date]. We have not tested them. We take no money or links from any maker.
-
-## [Pick] vs [the famous default, or the most-searched rival if the pick is the default]
+## [Pick] vs [its closest or best-known rival]
 
 | | Pick | Other |
 |---|---|---|
@@ -53,35 +53,34 @@ How we know: we compared these from the makers' pricing pages and documentation 
 
 **Deciding factor: …** one or two sentences.
 
-## [Pick] vs [the next rival]
-
-…
-
 ## All options
 
-✅ good · 🟡 OK · ❌ poor · ❓ not confirmed
+✅ good · 🟡 OK · ❌ poor · ❓ not confirmed. Prices are for [scale], billed monthly, in US dollars, before tax.
 
 | Tool | Price | [Key criterion] | … | Platforms |
 |---|---|---|---|---|
-| **[Pick](https://…)** | ✅ $0 to 5 users; $12/user/mo Team | … | … | … |
+| **[Pick](https://maker.example/pricing)** | ✅ $0 to 5 users; $12/user/mo Team | … | … | … |
+
+Left out: one line on famous names not compared, and on products that have closed.
 
 ### Fine print
 
-- **Name:** plan details, limits, licence, anything that qualifies a cell, each with its link.
+- **Name:** only what qualifies a cell above or the pick, with its link. One or two sentences a product.
 
 ## What we did not check
 
-- …
+- … (five lines at most)
 
 ## Checked 26 Dec 2026
 
-Sources: [Maker A pricing](https://…), [Maker A docs](https://…), … one link per maker page used.
+Every figure comes from the maker's page linked beside it, read on this date.
 ```
 
 Notes on the shape:
 
 - The pick comes before anything else a reader has to scroll past. A reader who stops after "Our pick" should leave with an answer.
-- A head-to-head heading is a search phrase ("Cursor vs Windsurf"). Two or three of them; each ends on a deciding factor.
+- **Length.** About 1,300 words in all. The usual excess: a third head-to-head, fine print that lists every plan, a closing list of sources that repeats the links above. Each maker's page is linked once in the table (its pricing page) and where a fine-print fact needs another page.
+- A head-to-head heading is a search phrase ("Cursor vs Windsurf"). One, or two if the famous default and the closest rival are different products; each ends on a deciding factor. If the pick is the famous default, compare it with the most-searched rival.
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Columns that only describe (platforms, what kind of thing it is) can be plain text. Bold the pick's row. Sort by how well each fits the reader, best first: the pick, then by the key criterion, then by price.
 - Say once above the table what the prices are ("one person, billed monthly, US dollars, before tax"). A bare "$" on a maker's page is taken as US dollars unless the page says otherwise.
 - A one-off price is written as such ("$25 once"), a tool that comes with the operating system as "Included with macOS"; a maker that sells only in another currency keeps it ("€59 once").

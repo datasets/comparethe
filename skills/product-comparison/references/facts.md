@@ -9,7 +9,7 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 - **Look beyond the pricing page** before writing ❓. Where a price is drawn by a script and is not in the page's HTML, try the home page FAQ, the help centre, the checkout page, the maker's own "X vs Y" posts, or `/pricing.md`. Limits are often in a docs article on plans. Do not call a maker's private API.
 - **Follow redirects** and link the final address. A redirect to another product's site usually means a rename or a sale.
 - **Check both sides of any difference you claim.** "A says an empty check is free" is a difference only if B's pages say otherwise.
-- **Check whether a free plan may be used at work,** on the pricing page or in the terms, for the pick and the free alternative. If they do not say, list it as not checked.
+- **For tools a team would use, check whether a free plan may be used at work,** on the pricing page or in the terms, for the pick and the free alternative. If they do not say, list it as not checked.
 - **Tabs are not contradictions.** "Individuals" and "organisations" tabs give two prices for two buyers.
 - If a site blocks you, wants a login or shows a CAPTCHA, do not work round it. Use another page on the maker's site, or mark the fact ❓.
 
@@ -20,6 +20,7 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 - **Your web tool and the fetched page disagree.** The fetched page wins. A figure only the tool's summary gives is ❓.
 - **Ticks in a plan grid are icons,** so the page text does not show which plan has which feature. Use the maker's help or docs article on plans, and look for prices in the page's embedded `offers` data.
 - **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it, link it, and say under "What we did not check" that the pricing page itself could not be opened.
+- **An app store listing shows several prices under one name,** with no billing period. Prefer the price the maker states in words (its site, or the app's description); otherwise give the range as listed, with ❓.
 - **No maker page gives it.** Write "not shown" with ❓. Do not fill the gap from a review. If a rival's price is ❓, the pick cannot claim to be the cheapest: rest it on something else, or say so.
 - **The maker's pages disagree** (two price tables, a feature list against a comparison grid). Give both figures with ❓, link both, and list it under "What we did not check".
 - **A negative** ("no free plan", "not open source"). Makers rarely say what they lack. A maker's positive statement that rules it out is enough for ❌ ("Transcription always happens in the cloud" means not on the device). Otherwise write "Not stated" with ❓ unless a maker page says it (a licence file, a plan grid with the row unticked, a docs page). Where the maker plainly sells only one thing (a hosted service, with no download or licence anywhere on its site), "Hosted only" needs no ❓. If a column would be mostly ❓, or the same answer all the way down, drop the column and put the two or three real answers in the fine print.
