@@ -21,7 +21,7 @@ A social media scheduling tool lets you write a post once and send it to several
 - **If you want it free, or have three channels or fewer:** [Buffer](https://buffer.com). Its free plan covers three channels with ten posts queued on each; paid channels are $6 each a month. On YouTube it schedules Shorts only.
 - **If you post only Shorts to YouTube and will not pay a year ahead:** [Pallyy](https://pallyy.com), Pro plan, $25 a month for up to 11 accounts, the lowest stated monthly-billed price here.
 
-What would change the pick: Zoho confirming longer YouTube videos on Standard would make it the pick at about a third of the price.
+What would change the pick: Zoho confirming longer YouTube videos on Standard would make it the pick: $10 a month billed yearly, against $23 for Postiz billed yearly.
 
 ## What we compared on
 

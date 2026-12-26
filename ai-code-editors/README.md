@@ -56,7 +56,7 @@ What would change the pick: if agents work for you most of the day, neither allo
 | **[Zed](https://zed.dev/pricing)** | ✅ **Pro $10; Personal $0** | ✅ **Anthropic, OpenAI, Google, top models included; own keys** | 🟡 **Unlimited edit predictions; only $5 of tokens** |
 | [Devin Desktop](https://devin.ai/desktop) (was Windsurf) | ✅ Pro $20; Free $0 | ✅ Cognition, Anthropic, OpenAI, Google, xAI, top models included | ❓ Unlimited completions; agent quota not stated |
 | [Trae](https://www.trae.ai/pricing) | ✅ Pro $20; Free $0 | 🟡 OpenAI, Google and others; no Claude model listed; own keys | ✅ $20 of use; unlimited autocomplete |
-| [Kiro](https://kiro.dev/pricing/) | ✅ Pro $20; Free $0 | 🟡 Anthropic, OpenAI, xAI, Amazon, open-weight; no Google listed | ✅ 1,000 credits |
+| [Kiro](https://kiro.dev/pricing/) | ✅ Pro $20; Free $0 | 🟡 Anthropic, OpenAI, xAI, Amazon, open-weight; no Google listed; newest Claude and GPT models on Enterprise only | ✅ 1,000 credits |
 | [Google Antigravity](https://antigravity.google/pricing) | ✅ Google AI Pro $19.99; Individual $0 | 🟡 Gemini; Claude on paid Pro only | ❓ Quota refreshed every 5 hours, amount not stated |
 | [JetBrains AI](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html) | 🟡 AI Pro $10, on top of the IDE's price; AI Free $0 | ❓ "Such as OpenAI, Google, and Anthropic"; own keys; no model list found | ✅ $10 of credits every 30 days |
 | [Grok Build](https://cursor.com) (was Cursor) | 🟡 Plus $8, but $30 for other labs' models | ❌ Plus: Grok Build's own models only | ❓ Weekly pool, amount not stated |
