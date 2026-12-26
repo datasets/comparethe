@@ -27,7 +27,7 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
 ```markdown
 One or two sentences: what these tools are and who this page is for.
 
-*How this page was made: AI agents compared these products from the makers' own pricing pages and documentation on 26 December 2026, and a second agent checked each price and claim against those pages. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 
@@ -73,7 +73,7 @@ Left out: one line on famous names not compared, and on products that have close
 
 ## Checked 26 Dec 2026
 
-Every figure comes from the maker's page linked beside it, read on this date.
+Every figure comes from the makers' own pages linked on this page, read on this date.
 ```
 
 Notes on the shape:
