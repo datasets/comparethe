@@ -24,4 +24,5 @@ Verdicts: **wrong** (give the right value, quoted), **out of date**, **could not
 - **Wrong or out of date:** fix from the maker's page, and re-read the pick: does it still hold?
 - **Could not check:** try once yourself. If it still cannot be confirmed, cut it, or keep it marked ❓ "not confirmed" and list it under "What we did not check".
 - Do not argue a "wrong" away without opening the page yourself.
-- If the fixes changed the pick or more than a handful of cells, have it checked again.
+- If the fixes changed the pick or more than a handful of cells, or the checker said "not ready", send the fixed page back to the same checker for a second pass on what changed.
+- Apply one standard to every row: if one product is marked down for a limit (Shorts only, one seat), check each rival for the same limit before the pick leans on it.
