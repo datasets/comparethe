@@ -105,4 +105,8 @@ The repair after those two reports was then sent back on the second-pass brief. 
 
 A fresh agent read all six files for damage done by the single-sentence rules added since the rewrite. It found twelve contradictions (worst: marks on the price column stated three ways; "every cell or none" against "n/a"; three different triggers for sending a page back, with no end to the loop), about fourteen rules stated twice, and the gap that mattered: no rule for the commonest outcome, a reader who would act "as a trial only". Applied as small edits: one rule for price-column marks, a stated loop that stops after two rounds, "ready and a reader would act" as the gate, the whole-price rule moved to the writer, repeated rules cut from facts.md and page.md.
 
-Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.
+## 27 December 2026: a refresh of a page made with the skill (cloud storage pricing)
+
+A fresh agent ran "Refreshing a page" on a page remade the day before. Every figure, quote and sum held, so the only change it made was to four dates, which would have made the made-by line untrue (no second agent had checked on the new date) and put `items.csv` out of step. The change was dropped. It listed sixteen gaps in the section: who re-reads, no check after the fix, nothing for "nothing changed", `items.csv` and `data/` not mentioned, no word on merging. The section is now five numbered steps.
+
+Not yet tested: a page on a topic with no folder at all; a refresh that finds a changed price (the projectors page, once the offers on it end).

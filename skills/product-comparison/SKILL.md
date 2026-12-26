@@ -52,6 +52,12 @@ Turn a topic ("screen recorders") into a page a stranger can act on and check: w
 
 ## Refreshing a page
 
-Prices go stale in months; a page with sale prices, in days. Give the live page to a checker alone (step 9). Fix what changed, from the maker's page, without rewriting. Update `date`, the `Checked` heading and the description if it names a price. If the answer changed, say so in one dated line under it ("Updated 3 March 2027: …"). If more is wrong than right, remake the page instead.
+Prices go stale in months; a page with sale prices or an announced price change, in days.
+
+1. Give the live page to a fresh checker with the checker's brief: it re-reads every maker's page and reports what is wrong or out of date, and retries each "not checked" line once.
+2. If nothing a maker's page contradicts was found, change nothing, dates included: the page still says when it was last read in full.
+3. Otherwise fix only what the report found, from the maker's page, without rewriting. Set `date`, the `Checked` heading, the date in the made-by line and the description to the day of the check; keep `created`. Keep the description in step in `items.csv`, and any file in the page's `data/` folder in step with the figures.
+4. If the pick, an alternative or the pick's price changed, say so in one dated line under the pick ("Updated 3 March 2027: …") and send the page to the same checker for a second pass; a changed pick also goes to a fresh reader. A refresh of a registered page may then be merged by an agent.
+5. If the answer no longer holds and cannot be repaired in a few cells, remake the page from step 1, keeping the folder, `created` and the hero image.
 
 [test-log.md](test-log.md) records what went wrong on each page made so far and what changed here because of it.
