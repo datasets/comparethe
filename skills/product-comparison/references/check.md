@@ -25,6 +25,8 @@ Verdicts: **wrong** (give the right value, quoted), **out of date**, **could not
 - **Could not check:** try once yourself. If it still cannot be confirmed, cut it, or keep it marked ❓ "not confirmed" and list it under "What we did not check".
 - Do not argue a "wrong" away without opening the page yourself.
 - If the fixes changed the pick or more than a handful of cells, or the checker said "not ready", send the fixed page back to the same checker for a second pass on what changed.
+- Check every mark against the rule the page states above its table: ✅ on a cell that names a limit, or ❌ where the maker simply does not say, is a fault.
+- On a re-check after a repair, be hardest on what is new: a reworked pick is where an unearned claim comes in (a feature the maker lists, but not for the plan we priced).
 - Apply one standard to every row: if one product is marked down for a limit (Shorts only, one seat), check each rival for the same limit before the pick leans on it.
 
 ## A second read, as a reader
