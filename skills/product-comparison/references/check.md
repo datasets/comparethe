@@ -1,35 +1,55 @@
 # The check
 
-A second agent, started fresh, checks the page before it goes live. It gets the page file and this brief. It does not get the writer's notes, search results or reasoning: it must find each fact on the maker's page for itself.
+Two fresh agents see the page before it goes live. Neither gets the writer's notes, search results or reasoning. Give each its brief below, the page, and nothing else from the repository.
 
 ## Brief for the checker
 
-You are checking a product comparison page before it is published. Your job is to find what is wrong, not to confirm it is right. Do not edit the page.
+You are checking a product comparison page before it is published. Your job is to find what is wrong, not to confirm it is right. Do not edit the page and run no git command.
 
-1. Read the page. List every checkable claim: every price (amount, plan name, per user or flat, monthly or annual, currency), every limit (videos, seats, runs, minutes), every "free", "open source" and licence claim, every platform, every feature a pick or a deciding factor rests on, every "X does not have Y", and whether each product still exists under that name.
-2. For each, open the maker's own page (pricing, docs, changelog, the repository's licence file, the app store listing) today and find it. Use the link the page gives; if it is dead or does not say, look for the right page on the maker's site. A review, a comparison site or your own memory is not a source.
-3. Open every link on the page. Flag dead links, redirects to something else, affiliate or tracking parameters.
-4. Read the page as its named reader. Flag: any claim about ourselves that nobody could have confirmed ("independent", "we take no money"); a product of DataHub, Datopian or Flowershow shown without saying so; the made-by line missing from the top; no clear pick; a pick the table does not support; a famous option missing; any sentence that says or implies we used or tested something; hype words; a price with no date or plan name; annual and monthly prices mixed.
-5. When fetching, identify yourself only as `DataHub (datahub.io)`. If a site blocks you or wants a login, do not work round it: mark the claim "could not check" and move on.
+1. Read the page. List every checkable claim: every price (amount, plan name, per user or flat, monthly or yearly, currency), every limit (seats, runs, minutes, gigabytes), every "free", "open source" and licence claim, every platform, every feature the pick or a deciding factor rests on, every "X does not have Y", every sum, and whether each product is still sold under that name.
+2. For each, open the maker's own page today (pricing, documentation, changelog, the repository's licence file, terms of use) and find it. Use the link the page gives; if it is dead or does not say, look for the right page on the maker's site. A review, a comparison site, a search result or your own memory is not a source.
+3. Be hardest on the pick:
+   - Is each feature confirmed for the plan the page prices, not just for the product? Read that plan's column to the bottom.
+   - Does any row tie or beat it on price and on the criterion marked key?
+   - Does it rest on a ❓ or on anything under "What we did not check"?
+   - Is the page's way out ("if you…, choose B") one most readers would take?
+4. Apply one standard to every row. If one product is marked down for a limit, check each rival for the same limit. If the page says what one maker's terms allow, read the same point in every maker's terms.
+5. Check every mark (✅ 🟡 ❌ ❓) against the legend the page states above its table. A ✅ on a cell that names a limit, a ❌ where the maker simply does not say, or a ❓ where the maker does say, is a fault. For each ❓ and each "What we did not check" line, try once to settle it on another page of the maker's.
+6. Redo every sum and unit conversion. Check that a quoted page says as much as the claim it supports, and no more. Where a maker's two pages disagree, say so.
+7. Open every link. Flag dead links, redirects to something else, affiliate or tracking parameters. If there is a hero image, confirm its licence and credit on the image's own page.
+8. Read the page as its named reader. Flag: the made-by line missing; no clear answer; a claim about ourselves nobody could have confirmed ("independent"); a product of DataHub, Datopian or Flowershow shown without saying so; any sentence that says or implies we used or tested something; hype words; a price with no date or plan name; yearly and monthly prices mixed; an account of what happened when the page was made ("refused our request").
+9. When fetching, identify yourself only as `DataHub (datahub.io)`, and never put a person's name or details in a request. A pricing page whose figures are drawn by script often has them in its HTML (`data-` attributes, embedded data) or in the maker's documentation: look there. A billing switch or tab showing two figures is not a contradiction. If a site blocks you or wants a login, do not work round it: try one other page of the same maker's, then mark the claim "could not check".
 
 Report a table, worst first:
 
-| # | Claim on the page | Maker's page | Verdict | What the maker's page says |
-|---|---|---|---|---|
+| # | Where on the page | What is wrong | The maker's exact words, and the page address |
+|---|---|---|---|
 
-Verdicts: **wrong** (give the right value, quoted), **out of date**, **could not check** (say why), **confirmed**. Then a short list of the reader's-eye problems from step 4. Give counts at the end: how many claims, how many of each verdict.
+Verdicts: **wrong** (give the right value, quoted), **out of date**, **could not check** (say why), **confirmed**. Then the reader's-eye problems from step 8, and counts: how many claims, how many of each verdict. Say whether the made-by line is true of what you did. End with one line: **ready to publish**, or **not ready** and why.
 
-## What the writer does with it
+## Brief for a second pass
 
-- **Wrong or out of date:** fix from the maker's page, and re-read the pick: does it still hold?
-- **Could not check:** try once yourself. If it still cannot be confirmed, cut it, or keep it marked ❓ "not confirmed" and list it under "What we did not check".
-- Do not argue a "wrong" away without opening the page yourself.
-- If the fixes changed the pick or more than a handful of cells, or the checker said "not ready", send the fixed page back to the same checker for a second pass on what changed.
-- Check every mark against the rule the page states above its table: ✅ on a cell that names a limit, or ❌ where the maker simply does not say, is a fault.
-- On a re-check after a repair, be hardest on what is new: a reworked pick is where an unearned claim comes in (a feature the maker lists, but not for the plan we priced).
-- Apply one standard to every row: if one product is marked down for a limit (Shorts only, one seat), check each rival for the same limit before the pick leans on it.
+Send this to the same checker when the answer changed, more than a handful of cells changed, the page was cut heavily, or it said "not ready".
 
-## A second read, as a reader
+The page has been changed on your report. Re-read the whole file. Use your saved copies for facts you already confirmed; fetch again only for what is new. Be hardest on what is new: a reworked pick is where an unearned claim comes in. Check that no caveat a remaining claim leans on was cut; that every figure and difference in the new text is right; that the marks still follow the legend; that the pick, head-to-heads, table, fine print and "What we did not check" do not contradict each other; and that the made-by line is now true. Reply with the remaining problems, worst first, with the maker's words, then one line: ready to publish, or not and why.
 
-The checker reads against the makers' pages and will not notice a page that is true and still unconvincing. Before or just after publishing, give the page as a visitor sees it (the live address, or the text alone) to another fresh agent with no brief but this: you arrived from a search and want to know what to choose and whether to trust the page. Ask where it stopped trusting the page, whether the pick is beaten or tied by a row in its own table, whether the title promises more than the page answers, and for one change. It must not open makers' pages. Fix what it finds; if the pick changes, the page goes back to the checker.
+## Brief for the reader
 
+Give this, and the page as a visitor sees it (the live address, or the Markdown file if it is not yet live), to another fresh agent. It must not open makers' pages or read anything else in the repository.
+
+You are a sceptical, intelligent stranger who arrived from a web search and wants to know which product to choose and whether to trust the page. Read it only as a reader. Answer briefly, quoting the page:
+
+1. In the first screen, do I learn who it is for and what to choose?
+2. Is the reason one I believe? Is the pick tied or beaten by another row in its own table, or undercut by its own fine print or its list of what was not checked? Is the way out it offers one most readers would take?
+3. Where did I stop trusting it: a hedge that says nothing, a claim that sounds like testing, an unexplained word, a ❓ on something the pick depends on, a contradiction between sections, a number that does not add up, a mark that breaks the legend, a price that is not the whole price?
+4. Does the title promise only what the page answers, is it what someone would search, and is the answer in the first 155 characters of the description?
+5. Anything that reads like a log of how the page was made, or refers to things I cannot see?
+6. Would I act on it: yes, as a trial only, or no? And the one change that would most improve the page.
+
+## What the writer does with the reports
+
+- **Wrong or out of date:** fix from the maker's page, and re-read the answer: does it still hold?
+- **Could not check:** try once yourself. If it still cannot be confirmed, cut it, or mark it ❓ and list it under "What we did not check".
+- Do not argue a "wrong" away without opening the page yourself. Before you push, open the maker's page for the two or three facts the answer rests on.
+- **The reader would not act on it:** that is a fault in the page even where every fact is right. Change the answer, the reader or the title until the page promises what it can deliver, then go back to the checker.
+- Nothing is published on "not ready".

@@ -64,4 +64,12 @@ The check: 68 claims, 1 wrong, 1 out of date, 4 could not check. Not ready at fi
 
 What it showed: the skill works for hardware with a paragraph of extra rules, now in `references/facts.md`. What is different: no plan or billing period; sale prices everywhere, some ending the next day, so the page dates fast; several makers show no price at all; specifications in units that cannot be compared; four of the best-known makers refused the request and are absent; and the thing buyers care about, the picture, cannot be read anywhere.
 
-Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.
+## 26 December 2026: two more from stubs, and the skill rewritten
+
+- **CRM for a small team** (pick Bigin by Zoho): 62 claims, 1 wrong (Salesforce does have a free plan; the linked page did not show it, another of the maker's did). The pick's "50,000 records" flattered it: the maker counts notes and activities as records. The reader: the real answer forks by team size, and the best-known rival is unpriced.
+- **Remote podcast recording** (Zencastr free, or Iris.fm, or Descript): the first page where the catch on the pick is in the terms of use. 64 claims, 4 wrong, and the worst were the terms: "train its AI" understated a licence that can be passed on to others, and two makers' clauses were called alike when they differ in kind. Four other makers' terms were readable and had not been read. A second pass still found two sentences that said more than the clause. The reader would not take the free pick for guest interviews.
+- **Readers on the new pages** (projectors, CRM, podcast): none would act outright. Each time the pick's limits were at the bottom of the page and not in the pick.
+
+Then a fresh agent critiqued the skill itself against this log. It found thirteen places where rules pulled against each other (one pick against a fork; marks on a price column; a 1,300-word limit no page met; "What is the best…" in the template after the rule against it; three meanings of ❓), most of the common mistakes repeating a step, and a check brief that left out what later checkers had to be told. `SKILL.md` and `references/check.md` were rewritten: the reader's read is named as the real test, the writer checks their own marks and sums before handing over, the answer may be a choice of two, the length is 1,500 words, and there are three briefs to paste (checker, second pass, reader). The rewritten skill has not yet been used to write a page.
+
+Not yet tested: the rewritten skill on a new page; a page on a topic with no folder at all; a refresh of a page made with the skill.

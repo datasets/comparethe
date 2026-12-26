@@ -15,11 +15,11 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 
 ## Hard cases
 
-- **The pricing page shows a local currency, or hides the other billing period behind a switch.** Fetch the page itself (`curl -sL -A "DataHub (datahub.io)"`) and search its text and embedded data for the dollar and monthly figures. Say in the fine print where the figure came from. If you cannot find it, ❓.
-- **You cannot tell which billing period a figure is for,** or the only figure is in another currency. Give what the page shows, in its own currency, with ❓ and a few words ("€24, billed monthly, as shown to us"). Do not convert.
+- **The pricing page shows a local currency, or hides the other billing period behind a switch.** Fetch the page itself (`curl -sL -A "DataHub (datahub.io)"`) and search its text and embedded data for the dollar and monthly figures. Say in the fine print which of the maker's pages the figure is on. If you cannot find it, ❓.
+- **You cannot tell which billing period a figure is for,** or the only figure is in another currency. Give what the page shows, in its own currency, with ❓ and a few words ("€24, billed monthly"). Do not convert.
 - **Your web tool and the fetched page disagree.** The fetched page wins. A figure only the tool's summary gives is ❓.
 - **Ticks in a plan grid are icons,** so the page text does not show which plan has which feature. Use the maker's help or docs article on plans, and look for prices in the page's embedded `offers` data.
-- **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it, link it, and say under "What we did not check" that the pricing page itself could not be opened.
+- **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it and link it.
 - **An app store listing shows several prices under one name,** with no billing period. Prefer the price the maker states in words (its site, or the app's description); otherwise give the range as listed, with ❓.
 - **No maker page gives it.** Write "not shown" with ❓. Do not fill the gap from a review. If a rival's price is ❓, the pick cannot claim to be the cheapest: rest it on something else, or say so.
 - **The maker's pages disagree** (two price tables, a feature list against a comparison grid). Give both figures with ❓, link both, and list it under "What we did not check".
@@ -34,7 +34,7 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 - **The maker sells only a prepaid term** ("$2.99 a month" meaning 48 months paid at once). Give the amount charged and the term, and mark the price 🟡 at best: it is not a monthly price.
 - **A bare "$" that is not a US price.** A page served for another country can show dollars with tax included. Look for "includes GST", "includes VAT" or "prices vary by location" before trusting it, and use the maker's own guide if you find them.
 - **Most makers lead with the yearly rate.** Show both in the cell ("$9/mo billed monthly; $4/mo billed yearly"), rank on one of them throughout, and say which.
-- **Figures in the page's own HTML** (a `data-` attribute behind a billing switch, embedded JSON) count as the maker's page: say in the fine print where the figure was read. A separate script file or API the page calls does not.
+- **Figures in the page's own HTML** (a `data-` attribute behind a billing switch, embedded JSON) count as the maker's page: link that page. A separate script file or API the page calls does not.
 - **The thing readers care about most cannot be read from a maker's page** (ease of use, how good the templates look). Choose criteria you can check, and say in the first lines of "What we did not check" that the page does not cover it.
 - **A figure you worked out, not one you read** (a monthly price from a struck-through yearly total, "one editor" from a sentence about team members). It may go on the page only with ❓ and the words "our reading of", and the pick may not rest on it.
 - **The famous default never prints its own price** (a free product everyone knows is free). Write what the maker's page does say, mark the price ❓, and do not give the cell a ✅.
