@@ -94,10 +94,13 @@ Notes on the shape:
 ## Hard cases
 
 - **The pricing page shows a local currency, or hides the other billing period behind a switch.** Fetch the page itself (`curl -sL -A "DataHub (datahub.io)"`) and search its text and embedded data for the dollar and monthly figures. Say in the fine print where the figure came from. If you cannot find it, ❓.
+- **You cannot tell which billing period a figure is for,** or the only figure is in another currency. Give what the page shows, in its own currency, with ❓ and a few words ("€24, billed monthly, as shown to us"). Do not convert.
+- **Your web tool and the fetched page disagree.** The fetched page wins. A figure only the tool's summary gives is ❓.
 - **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it, link it, and say under "What we did not check" that the pricing page itself could not be opened.
 - **No maker page gives it.** Write "not shown" with ❓. Do not fill the gap from a review.
 - **The maker's pages disagree** (two price tables, a feature list against a comparison grid). Give both figures with ❓, link both, and list it under "What we did not check".
-- **A negative** ("no free plan", "not open source"). Makers rarely say what they lack. Write "Not stated" with ❓ unless a maker page says it (a licence file, a plan grid with the row unticked, a docs page).
+- **A negative** ("no free plan", "not open source"). Makers rarely say what they lack. Write "Not stated" with ❓ unless a maker page says it (a licence file, a plan grid with the row unticked, a docs page). Where the maker plainly sells only one thing (a hosted service, with no download or licence anywhere on its site), "Hosted only" needs no ❓. If a column would be mostly ❓, drop the column and put the two or three real answers in the fine print.
+- **A product on the old page has shut down, or dropped the product in question.** Say so in a short paragraph after the picks, with the date and a link to the maker's own notice. It does not go in the table.
 - **A first-hand note on the old page.** Keep it as a dated quote only if the product still has the same name and owner and the note is clearly the page author's. Otherwise leave it in git history.
 
 ## What breaks a page
@@ -128,4 +131,4 @@ To fetch from Commons, ask its API for a 1280-pixel version and identify yoursel
 curl -s -A "DataHub (datahub.io)" "https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME.jpg&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json"
 ```
 
-If Commons search says it is busy, list a category instead (`generator=categorymembers&gcmtitle=Category:NAME&gcmtype=file`). The answer gives `thumburl` (download that; it may carry `?utm_…` parameters, which is fine for a download but never paste it into the page), and `LicenseShortName`, `Artist` and `UsageTerms` for the credit. If the file is over 300 KB, shrink it: `sips -s format jpeg -s formatOptions 70 --resampleWidth 1280 in.jpg --out assets/hero.jpg`.
+If Commons search says it is busy, list a category instead (`generator=categorymembers&gcmtitle=Category:NAME&gcmtype=file`). The answer gives `thumburl` (download that; it may carry `?utm_…` parameters, which is fine for a download but never paste it into the page), and `LicenseShortName`, `Artist` and `UsageTerms` for the credit. If the file is over 300 KB, shrink it: `sips -s format jpeg -s formatOptions 70 --resampleWidth 1280 in.jpg --out assets/hero.jpg` (a grainy old photograph may need 50 to 55; add `--cropToHeightWidth 853 1280` to crop to 3:2).
