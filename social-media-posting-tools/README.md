@@ -11,6 +11,8 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Tacking_up_U.S._
 
 A social media scheduling tool lets you write a post once, line it up for a date and send it to several networks from one place. This page is for one person at a small organisation who posts to five channels: LinkedIn, Facebook, X (Twitter), Instagram and YouTube.
 
+*How this page was made: AI agents compared these products from the makers' own pricing pages and documentation on 26 December 2026, and a second agent checked each price and claim against those pages. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+
 ## Our pick
 
 **[Postiz](https://postiz.com)**, Standard plan, $29 a month. It covers all five networks at about the going rate (roughly $25 to $30 a month for five channels), posts ordinary YouTube videos as well as Shorts, which Buffer and Pallyy do not, and is open source in full, so you can move to your own server later without changing tools.
@@ -30,8 +32,6 @@ The earlier version of this page (August 2025) had no single pick: it noted Post
 3. **A free plan** you can start on, and what it leaves out.
 4. **Design and analytics in the same place:** an image editor or a Canva link for making the post, and figures on how posts did.
 5. **Open source:** whether you can read the code and run it on your own server.
-
-How we know: we compared these from the makers' pricing pages, help pages and code repositories on 26 December 2026. We have not tested them. We take no money or links from any maker.
 
 ## Postiz vs Buffer
 

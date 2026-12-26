@@ -11,6 +11,8 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Congressional_re
 
 Voice-to-text (dictation) apps let you hold a key, speak, and have the words typed into whatever app you are in. This page is for one person who wants to talk instead of type on a Mac or Windows computer: emails, messages, documents and prompts to AI tools.
 
+*How this page was made: AI agents compared these products from the makers' own pricing pages and documentation on 26 December 2026, and a second agent checked each price and claim against those pages. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+
 ## Our pick
 
 **[Superwhisper](https://superwhisper.com/)**: start on Free ($0), move to Pro at $8.49 a month if you want the text tidied for you. Free gives unlimited dictation that is turned into text on your own computer, so nothing you say leaves it. Pro is the cheapest monthly subscription on this page, and one licence covers your Macs, Windows PCs, iPhone and Android phone.
@@ -32,8 +34,6 @@ What would change the pick: if you dictate under 2,000 words a week and want pol
 3. **What you get without paying.** Free plans range from unlimited to 2,000 words in total.
 4. **Clean-up.** Whether the app removes "um", adds punctuation and formats the text for the app you are in, and whether that costs extra.
 5. **Where it runs.** Mac and Windows at least; Linux and phones are a bonus.
-
-How we know: we compared these from the makers' pricing pages, documentation, privacy pages and code repositories on 26 December 2026. We have not tested them, so this page says nothing about how accurate or fast each one is. We take no money or links from any maker.
 
 ## Superwhisper vs Wispr Flow
 

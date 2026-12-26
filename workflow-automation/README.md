@@ -11,6 +11,8 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Chesapeake_and_P
 
 Workflow automation tools (Zapier and its alternatives) watch one app for an event and then do things in others: a form comes in, a row is added to the tracker, the team is told in chat, the client gets an email. This page is for a team of up to five people, with no developer, that wants a handful of such workflows of three or four steps each, running a few hundred times a month.
 
+*How this page was made: AI agents compared these products from the makers' own pricing pages and documentation on 26 December 2026, and a second agent checked each price and claim against those pages. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+
 ## Our pick
 
 **[Activepieces](https://www.activepieces.com/pricing)**, Free plan, $0 for up to 5 users and 1,000 runs a month; then Plus, $20 a month flat for 10,000 runs. It is the only option here whose free plan covers five people and any number of workflows, and it counts a whole run as one credit, so adding a step does not add to the bill. Activepieces itself describes Free as "meant for exploring the product and building lightweight automations", with community support only, which is about what this reader needs; a sixth person means the Team plan at $200 a month.
@@ -30,8 +32,6 @@ Two products from the earlier version of this page are gone. [Val Town is shutti
 3. **Ready-made connectors.** With no developer, an app without a connector is an app you cannot use. We give each maker's own count.
 4. **Seats.** Whether five people can build and fix workflows on the plan priced, or only one.
 5. **Self-hosting,** for teams that must keep data on their own server.
-
-How we know: we compared these from the makers' pricing pages, documentation and licence files on 26 December 2026. We have not tested them, so this page says nothing about which is easiest to learn. We take no money or links from any maker.
 
 ## Activepieces vs Zapier
 

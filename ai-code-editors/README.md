@@ -11,6 +11,8 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Two_women_operat
 
 AI code editors are desktop editors with a model built in: it suggests code as you type, and an agent can read the project and change several files at once. This page is for a developer working alone or in a small team who wants one editor and one paid plan, at about $20 a month or less.
 
+*How this page was made: AI agents compared these products from the makers' own pricing pages and documentation on 26 December 2026, and a second agent checked each price and claim against those pages. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+
 Two of the best-known names have changed. Cursor's site now says "Cursor is now Grok Build", and Windsurf's site now leads to Devin Desktop, "the new name for Windsurf".
 
 ## Our pick
@@ -31,8 +33,6 @@ What would change the pick: if agents work for you most of the day, $15 of credi
 2. **Model choice** (the key one): which labs' models the plan includes, and whether you can bring your own API key. The best coding model changes every few months, so a plan tied to one lab's models ties you to that lab.
 3. **Included use:** how much completion and agent use the price covers, and whether the maker states it as a number.
 4. **Open source and platforms:** whether the source is published, and whether it runs on macOS, Windows and Linux.
-
-How we know: we compared these from the makers' pricing pages, documentation and code repositories on 26 December 2026. We have not tested them, so nothing here says how good the suggestions or the agents are. We take no money or links from any maker.
 
 ## VS Code with Copilot vs Cursor (now Grok Build)
 

@@ -11,6 +11,8 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Cameramen_for_th
 
 Screen recorders capture your screen, with your face in a corner if you want it, and give you a link to send instead of a meeting. This page is for a team of up to five people who send that kind of video to colleagues and customers, on Mac or Windows.
 
+*How this page was made: AI agents compared these products from the makers' own pricing pages and documentation on 26 December 2026, and a second agent checked each price and claim against those pages. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+
 ## Our pick
 
 **[Cap](https://cap.so)**, Cap Pro plan, $12 per user a month billed monthly ($60 a month for five people). It gives unlimited share links of any length, has apps for Mac, Windows and Linux, and costs a third less than Loom. ScreenPal matches it on price; what sets Cap apart is that it is open source, so you can host the videos yourself if you ever need to.
@@ -29,8 +31,6 @@ What would change the pick: if your company already runs on Jira and Confluence,
 3. **What is free:** how far a team gets before paying, and whether the free plan may be used for work.
 4. **Platforms:** Mac, Windows, Linux, browser, phone.
 5. **A way out:** is it open source, can you host it yourself, can you take your videos with you?
-
-How we know: we compared these from the makers' pricing pages, documentation and code repositories on 26 December 2026. We have not tested them, so we say nothing here about how the recordings look or how the apps feel to use. We take no money or links from any maker.
 
 ## Cap vs Loom
 
