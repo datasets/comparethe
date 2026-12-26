@@ -14,9 +14,9 @@ https://clickvote.dev
 
 ClickVote offers more than simple likes: it supports reviews and upvotes across any content type. It’s positioned for developers who want flexible components with an emphasis on customizability.  
 
-- 💰 Free plan: 1k–2k reactions/month  
+- 💰 Free plan: 1,000 reactions/month  
 - 💰 $50/month for ~10k reactions/month  
-- ✅ Open source
+- ❓ Open source, the site says, but as of December 2026 its repository link leads to a different product (Postiz), the hosted app does not load and the site footer is dated 2023
 
 <img width="2895" height="1939" alt="image" src="https://github.com/user-attachments/assets/77b44d11-1008-4d04-9593-bf549a8c68c4" />
 
@@ -28,9 +28,11 @@ https://lyket.dev
 
 A lightweight service for embedding like and upvote buttons into any site. Lyket focuses on simplicity and fast integration, offering embeddable widgets and a small set of API endpoints.  
 
-- 💰 Free plan: ~5k pageviews/month  
-- 💰 €4/month billed yearly (~€50/year) for small usage  
-- 💰 ~€110/month for higher, more realistic usage tiers  
-- ❌ Closed source
+- 💰 Free plan: 500 pageviews/month  
+- 💰 €4/month billed yearly (€48/year) for up to 5,000 pageviews/month  
+- 💰 €10/month (or €100/year) for up to 50,000 pageviews/month  
+- ❌ Service closed source (its client libraries are MIT)
+
+Prices and limits re-checked against the makers' pricing pages on 26 December 2026 by an AI agent.
 
 <img width="2953" height="2074" alt="image" src="https://github.com/user-attachments/assets/7fd6e273-6697-43e5-98dd-003e4506808c" />

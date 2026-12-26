@@ -8,12 +8,12 @@ Visual website editors especially in place editable.
 
 What tools allow for a "wysiwyg" like experience with websites especially jamstack ones?
 
-- https://www.stackbit.com
+- Stackbit, which became Netlify Visual Editor (2026-12-26: Netlify says it closes on 8 February 2027): https://docs.netlify.com/manage/visual-editor/overview/
 - https://tina.io/
 
 ## editable.website
 
-https://editable.website - sveltekit. uses postgres backend. but does not really support jamstack afaict
+https://editable.website - sveltekit. uses postgres backend (2026-12-26: now SQLite). but does not really support jamstack afaict
 
 <img width="2800" height="1602" alt="image" src="https://github.com/user-attachments/assets/b8725a4b-fc59-4cd9-baba-00d194a61ac2" />
 
@@ -21,9 +21,11 @@ https://editable.website - sveltekit. uses postgres backend. but does not really
 a
 ## Primo
 
-Here is another one https://primo.so/ which also uses Svelte for frontend (https://github.com/primocms/primo) and Supabase as backend.
+Here is another one https://primo.build/ (was primo.so) which also uses Svelte for frontend (https://github.com/primocms/primo) and Supabase as backend (2026-12-26: now PocketBase with SQLite).
 
 **2025-09-01: looks like this is now INACTIVE as not updated since early 2024**
+
+**2026-12-26: active again; the repository's last commit is from December 2026**
 
 ## Decap CMS (previously Netlify CMS)
 
@@ -37,7 +39,7 @@ Netlify CMS has been rebranded to Decap CMS - https://github.com/decaporg/decap-
 
 Here's a new toolkit i came across today (2023-09-02): https://novel.sh
 
-https://github.com/steven-tey/novel (2025-09-01 last updated about 8m so medium active)
+https://github.com/steven-tey/novel (2025-09-01 last updated about 8m so medium active; 2026-12-26: no commit since January 2025)
 
 <img width="2760" height="1576" alt="image" src="https://github.com/user-attachments/assets/05d3630c-724a-461b-b3d2-47760d1e67e0" />
 
