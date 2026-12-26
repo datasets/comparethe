@@ -19,7 +19,7 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
 
 - **title:** the question people type, or "A vs B vs C" for a head-to-head. Short. No "ultimate guide", no year unless the year is the point. Do not start the body with a `# heading`: DataHub prints the title.
 - **description:** about 200 characters, a little more if renamed products need both names. The names people search for, who it is for, the pick, the date checked. This is the text search engines and link previews show.
-- **date:** the day the facts were checked, not the day the page was first made.
+- **date:** the day the facts were checked, not the day the page was first made. Keep an old page's `created` date; drop `updated`.
 - **source:** the folder's address on GitHub.
 
 ## Shape
@@ -79,6 +79,7 @@ Every figure comes from the makers' own pages linked on this page, read on this 
 Notes on the shape:
 
 - The pick comes before anything else a reader has to scroll past. A reader who stops after "Our pick" should leave with an answer.
+- **The made-by line** is written before the check has happened. It becomes true only when step 9 is done, so the page must not be merged until then.
 - **Length.** About 1,300 words in all. The usual excess: a third head-to-head, fine print that lists every plan, a closing list of sources that repeats the links above. Each maker's page is linked once in the table (its pricing page) and where a fine-print fact needs another page.
 - A head-to-head heading is a search phrase ("Cursor vs Windsurf"). One, or two if the famous default and the closest rival are different products; each ends on a deciding factor. If the pick is the famous default, compare it with the most-searched rival.
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Columns that only describe (platforms, what kind of thing it is) can be plain text. Bold the pick's row. Sort by how well each fits the reader, best first: the pick, then by the key criterion, then by price.
