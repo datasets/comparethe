@@ -109,4 +109,13 @@ A fresh agent read all six files for damage done by the single-sentence rules ad
 
 A fresh agent ran "Refreshing a page" on a page remade the day before. Every figure, quote and sum held, so the only change it made was to four dates, which would have made the made-by line untrue (no second agent had checked on the new date) and put `items.csv` out of step. The change was dropped. It listed sixteen gaps in the section: who re-reads, no check after the fix, nothing for "nothing changed", `items.csv` and `data/` not mentioned, no word on merging. The section is now five numbered steps.
 
+## 27 December 2026: a third reader, and what the gate did
+
+A third fresh reader read all ten remade live pages and five of the eight unpublished ones, without opening a maker's page. It would act on five, try four, and treat two as no better than a shortlist (projectors, podcast recording). Most of its points were the page disagreeing with itself: "six compared" above a table of five, a price for "a site on your own domain" that left out the domain, a "third of the price" set between a yearly and a monthly rate, a head-to-head that named neither pick.
+
+- **Podcast recording.** The reader would not take the pick. Filling the gaps showed the paid alternative (Iris.fm, $9) could not be confirmed to record video on that plan, so the page was recast as Zencastr free or Descript at $24. The full check that followed found sixteen points, nearly all on Descript: its terms had been read less closely than the rivals' it was preferred to, "the cheapest plan we could confirm" had never been put to a cheaper row whose terms were unread, and the maker's privacy policy answered a question the page listed as unchecked.
+- **CRM.** The reader would only try it, because the best-known rival is unpriced. A second read of the rival's help pages found its plan names and limits, not its price; the page stays "the cheapest we could price" and unpublished.
+
+What this adds: a pick moved onto a new product needs that product read as hard as the one it replaced, and "cheapest we could confirm" has to name the cheaper rows it could not confirm.
+
 Not yet tested: a page on a topic with no folder at all; a refresh that finds a changed price (the projectors page, once the offers on it end).
