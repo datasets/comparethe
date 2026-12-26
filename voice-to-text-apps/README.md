@@ -1,6 +1,6 @@
 ---
-title: "What is the best voice-to-text app for dictating on Mac or Windows?"
-description: "Superwhisper, Wispr Flow, Aqua Voice, Willow, VoiceInk, Handy and two more dictation apps compared on price, privacy and clean-up for one person. Our pick: Superwhisper. Prices checked 26 December 2026."
+title: "Superwhisper vs Wispr Flow vs Handy: dictation apps compared"
+description: "Our pick for dictating on Mac or Windows: Superwhisper, free on your own device. Wispr Flow, Aqua Voice, Willow, VoiceInk, Handy and two more compared on price, privacy and clean-up. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/voice-to-text-apps
 hero_image: assets/hero.jpg

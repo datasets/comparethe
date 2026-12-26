@@ -1,6 +1,6 @@
 ---
-title: "What is the best workflow automation tool for a small team?"
-description: "Activepieces, Zapier, Make, n8n, Pabbly Connect, Power Automate and IFTTT compared for a team of up to five that wants its apps to pass work to each other without a developer. Our pick: Activepieces, free for five people. Prices checked 26 December 2026."
+title: "Zapier alternatives for a small team: prices and limits"
+description: "Our pick for a team of up to five with no developer: Activepieces, free for five people. Zapier, Make, n8n, Pabbly Connect, Power Automate and IFTTT compared. Prices checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/workflow-automation
 hero_image: assets/hero.jpg
@@ -15,7 +15,7 @@ Workflow automation tools (Zapier and its alternatives) watch one app for an eve
 
 ## Our pick
 
-**[Activepieces](https://www.activepieces.com/pricing)**, Free plan, $0 for up to 5 users and 1,000 runs a month; then Plus, $20 a month flat for 10,000 runs. It is the only option here whose free plan covers five people and any number of workflows, and it counts a whole run as one credit, so adding a step does not add to the bill. Activepieces itself describes Free as "meant for exploring the product and building lightweight automations", with community support only, which is about what this reader needs; a sixth person means the Team plan at $200 a month.
+**[Activepieces](https://www.activepieces.com/pricing)**, Free plan, $0 for up to 5 users and 1,000 runs a month; then Plus, $20 a month flat for 10,000 runs. It is the only option here whose free plan covers five people and any number of workflows, and it counts a whole run as one credit, so adding a step does not add to the bill. Activepieces itself describes Free as "meant for exploring the product and building lightweight automations", with community support only, and runs past the 1,000 wait for the next month, which is about what this reader needs; a sixth person means the Team plan at $200 a month.
 
 - **If an app you use is not on [Activepieces' list](https://www.activepieces.com/pieces):** [Make](https://www.make.com/en/pricing), Core plan, shown at $9 a month for 10,000 credits. About 3,500 apps and no charge per user. The two are close, and Make is the cheaper paid plan, but its free plan stops at two active scenarios and it [counts each step](https://help.make.com/how-features-use-credits), not each run.
 - **If you need the longest list of apps and can pay for it:** [Zapier](https://zapier.com/pricing), Team plan, $103.50 a month for 2,000 tasks and 25 users. Its $29.99 Professional plan has one seat.
@@ -23,7 +23,7 @@ Workflow automation tools (Zapier and its alternatives) watch one app for an eve
 
 What would change the pick: one missing connector. Activepieces lists 770+ integrations against Make's 3,500+ and Zapier's 10,000+. Check its list for every app you use before you start; if one is missing, take Make.
 
-Two products from the earlier version of this page are gone. [Val Town is shutting down](https://blog.val.town/winding-down) on 10 January 2027 and went into read-only mode on 10 December, and [Pipedream deprecated its Workflows product](https://pipedream.com/docs/workflows) on 17 December 2026 (Pipedream now sells connectors for developers' own apps instead). [Relay.app](https://relay.app/) shut down in September 2026.
+Three products you may have seen recommended are gone or going. [Val Town is shutting down](https://blog.val.town/winding-down) on 10 January 2027 and went into read-only mode on 10 December, and [Pipedream deprecated its Workflows product](https://pipedream.com/docs/workflows) on 17 December 2026 (Pipedream now sells connectors for developers' own apps instead). [Relay.app](https://relay.app/) shut down in September 2026.
 
 ## What we compared on
 

@@ -1,6 +1,6 @@
 ---
-title: "What is the best website builder for a small business site with a blog?"
-description: "WordPress.com, Squarespace, Wix, Webflow, Framer, Ghost and Hostinger compared on price, page limits, editors and export for a small site with a blog. Our pick: WordPress.com Personal. Prices checked 26 December 2026."
+title: "WordPress.com vs Squarespace vs Wix: prices and limits"
+description: "Our pick for a small site with a blog: WordPress.com Personal, $9 a month. Squarespace, Wix, Webflow, Framer, Ghost and Hostinger compared on price, page limits, editors and export. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/website-builders
 hero_image: assets/hero.jpg
@@ -21,7 +21,7 @@ Hosted website builders let you make and run a site without a server of your own
 - **If you want open source or to self-host:** WordPress itself is [GPL software](https://wordpress.org/about/license/) you can run on any host. [Ghost](https://ghost.org/pricing/) is also open source, and is sold hosted as Ghost(Pro).
 - **If you would rather have no storage cap and can pay more:** Squarespace Basic, $19 a month billed yearly; its pricing page promises "no caps on your bandwidth or storage usage".
 
-What would change the pick: selling online, since several of these plans limit or charge extra for payments. The earlier version of this page (2024) was a set of notes with no pick.
+What would change the pick: selling online, since several of these plans limit or charge extra for payments.
 
 ## What we compared on
 
@@ -57,13 +57,13 @@ What would change the pick: selling online, since several of these plans limit o
 | [Wix](https://www.wix.com/plans) Light | 🟡 $24 ($17 billed yearly) | 🟡 100 static pages, 298 in all; 2 GB | 🟡 2 collaborators | ❌ Must stay on Wix's servers |
 | [Framer](https://www.framer.com/pricing) Basic | ❓ Monthly rate not shown ($10 billed yearly) | ❌ 30 pages; 1,000 CMS items | 🟡 Owner; $20 a month per extra editor | ❓ Framer's help pages disagree |
 
-Left out: [Carrd](https://carrd.com/pro) (from $19 a year, but it makes one-page sites), [Weebly](https://www.weebly.com/pricing), Google Sites and Shopify (not looked at), and from the earlier page [Divhunt](https://divhunt.com/pricing) (now AI-built sites) and [Swipe Pages](https://swipepages.com/pricing/) (landing pages).
+Left out: [Carrd](https://carrd.com/pro) (from $19 a year, but it makes one-page sites), [Weebly](https://www.weebly.com/pricing), Google Sites and Shopify (not looked at), [Divhunt](https://divhunt.com/pricing) (now AI-built sites) and [Swipe Pages](https://swipepages.com/pricing/) (landing pages).
 
 ### Fine print
 
 - **WordPress.com:** the pricing page says every paid plan includes plugin installation and ad-free sites, and that "monthly plans do not include a free domain name". [Export](https://wordpress.com/support/export/) covers posts, pages and comments.
-- **Squarespace:** its pricing page showed us New Taiwan dollars, so the dollar figures are from [Squarespace's own cost guide](https://www.squarespace.com/blog/how-much-does-a-website-cost) of 21 December 2026: "$19 to $99 per month when billed annually, or $25 to $139 per month when billed monthly". We infer that $25 is Basic, hence the ❓. Basic adds a 2% fee on store sales. [Page limits](https://support.squarespace.com/hc/en-us/articles/206543087-Page-limits); [export](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content).
-- **Wix:** dollar prices are from [Wix's plans guide](https://www.wix.com/blog/wix-premium-plans) of 16 December 2026; the plans page showed us $17.77 including GST. Light cannot accept payments. [Page limits](https://support.wix.com/en/article/cms-creating-unlimited-site-pages-with-a-dynamic-page); [hosting](https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere): a site "needs to be hosted and operated on Wix's servers".
+- **Squarespace:** the dollar figures are from [Squarespace's own cost guide](https://www.squarespace.com/blog/how-much-does-a-website-cost) of 21 December 2026: "$19 to $99 per month when billed annually, or $25 to $139 per month when billed monthly". We infer that $25 is Basic, hence the ❓. Basic adds a 2% fee on store sales. [Page limits](https://support.squarespace.com/hc/en-us/articles/206543087-Page-limits); [export](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content).
+- **Wix:** dollar prices are from [Wix's plans guide](https://www.wix.com/blog/wix-premium-plans) of 16 December 2026. Light cannot accept payments. [Page limits](https://support.wix.com/en/article/cms-creating-unlimited-site-pages-with-a-dynamic-page); [hosting](https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere): a site "needs to be hosted and operated on Wix's servers".
 - **Hostinger:** its page prices only a 48-month term, paid at once. $143.52 for 48 months works out at $2.99 a month, then "renews at $10.99/mo for 12 months". Its help pages now call the product Hostinger AI Builder. [Moving content](https://www.hostinger.com/support/11767392-hostinger-ai-builder-manual-mode-moving-your-content/).
 - **Ghost(Pro):** the pricing page's markup holds both rates, $18 billed monthly and $15 billed yearly; Ghost's [comparison with WordPress](https://ghost.org/vs/wordpress/) also says $15. Starter has one built-in theme; custom themes start at the Publisher plan.
 - **Webflow:** the $15 Basic plan ($25 billed monthly) is "for simple sites that don't need a CMS", so a blog needs Premium. The monthly rates sit in the pricing page's markup, behind its billing switch. Exported code leaves CMS content out.
