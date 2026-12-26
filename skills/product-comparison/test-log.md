@@ -80,6 +80,8 @@ A fresh writer got only the rewritten skill and a 26-word stub, and stopped afte
 - **The checker**, on the brief alone: 63 claims, 3 wrong, 3 saying more or less than the maker, 5 could not check, 4 marks against the legend. It found, unprompted, what earlier checkers had to be told to look for: the feature confirmed for the wrong plan (the paid alternative "to be sure of a date" was a plan where the maker assigns the date), marks against the legend, a left-out product whose stated reason was false, and the pick resting on two ❓. It ended with "not ready", as the brief asks.
 - **The reader:** "as a trial only". The pick rested on a rival's price being unstated, not on a difference between the products.
 
-What it showed: the briefs now carry what the conductor used to add by hand. The self-check step did not stop four marks breaking the legend, because the legend itself could not fit every column; that is now a rule. A first draft still does not pass the reader. Three agents and a repair remain the method, not a safety net.
+What it showed: the briefs now carry what the agent running the work used to add by hand. The self-check step did not stop four marks breaking the legend, because the legend itself could not fit every column; that is now a rule. A first draft still does not pass the reader. Three agents and a repair remain the method, not a safety net.
+
+The repair after those two reports was then sent back on the second-pass brief. Every first-pass fault was fixed, and the second pass found four new ones, all in sentences added by the repair (a claim the page itself lists as not checked; "may well be free" with nothing behind it; a title promising alternatives when the answer is the famous default; a caveat dropped from the description). Fixed; the page is on `main`, not registered.
 
 Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.
