@@ -10,6 +10,8 @@ Looking for something with **Apple Books-level reading UX**, that can **highligh
 
 Readwise Reader (what prompted this — "Weedwise" 😄) does the export side better than anything else, but it's ~$120/year. Is there something nearly as good for free, or much cheaper?
 
+*Changed since this page was written (found by an AI agent checking the makers' pages on 27 December 2026; the text below is not yet updated): Readwise now sells a ["Highlights only" plan](https://readwise.io/pricing) at $7.99 a month billed yearly (about $96 a year) that includes export to Obsidian, so $120 a year is no longer the floor. BookShelves' unlock is [$9.99](https://apps.apple.com/us/app/bookshelves-ebook-reader/id6756848973) on the US App Store, not $6.99. ClipVault has gone: its address is for sale.*
+
 ## TL;DR
 
 - **Probably the best all-round free pick:** [Readest](https://github.com/readest/readest) — free, open source (AGPLv3, 23.7k★ on GitHub), real iOS App Store app (no sideloading). Native Markdown export plus a free community Obsidian plugin that syncs straight from its local library files. Being open source is a real advantage over everything else on this page except KOReader: there's no company to shut down and no solo developer to walk away, which is exactly what killed Marvin and is quietly threatening KyBook 3.
