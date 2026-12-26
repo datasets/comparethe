@@ -36,3 +36,5 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 - **Most makers lead with the yearly rate.** Show both in the cell ("$9/mo billed monthly; $4/mo billed yearly"), rank on one of them throughout, and say which.
 - **Figures in the page's own HTML** (a `data-` attribute behind a billing switch, embedded JSON) count as the maker's page: say in the fine print where the figure was read. A separate script file or API the page calls does not.
 - **The thing readers care about most cannot be read from a maker's page** (ease of use, how good the templates look). Choose criteria you can check, and say in the first lines of "What we did not check" that the page does not cover it.
+- **A figure you worked out, not one you read** (a monthly price from a struck-through yearly total, "one editor" from a sentence about team members). It may go on the page only with ❓ and the words "our reading of", and the pick may not rest on it.
+- **The famous default never prints its own price** (a free product everyone knows is free). Write what the maker's page does say, mark the price ❓, and do not give the cell a ✅.
