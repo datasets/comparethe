@@ -4,6 +4,7 @@ description: "A first-person comparison of ChatGPT's browser, Dia, Comet, Zen, B
 date: 2026-07-29
 created: 2026-07-29
 updated: 2026-07-29
+source: https://github.com/datasets/comparethe/tree/main/chatgpt-atlas-is-shutting-down
 ---
 
 ChatGPT Atlas is shutting down. More precisely, OpenAI says Atlas is scheduled to stop working on **9 August 2026**—not the 20th, as I first thought. I need to move my bookmarks and important open tabs before then because they will not transfer automatically.
