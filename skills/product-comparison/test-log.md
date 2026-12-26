@@ -101,4 +101,8 @@ The repair after those two reports was then sent back on the second-pass brief. 
 - **Applicant tracking.** Writer answered "a choice of two" (Dover free, Manatal $57) tipped by a clause in Dover's terms, under a title naming Lever, Greenhouse and JazzHR, two of which publish no price. Checker: 78 claims, "not ready": one maker was judged on its privacy policy and the rest on their terms, and the Dover clause was cut short of two facts. Reader: would take Manatal, never Dover. Recast with Manatal as the pick and a category title; second pass "not ready, narrowly" (two sentences), third pass ready. The check brief now says which documents count as terms, the same for every maker.
 - Both writers pointed out that the made-by line is untrue until the checker has run, and that a title of famous names fails when none of them is the answer.
 
+## 27 December 2026: a second critique, after a dozen added rules
+
+A fresh agent read all six files for damage done by the single-sentence rules added since the rewrite. It found twelve contradictions (worst: marks on the price column stated three ways; "every cell or none" against "n/a"; three different triggers for sending a page back, with no end to the loop), about fourteen rules stated twice, and the gap that mattered: no rule for the commonest outcome, a reader who would act "as a trial only". Applied as small edits: one rule for price-column marks, a stated loop that stops after two rounds, "ready and a reader would act" as the gate, the whole-price rule moved to the writer, repeated rules cut from facts.md and page.md.
+
 Not yet tested: a page on a topic with no folder at all; a refresh of a page made with the skill.

@@ -18,7 +18,7 @@ You are checking a product comparison page before it is published. Your job is t
 6. Redo every sum and unit conversion. Check that a quoted page says as much as the claim it supports, and no more. Where a maker's two pages disagree, say so.
 7. Open every link. Flag dead links, redirects to something else, affiliate or tracking parameters. If there is a hero image, confirm its licence and credit on the image's own page.
 8. Read the page as its named reader. Flag: the made-by line missing; no clear answer; a claim about ourselves nobody could have confirmed ("independent"); a product of DataHub, Datopian or Flowershow shown without saying so; any sentence that says or implies we used or tested something; hype words; a price with no date or plan name; yearly and monthly prices mixed; an account of what happened when the page was made ("refused our request").
-9. When fetching, identify yourself only as `DataHub (datahub.io)`, and never put a person's name or details in a request. A pricing page whose figures are drawn by script often has them in its HTML (`data-` attributes, embedded data) or in the maker's documentation: look there. A billing switch or tab showing two figures is not a contradiction. If a site blocks you or wants a login, do not work round it: try one other page of the same maker's, then mark the claim "could not check".
+9. When fetching, identify yourself only as `DataHub (datahub.io)`, and never put a person's name or details in a request. Save a copy of each page you read outside the repository, for a second pass. A pricing page whose figures are drawn by script often has them in its HTML (`data-` attributes, embedded data) or in the maker's documentation: look there. A billing switch or tab showing two figures is not a contradiction. If a site blocks you or wants a login, do not work round it: try one other page of the same maker's, then mark the claim "could not check".
 
 Report a table, worst first:
 
@@ -29,9 +29,9 @@ Verdicts: **wrong** (give the right value, quoted; a contradiction inside the pa
 
 ## Brief for a second pass
 
-Send this to the same checker when the answer changed, more than a handful of cells changed, the page was cut heavily, or it said "not ready".
+Send this to the same checker (who saved copies of the makers' pages on the first pass) when the answer changed, more than a handful of cells changed, the page was cut heavily, or it said "not ready".
 
-The page has been changed on your report. Re-read the whole file. Use your saved copies for facts you already confirmed; fetch again only for what is new. Be hardest on what is new: a reworked pick is where an unearned claim comes in. Check that no caveat a remaining claim leans on was cut; that every figure and difference in the new text is right; that the marks still follow the legend; that the pick, head-to-heads, table, fine print and "What we did not check" do not contradict each other; and that the made-by line is now true. Reply with the remaining problems, worst first, with the maker's words, then one line: ready to publish, or not and why.
+The page has been changed on your report. Re-read the whole file. Use your saved copies for facts you already confirmed; fetch again only for what is new. Be hardest on what is new: a reworked pick is where an unearned claim comes in. Check that no caveat a remaining claim leans on was cut; that every figure and difference in the new text is right; that the marks still follow the legend; that the title, description and "(the key one)" still match the answer; that the pick, head-to-heads, table, fine print and "What we did not check" do not contradict each other; and that the made-by line is now true. Reply with the remaining problems, worst first, with the maker's words, then one line: ready to publish, or not and why.
 
 ## Brief for the reader
 

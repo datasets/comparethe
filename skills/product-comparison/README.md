@@ -2,7 +2,7 @@
 
 For people browsing the repo. Agents read [SKILL.md](SKILL.md); this file is not loaded.
 
-**What it does:** turns a topic ("screen recorders", "Zapier alternatives") into a comparison page for [datahub.io/compare](https://datahub.io/compare): who it is for, one pick, why, a table of every option, each price dated and linked to the maker's own page, and a hero image. A second, fresh agent then checks every price and claim against the makers' pages before it is published.
+**What it does:** turns a topic ("screen recorders", "Zapier alternatives") into a comparison page for [datahub.io/compare](https://datahub.io/compare): who it is for, one answer (a pick, or a choice and what tips it), why, a table of every option, each price dated and linked to the maker's own page, and a hero image. A second, fresh agent then checks every price and claim against the makers' pages, and a third reads the page as a visitor and says whether it would act on it, before it is published.
 
 **Install:**
 
@@ -16,16 +16,16 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 
 **What is in it:**
 
-- [SKILL.md](SKILL.md): the ten steps and the rules.
+- [SKILL.md](SKILL.md): the eleven steps and the rules.
 - [references/facts.md](references/facts.md): how to read a maker's page, and what to do when it is blocked, silent, in another currency or contradicts itself.
 - [references/page.md](references/page.md): the frontmatter, the shape of a page, what breaks a page on DataHub, and how to choose and credit a hero image.
-- [references/check.md](references/check.md): the brief for the second agent, and what to do with its report.
+- [references/check.md](references/check.md): the briefs for the checker, its second pass and the reader, and what to do with their reports.
 
 **Where it comes from:** Rufus Pollock's [tool-evaluation](https://github.com/rufuspollock/skills/tree/main/skills/tool-evaluation) skill, which helps one person choose a tool in a chat. This one keeps its method (job stories, a few criteria taken from them, a pick and a backup, prices only from the maker's page with a date) and changes three things for a public page:
 
 - The reader is a kind of person, named in the first line, so there are no personal weights or 1 to 5 totals. The table uses ✅ 🟡 ❌ with a few words each, one criterion is marked as key, and the pick comes with "if you…" alternatives.
 - We have not used the products, so there is no trial plan. The page says it was compared from published information, and lists what was not checked.
-- A second agent checks the page against the makers' pages before it goes live.
+- A second agent checks the page against the makers' pages, and a third reads it as a visitor, before it goes live.
 
 The page shape is taken from [Web analytics tools compared](https://datahub.io/compare/web-analytics).
 

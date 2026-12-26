@@ -16,26 +16,29 @@ Turn a topic ("screen recorders") into a page a stranger can act on and check: w
 - **Nobody tests anything.** Every fact is read from a maker's own page today. So the page can answer "which costs least and what does the plan include", not "which is best to use", and its title and criteria must fit that.
 - **Three agents, not one.** You write. A fresh agent checks every claim against the makers' pages. Another fresh agent reads the page as a visitor and says whether it would act on it. The third is the real test: pages that passed the check have still failed it.
 - **Length:** about 1,500 words, frontmatter, tables and links included (`wc -w`). The pick and its alternatives take about 300, the table and fine print the most.
-- **A page on a new topic is not published by an agent.** Leave it on `main` unregistered and say so; a person decides.
+- **A page on a new topic is not published by an agent.** Give it a folder named for the category in lower case with hyphens, leave it on `main` unregistered and say so; a person decides.
+- **Do not rewrite the pages the repo's `AGENTS.md` lists as worked by a person.** For those, report clear faults of fact and add at most a dated note.
 
 ## Steps
 
 1. **Name the reader and the need** in one sentence, hard limits included: "a team of up to five who send screen-and-camera videos by link, on Mac or Windows". Take the need most people searching the category have. Where the bill depends on size (people, emails, gigabytes), give the reader a number, chosen where the makers' free and cheapest plans divide; where it depends on something else (a deadline, a budget), give that.
-2. **Name the category as people search it** and search it with "vs" and "alternatives", for names and questions only: prices in search results are stale. Title the page "A vs B vs C: …" or "…: prices and limits compared", never "What is the best…". Name products in the title only if the page can price them; if the famous names publish no price and none is the answer, use the category form.
+2. **Name the category as people search it** and search it with "vs" and "alternatives", for names and questions only: prices in search results are stale. Name products in the title only if the page can price them; if the famous names publish no price and none is the answer, use the category form.
 3. **List candidates widely, then cut** to 5 to 8 for the table. Include the well-known default, the cheapest or free one and an open-source one if there is one. Give one line to each famous name left out, with the honest reason ("not looked at", "its pages could not be read"). If the two or three names most people would search for cannot be read at all, stop and say so: a comparison without them is not worth publishing.
 4. **Set 3 to 5 criteria** that a maker's page can answer, and mark the one that decides as key. Price is always one, for the reader's scale ("5 people, billed monthly"), and is often the key one; where every option costs the same (all free), say so in a line and drop the column. If what readers care about most cannot be read anywhere (picture quality, ease of use), say so first under "What we did not check".
 5. **Collect every fact from the maker's own pages, opened today,** and keep the link: [references/facts.md](references/facts.md). One named plan per product, the cheapest that meets the need, read to the bottom of its column. Confirm each feature for that plan, not for the product.
-6. **Decide.** Give one answer for the named reader: a pick, or a choice of two with the one question that tips it. Then test it:
+6. **Decide.** Give one answer for the named reader: a pick, or a choice of two or three with the question that tips it. Then test it:
    - No row may tie or beat it on price and on the key criterion. If one does, name what else decides it and make that a criterion with a column, or change the answer. The extra criterion must be something the reader in step 1 would ask for, checkable on every maker's page; if the only one you can find is drawn around the pick, the honest answer is a choice of two or three and what tips it.
-   - It may not rest on a ❓ or on anything under "What we did not check".
+   - It may not rest on a ❓ or on anything under "What we did not check". If a rival's price is ❓, the pick cannot claim to be the cheapest.
+   - The criterion marked "(the key one)" is the one that decided. If the answer changes, move the mark.
+   - The price in the pick is the whole price for the named reader: if something they need (a domain, a second seat, an add-on) costs extra, say what.
    - If the way out you offer ("if you would never run a server, choose B") is one most readers would take, B is the answer or the page is a choice of two: write it that way in the pick line and the description.
-   - Where the options add up and a reader may use several (places to launch, places to post), answer "which first" and say so.
+   - Where a reader may use several options at once (places to launch, places to post), answer "which first" and say so.
    - Say what the pick does not give you, up to three "if you…" alternatives, and what would change it.
-7. **Write the page** to the shape in [references/page.md](references/page.md), with a credited public-domain hero image if one is quick to find.
+7. **Write the page** to the shape in [references/page.md](references/page.md), with a credited, openly licensed hero image if one is quick to find.
 8. **Check your own page before handing it over:** each mark against the legend above the table; every sum and unit; the answer inside the first 155 characters of the description; the word count; every ❓ and every "not checked" line tried once more on another page of the maker's.
-9. **Get it checked by a fresh agent** given only the page and the checker's brief in [references/check.md](references/check.md). Fix what it finds. If the answer or more than a handful of cells change, or it said "not ready", send it back to the same checker.
-10. **Get it read by another fresh agent** as a visitor, with the reader's brief in the same file. Fix what it finds; if the answer changes, back to step 9. After any repair or heavy cut, run both again: a repair is where a new unearned claim comes in.
-11. **Publish** only when the checker says ready: [references/page.md](references/page.md#publishing).
+9. **Get it checked by a fresh agent** given only the page and the checker's brief in [references/check.md](references/check.md). Fix what it finds. If the answer or more than a handful of cells change, or it said "not ready", send it back to the same checker with the second-pass brief (a fresh checker with the full brief, if the first cannot be resumed).
+10. **Get it read by another fresh agent** as a visitor, with the reader's brief in the same file. A reader who would act "as a trial only" or "no" has not passed: make the one change it asks for, or say on the page why you cannot. Whatever you change after either report, the answer, a fact, a mark, the title or the description, goes back to the checker for a second pass, and a changed answer goes to a fresh reader too: a repair is where a new unearned claim comes in. Stop after two rounds. If the checker still says "not ready" or the second reader still would not act, do not merge; report what is missing.
+11. **Publish** only when the checker says ready and a reader would act: [references/page.md](references/page.md#publishing).
 
 ## Rules on every page
 
@@ -44,16 +47,11 @@ Turn a topic ("screen recorders") into a page a stranger can act on and check: w
 - **Every price has a plan name, a currency, a billing period and the date checked.** US dollars, billed monthly, unless the page says otherwise once above the table.
 - **Every fact that decides something links to the maker's page** it came from. No affiliate links or tracking parameters.
 - **❓ means "not confirmed on a maker's page".** Never ✅ on a guess, and never a ❓ where the maker does say somewhere.
-- **Say where a figure is, never what happened to us.** "From its comparison page" is a source. "Refused our request", "shown to us in yen" and "the earlier version of this page" are a log: the reader cannot see any of it. One plain clause under "What we did not check" is enough.
+- **Say where a figure is, never what happened to us.** "From its comparison page" is a source. "Refused our request", "shown to us in yen" and "drawn by script" are a log: the reader cannot see any of it. One plain clause under "What we did not check" is enough.
 - **Write as "we", plainly.** Lead with the answer. Round numbers. No hype words or makers' slogans. They/them for people.
 
 ## Refreshing a page
 
 Prices go stale in months; a page with sale prices, in days. Give the live page to a checker alone (step 9). Fix what changed, from the maker's page, without rewriting. Update `date`, the `Checked` heading and the description if it names a price. If the answer changed, say so in one dated line under it ("Updated 3 March 2027: …"). If more is wrong than right, remake the page instead.
 
-## References
-
-- [references/facts.md](references/facts.md): how to read a maker's page, and the hard cases (currencies, billing periods, offers, usage pricing, hardware, terms of use).
-- [references/page.md](references/page.md): frontmatter, the page's shape, marks, the hero image, what breaks a page, publishing.
-- [references/check.md](references/check.md): the checker's brief, the second-pass brief, the reader's brief, and what the writer does with each.
-- [test-log.md](test-log.md): what went wrong on each page made so far, and what changed in the skill because of it.
+[test-log.md](test-log.md) records what went wrong on each page made so far and what changed here because of it.
