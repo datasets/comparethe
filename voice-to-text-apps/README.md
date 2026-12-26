@@ -17,7 +17,9 @@ Voice-to-text (dictation) apps let you hold a key, speak, and have the words typ
 
 **[Superwhisper](https://superwhisper.com/)**: start on Free ($0), move to Pro at $8.49 a month if you want the text tidied for you. Free gives unlimited dictation that is turned into text on your own computer, so nothing you say leaves it. Pro is the cheapest monthly subscription on this page, and one licence covers your Macs, Windows PCs, iPhone and Android phone.
 
-One caveat on hardware: the maker says its on-device models "only run really well on Apple Silicon macs" and recommends cloud models, which are Pro, on Intel Macs; on [Windows](https://superwhisper.com/docs/get-started/windows) computers with ARM chips some of its local models are not supported yet. On those machines the free, on-device case is weaker.
+What "on your own computer" means depends on the machine. On an Apple Silicon Mac the paragraph above holds as written; on an Intel Mac the maker says "Intel Macs work best with Cloud models. Offline models only run really well on Apple Silicon macs", and cloud models are Pro and send your audio to a server. On a [Windows](https://superwhisper.com/docs/get-started/windows) PC the free Whisper Large v3 Turbo model runs on the graphics chip where it supports Vulkan and otherwise on the processor, "which is much slower", and on Windows computers with ARM chips it is not supported yet: the maker calls Parakeet Multilanguage, a Pro model, "the only local voice model for Windows ARM", so Free's on-device dictation is not on offer there. Pro's clean-up uses a cloud model by default, so the text, though not the audio, leaves your computer, unless you choose the on-device S1-mini model, which is English only, works only in the Message and Mail modes and does not run on Windows ARM.
+
+Why not the dictation that comes with the computer: it may be enough. Microsoft says Windows voice typing "uses online speech recognition" and needs an internet connection, though on Copilot+ PCs, in English, it also corrects "grammar, punctuation, and filler words" on the device. Apple's Dictation adds punctuation in supported languages, and in macOS 27 improves "spelling, punctuation, and capitalization" only in English on Macs with an M3 chip or later and at least 12 GB of memory. Both are free; Superwhisper Free keeps everything on the computer on any Mac or Windows PC it runs local models on, and its paid Pro modes go further, as far as "a full rewrite in your format".
 
 - **If you want it free and open source:** [Handy](https://handy.computer/) does the same basic job (press, speak, text appears, all on your computer) on Mac, Windows and Linux for nothing. Its downloads are for computers only, and tidying the text is an experimental setting you wire up yourself.
 - **If you are on a Mac and want to pay once:** [VoiceInk](https://tryvoiceink.com/) is $25 once for one Mac, with clean-up included, and its code is open.
@@ -64,7 +66,7 @@ Left out: **Typeless**, because its Pro plan is $30 a month unless you pay for a
 
 ### Fine print
 
-- **Superwhisper:** Free is "unlimited dictation with any local Whisper model, custom vocabulary, text replacements, and up to two modes without AI processing. Nothing you dictate leaves your device." Buying Pro inside the iPhone or Android app costs more. [Pricing](https://superwhisper.com/#pricing), [plans](https://superwhisper.com/docs/billing/plans), [introduction](https://superwhisper.com/docs/get-started/introduction), [terms](https://superwhisper.com/terms).
+- **Superwhisper:** Free is "unlimited dictation with any local Whisper model, custom vocabulary, text replacements, and up to two modes without AI processing. Nothing you dictate leaves your device." Buying Pro inside the iPhone or Android app costs more. [Pricing](https://superwhisper.com/#pricing), [plans](https://superwhisper.com/docs/billing/plans), [introduction](https://superwhisper.com/docs/get-started/introduction), [voice models](https://superwhisper.com/docs/models/voice), [language models](https://superwhisper.com/docs/models/language), [choosing a model](https://superwhisper.com/docs/get-started/choose-your-model), [terms](https://superwhisper.com/terms).
 - **Handy:** MIT licence; post-processing is marked Alpha. [Code](https://github.com/cjpais/Handy), [post-processing](https://handy.computer/docs/post-processing).
 - **VoiceInk:** needs macOS 15 or later; on Intel Macs the maker recommends cloud transcription.
 - **Willow:** the free Basic plan is "Unlimited weaker speech-to-text model"; Willow's [help centre](https://help.willowvoice.com/en/articles/12854184-willow-pricing-plans-overview) adds that on Mac and Windows it gives 2,000 words a week on the better model first. [Pricing](https://willowvoice.com/pricing), [security](https://willowvoice.com/security).
@@ -75,7 +77,7 @@ Left out: **Typeless**, because its Pro plan is $30 a month unless you pay for a
 
 - How accurate, fast or pleasant any of these is to use.
 - Whether the free plans may be used for paid work. We found no rule against it in Superwhisper's terms, and Handy's MIT licence allows it.
-- Whether Superwhisper's smaller local models run well on Windows ARM computers, and whether a Pro licence covers Linux.
+- Which of Superwhisper's local models run on an Intel Mac (the maker gives no list; it says Cohere Transcribe needs Apple silicon), and whether a Pro licence covers Linux.
 - Whether Wispr Flow's free plan tidies text exactly as Pro does: the maker says the free plan includes "AI voice dictation" and does not list clean-up as a paid extra.
 
 ## Checked 26 Dec 2026

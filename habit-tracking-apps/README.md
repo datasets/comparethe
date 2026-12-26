@@ -24,7 +24,7 @@ What the free plan does not give you: home screen widgets, charts, and more than
 - **If you have more than four habits, or want an Apple Watch app:** [Streaks](https://streaks.app/), $5.99 once, no subscription. Up to 24 habits, on iPhone, iPad, Apple Watch and Mac. Apple devices only.
 - **If you want the same list on your phone and your computer:** [Habitify](https://habitify.me/pricing) syncs across devices on its free plan, but the free plan stops at three habits, and Habitify's own pages do not agree on what the paid plan costs (see the fine print).
 
-What would change the pick: a fifth habit. HabitKit then asks you to pay for Pro, and on an iPhone the $5.99 for Streaks is the more certain price.
+What would change the pick: a fifth habit. HabitKit then asks you to pay for Pro, which its US App Store listing shows at $0.99 to $4.99 a month, $5.99 to $24.99 a year or $14.99 to $29.99 once ❓; on an iPhone the $5.99 for Streaks is the more certain price.
 
 ## What we compared on
 
@@ -64,7 +64,7 @@ Left out: we could not find **Habituator** in the US App Store on 26 December 20
 
 ### Fine print
 
-- **HabitKit:** the maker's [help page on Free and Pro](https://habitkit.app/help/billing-and-premium/what-habitkit-pro-unlocks) says the free app covers "up to four habits, for as long as you like", and that Pro "does not add automatic sync, an Apple Watch app". It gives no prices for Pro ("store prices vary by country"), and the [US App Store listing](https://apps.apple.com/us/app/habit-tracker-habitkit/id6443918070) shows several; we could not tell which apply today ❓. [Google Play listing](https://play.google.com/store/apps/details?id=com.roehl.habitkit).
+- **HabitKit:** the maker's [help page on Free and Pro](https://habitkit.app/help/billing-and-premium/what-habitkit-pro-unlocks) says the free app covers "up to four habits, for as long as you like", and that Pro "does not add automatic sync, an Apple Watch app". It gives no prices for Pro ("store prices vary by country"), and the [US App Store listing](https://apps.apple.com/us/app/habit-tracker-habitkit/id6443918070) shows several under each name: "HabitKit Pro (1 Month)" at $0.99, $1.99 and $4.99, "(1 Year)" at $5.99, $11.99 and $24.99, "(Lifetime)" at $14.99 and $29.99, and one item named only "HabitKit Pro" at $59.99. Neither says which apply today ❓. The [US Google Play listing](https://play.google.com/store/apps/details?id=com.roehl.habitkit&hl=en_US&gl=US) gives only "$0.99 - $37.99 per item".
 - **Loop Habit Tracker:** its [code page](https://github.com/iSoron/uhabits) says "Loop imposes no artificial limits on how many habits you can have" and "There are no in-app purchases"; its [Google Play listing](https://play.google.com/store/apps/details?id=org.isoron.uhabits) says it needs no account.
 - **Habitica:** the [App Store listing](https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113) says it "can be fully enjoyed for free". Its [Google Play listing](https://play.google.com/store/apps/details?id=com.habitrpg.android.habitica) is marked "Contains ads". We could not confirm whether it needs an account.
 - **Streaks:** $5.99 on the [US App Store](https://apps.apple.com/us/app/streaks/id963034692); its own site calls it "a one-time purchase, with no subscription". Its [support page](https://streaks.app/support/) says tasks sync through your own iCloud account.
