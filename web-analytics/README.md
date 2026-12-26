@@ -1,5 +1,3 @@
-# Web Analytics
-
 Tools that count visitors and pageviews on your website, compared for a small team that launches many small sites (dozens, growing) and wants AI agents to do the analytics work.
 
 ## Our pick
