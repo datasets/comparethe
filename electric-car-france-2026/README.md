@@ -2,6 +2,7 @@
 title: "Buying an Electric Car in France (2026)"
 description: "Facts and figures, sourced, on buying an EV in France, new or secondhand: a cheap runabout for short local trips, and a nicer everyday family car. Of the 24 new-car trims surveyed, only 8 are actually efficient."
 date: 2026-08-16
+source: https://github.com/datasets/comparethe/tree/main/electric-car-france-2026
 ---
 
 *Part of [Buy a Car](buy-a-car.md) — CompareThe's umbrella page for car-buying research.*
