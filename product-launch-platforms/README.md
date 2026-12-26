@@ -1,5 +1,5 @@
 ---
-title: "Where to launch a product: Product Hunt and 7 rivals compared"
+title: "Where to launch a product: Product Hunt and 7 rivals"
 description: "Where to launch first without paying: Product Hunt, free, live from the next day (a new account subscribes to its newsletter or waits a week). Peerlist, Uneed, Fazier, TinyLaunch and three more compared on price and how long the free route takes. Checked 26 December 2026."
 created: 2026-12-26
 date: 2026-12-26

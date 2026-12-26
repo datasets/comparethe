@@ -1,5 +1,5 @@
 ---
-title: "What is the best free habit tracker for a few habits?"
+title: "HabitKit vs Streaks vs Loop: free habit trackers compared"
 description: "Our pick for up to four habits, free and with no account: HabitKit on iPhone, Loop Habit Tracker on Android. Streaks, Habitify, Habitica and three more compared. Prices checked 26 December 2026."
 date: 2026-12-26
 created: 2024-12-07
