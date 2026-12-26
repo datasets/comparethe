@@ -18,7 +18,7 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
 ```
 
 - **title:** the question people type, or "A vs B vs C" for a head-to-head. Short. No "ultimate guide", no year unless the year is the point. Do not start the body with a `# heading`: DataHub prints the title.
-- **description:** up to about 200 characters. The names people search for, who it is for, the pick, the date checked. This is the text search engines and link previews show.
+- **description:** about 200 characters, a little more if renamed products need both names. The names people search for, who it is for, the pick, the date checked. This is the text search engines and link previews show.
 - **date:** the day the facts were checked, not the day the page was first made.
 - **source:** the folder's address on GitHub.
 
@@ -45,7 +45,7 @@ What would change the pick, in a sentence.
 
 How we know: we compared these from the makers' pricing pages and documentation on [date]. We have not tested them. We take no money or links from any maker.
 
-## [Pick] vs [the famous default]
+## [Pick] vs [the famous default, or the most-searched rival if the pick is the default]
 
 | | Pick | Other |
 |---|---|---|
@@ -82,10 +82,20 @@ Notes on the shape:
 
 - The pick comes before anything else a reader has to scroll past. A reader who stops after "Our pick" should leave with an answer.
 - A head-to-head heading is a search phrase ("Cursor vs Windsurf"). Two or three of them; each ends on a deciding factor.
-- In the big table every cell is a mark plus a few words, never a mark alone. Bold the pick's row. Sort by how well each fits the reader, best first.
+- In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Columns that only describe (platforms, what kind of thing it is) can be plain text. Bold the pick's row. Sort by how well each fits the reader, best first: the pick, then by the key criterion, then by price.
+- Say once above the table what the prices are ("one person, billed monthly, US dollars, before tax"). A bare "$" on a maker's page is taken as US dollars unless the page says otherwise.
+- "See also" links to other comparisons go in one line just above the `Checked` heading.
 - A cell holds the fact; the fine print holds the qualifications. Keep rows to one line where possible.
 - Old pages often carry screenshots of the makers' sites. Drop them: they date fast and are not ours. The old text stays in git history.
 - Link to another comparison with its full address: `https://datahub.io/compare/<folder>`.
+
+## Hard cases
+
+- **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it, link it, and say under "What we did not check" that the pricing page itself could not be opened.
+- **No maker page gives it.** Write "not shown" with ❓. Do not fill the gap from a review.
+- **The maker's pages disagree** (two price tables, a feature list against a comparison grid). Give both figures with ❓, link both, and list it under "What we did not check".
+- **A negative** ("no free plan", "not open source"). Makers rarely say what they lack. Write "Not stated" with ❓ unless a maker page says it (a licence file, a plan grid with the row unticked, a docs page).
+- **A first-hand note on the old page.** Keep it as a dated quote only if the product still has the same name and owner and the note is clearly the page author's. Otherwise leave it in git history.
 
 ## What breaks a page
 
@@ -103,7 +113,7 @@ After a push, `scripts/check-live.py <folder>` reports a page error, a wrong tit
 
 A picture at the top right gives the page some life and becomes its link-preview picture. (The fields are read by DataHub once datahub-next #1070 is live; before that they are ignored, so adding them does no harm.)
 
-- **What:** a good photograph or drawing of the thing or the activity (a film camera for screen recorders, a telephone switchboard for workflow automation), not a logo, a screenshot or a product shot of one of the options. It should not favour any option.
+- **What:** a good photograph or drawing of the thing or the activity (a film camera for screen recorders, a telephone switchboard for workflow automation), not a logo, a screenshot or a product shot of one of the options. It should not favour any option. For software, where the thing itself is a screenshot, a historical photograph of the activity is the usual answer (programmers at an early computer for code editors).
 - **Where:** [Wikimedia Commons](https://commons.wikimedia.org) first; also museum and library open collections (the Met, Rijksmuseum, Library of Congress, Smithsonian Open Access), NASA, and Unsplash-style sites only where the licence is clearly stated on the image's page.
 - **Licence:** public domain or CC0 first. CC BY or CC BY-SA is allowed with the credit. Nothing "non-commercial", "no derivatives", "all rights reserved" or unclear. Read the licence on the image's own page; do not trust a search result.
 - **File:** save as `assets/hero.jpg` in the folder, about 1280 pixels wide, under 300 KB, landscape (it is cropped to 3:2). A still photo or drawing, not an SVG or an animation.
@@ -115,4 +125,4 @@ To fetch from Commons, ask its API for a 1280-pixel version and identify yoursel
 curl -s -A "DataHub (datahub.io)" "https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME.jpg&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json"
 ```
 
-The answer gives `thumburl` (download that), and `LicenseShortName`, `Artist` and `UsageTerms` for the credit.
+The answer gives `thumburl` (download that; it may carry `?utm_…` parameters, which is fine for a download but never paste it into the page), and `LicenseShortName`, `Artist` and `UsageTerms` for the credit. If the file is over 300 KB, shrink it: `sips -s format jpeg -s formatOptions 70 --resampleWidth 1280 in.jpg --out assets/hero.jpg`.
