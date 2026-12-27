@@ -48,7 +48,7 @@ What would change the pick: if agents work for you most of the day, neither allo
 
 ## All options
 
-✅ meets this reader's need · 🟡 meets it, with the limit named · ❌ does not · ❓ the maker does not say, or we could not confirm. Prices are for one developer, billed monthly, in US dollars. All run on macOS, Windows and Linux (the Mac versions of Zed and Trae need an Apple Silicon Mac); JetBrains AI works inside JetBrains IDEs.
+✅ meets this reader's need · 🟡 meets it, with the limit named · ❌ does not · ❓ the maker does not say, or we could not confirm. On models, ✅ means models from Anthropic, OpenAI and Google with each lab's top ones included; 🟡 that a lab or the top models are missing. Prices are for one developer, billed monthly, in US dollars. All run on macOS, Windows and Linux (the Mac versions of Zed and Trae need an Apple Silicon Mac); JetBrains AI works inside JetBrains IDEs.
 
 | Tool | Price | Models | Included use |
 |---|---|---|---|
