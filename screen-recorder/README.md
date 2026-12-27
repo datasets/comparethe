@@ -15,9 +15,9 @@ Screen recorders capture your screen, with your face in a corner if you want it,
 
 ## Our pick
 
-**[Cap](https://cap.so)**, Cap Pro plan, $12 per user a month billed monthly ($60 a month for five people). It gives unlimited share links of any length and costs a third less than Loom.
+A choice of two at the same price: **[Cap](https://cap.so)** Pro or **[ScreenPal](https://screenpal.com/plans)** Team Business, each $12 per user a month billed monthly ($60 a month for five people; ScreenPal's rate is for three users or more). Both host unlimited videos behind share links and cost a third less than Loom. ScreenPal adds phone apps and a free plan with longer recordings, 15 minutes against Cap's 5 (we did not confirm it may be used at work).
 
-It is a close call with [ScreenPal](https://screenpal.com/plans) Team Business, which costs the same (for three users or more), has a roomier free plan (we did not confirm it may be used at work) and adds phone apps. Choose between them on one question: might your team ever want to keep its videos on its own server? If yes, take Cap: it is open source, and its maker publishes the server software and a guide to running it, so you can carry on if Cap's prices or owners change. Doing that would need a server, someone to look after it and a $29 a year licence per person for the desktop app, with no support from Cap; none of that applies while you pay for Cap Pro. If no, ScreenPal is as good a choice, and the one with phone apps.
+Choose between them on one question: might your team ever want to keep its videos on its own server? If yes, take Cap: it is open source, and its maker publishes the server software and a guide to running it, so you can carry on if Cap's prices or owners change. Doing that would need a server, someone to look after it and a $29 a year licence per person for the desktop app, with no support from Cap; none of that applies while you pay for Cap Pro. If no, take ScreenPal, the one with phone apps.
 
 - **If you want it free:** [Loom](https://www.atlassian.com/software/loom) Starter allows 25 recordings of up to 5 minutes each, for up to 10 people. Cap's free plan is for personal use only.
 - **If you are on a Mac and making demos to publish:** [Screen Studio](https://screen.studio) zooms in on your clicks automatically and exports files at up to 4K (its share links play at 1080p). It costs $9 a month billed yearly, or $29 billed monthly.
@@ -38,11 +38,11 @@ What would change the pick: if your company already runs on Jira and Confluence,
 | | Cap Pro | Loom Business | ScreenPal Team Business |
 |---|---|---|---|
 | **Price, 5 people** | $60 ($12 a user) | $90 ($18 a user) | $60 ($12 a user, 3 or more) |
-| **Free plan** | Personal use only | 25 recordings, 5 minutes each | Unlimited recordings, 15 minutes each |
+| **Free plan** | Personal use only | 25 recordings, 5 minutes each | Recordings of 15 minutes each; hosted videos given as 10 in one place on its plans page and unlimited in another |
 | **Phone apps** | None listed | iOS and Android | iOS and Android |
 | **Run it on your own server** | Yes, open source | None listed | None listed |
 
-**Deciding factor: price, then the way out.** Loom costs $30 a month more for the same unlimited links. Cap and ScreenPal are level on price and links; ScreenPal is ahead on phones and has the roomier free plan, Cap on being open source and self-hostable.
+**Deciding factor: price, then the way out.** Loom costs $30 a month more for the same unlimited links. Cap and ScreenPal are level on price and links; ScreenPal is ahead on phones and on the length of a free recording, Cap on being open source and self-hostable.
 
 ## All options
 
@@ -51,7 +51,7 @@ What would change the pick: if your company already runs on Jira and Confluence,
 | Tool and plan | Price | Sharing by link (key) | Free plan | A way out | Platforms |
 |---|---|---|---|---|---|
 | **[Cap](https://cap.so/pricing) Pro** | ✅ $60 ($12 a user) | ✅ Unlimited links, any length | 🟡 Personal use only; 25 links a month, 5 minutes each | ✅ Open source; can run on your own server | Mac, Windows, Linux, Chrome |
-| [ScreenPal](https://screenpal.com/plans) Team Business | ✅ $60 ($12 a user, 3 or more users) | ✅ Unlimited hosted videos | 🟡 15 minutes a recording; hosted videos given as 10 in one place on its plans page and unlimited in another | ❌ None listed | Windows, Mac, iOS, Android, Chromebook |
+| **[ScreenPal](https://screenpal.com/plans) Team Business** | ✅ $60 ($12 a user, 3 or more users) | ✅ Unlimited hosted videos | 🟡 15 minutes a recording; hosted videos given as 10 in one place on its plans page and unlimited in another | ❌ None listed | Windows, Mac, iOS, Android, Chromebook |
 | [Zight](https://zight.com/pricing) Collaborate | 🟡 $75 ($15 a user) | ✅ Unlimited uploads and recording time | 🟡 One user; 5 minutes, 720p, 1 GB | ❌ None listed | Mac, Windows, Chrome, iOS, Android |
 | [Loom](https://www.atlassian.com/software/loom/pricing) Business | 🟡 $90 ($18 a user) | ✅ Unlimited videos and recording time | 🟡 25 recordings, 5 minutes each, up to 10 users | ❌ None listed | Mac, Windows, Chrome, iOS, Android |
 | [Tella](https://www.tella.com/pricing) Pro | ❌ $145 ($29 a user) | ✅ Unlimited videos | ❌ None; 7-day trial | ❌ None listed | Mac, Windows, Chrome |

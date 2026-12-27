@@ -15,13 +15,13 @@ A social media scheduling tool lets you write a post once and send it to several
 
 ## Our pick
 
-**[Postiz](https://postiz.com) or [Mixpost](https://mixpost.app)**, $29 a month each, billed monthly. They are the two here confirmed to post to all five networks with full-length YouTube videos, and nothing we could read puts one clearly ahead. Take Postiz for unlimited posts and the whole product as open source; take Mixpost for 11 channels (one on each network it supports), 100 posts in the queue and a one-off $299 licence to run it yourself. Neither has a free plan: each gives a 7-day trial.
+**[Postiz](https://postiz.com) or [Mixpost](https://mixpost.app)**, $29 a month each, billed monthly. They are the two here confirmed to post to all five networks with full-length YouTube videos, and they differ in what else you get. Take Postiz for unlimited posts, a picture editor and the whole product as open source. Take Mixpost if you also post to other networks: it allows 11 channels, one account per network, though with at most 100 posts in the queue; it is $27 cheaper paid by the year ($249 against $276), and sells a $299 licence to run it yourself, with one year of updates. Neither has a free plan: each gives a 7-day trial.
 
 - **If Shorts are all you post to YouTube and you will pay a year ahead:** [Zoho Social](https://www.zoho.com/social/), Standard plan, $10 a month billed yearly ($120 paid at once; Zoho's US dollar price, and Zoho says prices vary by region). It is the cheapest here by half and posts to all five networks. Zoho says it schedules YouTube videos, but its plan comparison names only Shorts for Standard. It has no stated month-by-month price (Zoho's pages say only that yearly billing saves 33%), one user, one page or profile of each kind and no bulk scheduling, and we did not read its refund terms.
 - **If you want it free, or have three channels or fewer:** [Buffer](https://buffer.com). Its free plan covers three channels with ten posts queued on each; paid channels are $6 each a month. On YouTube it schedules Shorts only.
 - **If you post only Shorts to YouTube and will not pay a year ahead:** [Pallyy](https://pallyy.com), Pro plan, $25 a month for up to 11 accounts, the lowest stated monthly-billed price here.
 
-What would change the pick: Zoho confirming longer YouTube videos on Standard would make it the pick: $10 a month billed yearly, against $23 for Postiz billed yearly.
+What would change the pick: Zoho confirming longer YouTube videos on Standard would make it the pick: $10 a month billed yearly, against $23 for Postiz and about $21 for Mixpost billed yearly.
 
 ## What we compared on
 
@@ -30,6 +30,18 @@ What would change the pick: Zoho confirming longer YouTube videos on Standard wo
 3. **A free plan** that schedules posts, to start on.
 4. **Design and analytics in the same place.**
 5. **Open source:** whether you can run it on your own server.
+
+## Postiz vs Mixpost
+
+| | Postiz Standard | Mixpost Cloud Spark |
+|---|---|---|
+| **Billed monthly** | $29 a month | $29 a month |
+| **Billed yearly** | $23 a month ($276 a year) | $249 a year (about $21 a month) |
+| **Channels** | 5 | 11, one account per network |
+| **Posts** | Unlimited | 100 in the queue |
+| **Run it yourself** | Free, the whole product, AGPL-3.0 | Free edition reaches 2 of the five networks; full licence $299 once, with one year of updates |
+
+**Deciding factor: channels against posts.** Both post full-length YouTube videos to all five networks at the same monthly price. Postiz stops at five channels and does not cap posts; Mixpost gives eleven channels, one per network, and caps the queue. Both prices are before tax.
 
 ## Zoho Social vs Buffer
 
@@ -50,7 +62,7 @@ What would change the pick: Zoho confirming longer YouTube videos on Standard wo
 |---|---|---|---|---|---|
 | [Zoho Social](https://www.zoho.com/social/pricing.html) | Monthly not stated; $10/mo billed yearly, Standard | 🟡 All five, one account each; YouTube Shorts, longer videos ❓ on this plan | ❌ 6 channels, but no scheduling or YouTube | 🟡 Image editor; summary reports only | ❌ Hosted only |
 | **[Postiz](https://postiz.com/pricing)** | $29/mo, Standard; $23/mo billed yearly | ✅ All five; full YouTube videos and Shorts | ❌ 7-day trial only | ✅ Picture editor; analytics | ✅ AGPL-3.0, self-host free |
-| **[Mixpost](https://mixpost.app/pricing)** | $29/mo, Cloud Spark; $249 a year | ✅ All five; full YouTube videos and Shorts | ❌ 7-day trial only | 🟡 Analytics; image resizing and a media library | 🟡 Free edition reaches 2 of the five networks; full licence $299 once |
+| **[Mixpost](https://mixpost.app/pricing)** | $29/mo, Cloud Spark; $249 a year | ✅ All five; full YouTube videos and Shorts | ❌ 7-day trial only | 🟡 Analytics; image resizing and a media library | 🟡 Free edition reaches 2 of the five networks; full licence $299 once, with one year of updates |
 | [Pallyy](https://pallyy.com/pricing) | $25/mo, Pro; $20/mo billed yearly | 🟡 All five, but YouTube Shorts only | 🟡 15 posts a month, images only | 🟡 Analytics; image cropper and Unsplash import | ❌ Hosted only |
 | [Buffer](https://buffer.com/pricing) | $30/mo, Essentials (5 × $6); $25/mo billed yearly | 🟡 All five, but YouTube Shorts only | 🟡 3 channels, 10 queued posts each | ✅ Canva import; analytics, 2-year history | ❌ Hosted only |
 | [Metricool](https://metricool.com/pricing/) | $35/mo: Starter $25 plus X add-on $10 | 🟡 X is a paid add-on | 🟡 20 posts a month, no LinkedIn or X | ✅ Canva link; analytics, unlimited history | ❌ Hosted only |
