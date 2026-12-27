@@ -10,7 +10,7 @@ hero_image_credit: "Fab5669, CC0"
 hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Ch%C3%A2telais_-_La_Petite_Cou%C3%A8re_188.jpg"
 ---
 
-A password manager keeps your logins in one encrypted vault and fills them in for you. This page is for one person, or a family of up to five, who want their passwords on both phone and computer.
+A password manager keeps your logins in one encrypted vault and fills them in for you. This page is for one person, or a family of up to five, who want their passwords on both phone and computer. It ranks them on price and on what is free, from the makers' own pages; it does not judge how safe each one is.
 
 *How this page was made: AI agents compared these products from the makers' own published pages on 27 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
@@ -44,7 +44,7 @@ The pick would change if Bitwarden limited its free plan to one device, if Proto
 
 ## All options
 
-✅ free on phone and computer with no cap on passwords · ❌ no free plan, or one that does not cover both · ❓ not confirmed on a maker's page. Prices are in US dollars per month on plans billed once a year, before tax, with the yearly charge in brackets where the maker prints it; the price columns carry no marks, except ❓ where a price is not confirmed. Rows are ranked on regular prices; first-year offers for new customers are shown beside them.
+✅ free on phone and computer with no cap on passwords · ❌ no free plan, or one that does not cover both · ❓ not confirmed on a maker's page. Prices are in US dollars per month on plans billed once a year, before tax, with the yearly charge in brackets where the maker prints it; the price columns carry no marks, except ❓ where a price is not confirmed. Rows are ranked on the regular price for one person; first-year offers for new customers are shown beside them.
 
 | Tool | One person | Family of five | Free on phone and computer | Apps |
 |---|---|---|---|---|
@@ -81,4 +81,4 @@ Left out: NordPass, whose pages we could not read; Apple Passwords and Google Pa
 
 ## Checked 27 Dec 2026
 
-Every figure comes from the makers' own pages linked on this page, read on this date.
+Every figure comes from the makers' own pages linked on this page, read on this date; LastPass's and Keeper's prices are from those makers' own articles of November 2026.
