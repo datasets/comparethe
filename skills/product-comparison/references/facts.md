@@ -18,7 +18,7 @@ Every price, limit, licence and feature on the page comes from the maker's own s
 - **The pricing page shows a local currency, or hides the other billing period behind a switch.** Fetch the page itself (`curl -sL -A "DataHub (datahub.io)"`) and search its text and embedded data for the dollar and monthly figures. Say in the fine print which of the maker's pages the figure is on. If you cannot find it, ❓.
 - **You cannot tell which billing period a figure is for,** or the only figure is in another currency. Give what the page shows, in its own currency, and a few words ("€24, billed monthly"); add ❓ only where the billing period is the unknown. Do not convert.
 - **A figure only your web tool's summary gives** is ❓ until you find it in the page itself.
-- **Ticks in a plan grid are icons,** so the page text does not show which plan has which feature. Use the maker's help or docs article on plans, and look for prices in the page's embedded `offers` data.
+- **Ticks in a plan grid are icons,** so the page text does not show which plan has which feature. Use the maker's help or docs article on plans, and look for prices in the page's embedded `offers` data, in the data files the pricing page loads, and behind a Monthly or Yearly switch, before writing that a price cannot be read.
 - **The pricing page is blocked, but the maker's documentation gives the price.** Any page on the maker's own site counts. Use it and link it.
 - **An app store listing shows several prices under one name,** with no billing period. Prefer the price the maker states in words (its site, or the app's description); otherwise give the range as listed, with ❓.
 - **No maker page gives it.** Write "not shown" with ❓. Do not fill the gap from a review.
