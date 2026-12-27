@@ -24,7 +24,7 @@ Bitwarden Free covers unlimited passwords on unlimited devices, so one person ne
 - **If you want no account and nothing on a maker's servers:** [KeePassXC](https://keepassxc.org/download/), free and open source, keeps your passwords in a file on your own computer. It has no phone app of its own.
 - **If you wonder whether the manager already on your devices is enough:** it can be if everyone at home uses Apple devices, or Chrome and Android. [Apple Passwords](https://support.apple.com/guide/passwords/welcome/mac) covers iPhone, iPad and Mac, and Windows only through iCloud for Windows alongside an Apple device; Apple lists no Android app. [Google Password Manager](https://passwords.google/) covers Android and Chrome, and iPhone through Chrome. Neither maker prints a price.
 
-The pick would change if Bitwarden limited its free plan to one device, if Proton brought its paid prices down to match, and the family choice would tilt to Bitwarden if RoboForm ended its sale, leaving the two plans 13 cents a year apart.
+The pick would change if Bitwarden limited its free plan to one device or Proton brought its paid prices down to match. The family choice would tilt to Bitwarden if RoboForm ended its sale, leaving the two plans 13 cents a year apart.
 
 ## What we compared on
 
@@ -42,7 +42,7 @@ The pick would change if Bitwarden limited its free plan to one device, if Proto
 | **Free plan** | Unlimited passwords and devices | None: a 14-day trial | Unlimited logins and devices |
 | **Sharing when free** | With one other person, in up to two shared folders | n/a | Vaults with 2 others; single items not included |
 
-**Deciding factor: price.** 1Password has no free plan and costs more at both sizes, even on its first-year offer. Bitwarden and Proton Pass are level at $0 for one person, so what you pay later decides: Premium at $19.80 a year against Pass Plus at $35.88, and a family at $47.88 against $59.88. For a family alone, RoboForm (not in this table) is 13 cents a year cheaper for five. Both makers say their apps are open source.
+**Deciding factor: price.** 1Password has no free plan and costs more at both sizes, even on its first-year offer. Bitwarden and Proton Pass are level at $0 for one person, so what you pay later decides: Premium at $19.80 a year against Pass Plus at $35.88, and a family at $47.88 against $59.88. Bitwarden and Proton both say their apps are open source. For a family alone, RoboForm (not in this table) is 13 cents a year cheaper for five.
 
 ## All options
 
@@ -57,7 +57,7 @@ The pick would change if Bitwarden limited its free plan to one device, if Proto
 | [LastPass](https://www.lastpass.com/pricing) | Premium $3 | Families $4, 6 accounts | ❌ Free plan is limited to one device type | Windows, Mac, Linux, mobile |
 | [Keeper](https://www.keepersecurity.com/pricing/personal-and-family.html) | Personal $3.33 ($39.99/yr) | Family $7.08 ($84.99/yr) or $7.50 ❓, 5 people | ❌ Free plan is one mobile device and ten records | iOS, Android, Mac, Windows, Linux |
 | [1Password](https://1password.com/pricing) | Individual $3.99; $2.99 in the first year for new customers | Families $5.99, 5 people; $4.49 in the first year for new customers | ❌ 14-day trial only | iOS, Android, macOS, Windows, Linux, browsers |
-| [Apple Passwords](https://support.apple.com/guide/passwords/welcome/mac) | No price shown ❓ | No price shown ❓; shared groups, Apple devices only | ❓ No price or cap stated; no Android app listed | iPhone, iPad, Mac; Windows with Chrome, Edge or Firefox |
+| [Apple Passwords](https://support.apple.com/guide/passwords/welcome/mac) | No price shown ❓ | No price shown ❓; shared groups, Apple devices only | ❓ No price or cap stated; no Android app listed | iPhone, iPad, Mac; Windows through iCloud for Windows with Chrome, Edge or Firefox, alongside an Apple device |
 | [Google Password Manager](https://passwords.google/) | No price shown ❓ | No price shown ❓; family group of up to 6 | ❓ No price or cap stated | Android; Chrome on any platform; iPhone through Chrome |
 | [Dashlane](https://www.dashlane.com/pricing-personal) | Premium: not shown ❓ | Friends & Family: not shown ❓, 10 people | ❓ None listed; 14-day trial | "All browsers and mobile devices"; unlimited devices |
 
