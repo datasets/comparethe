@@ -1,6 +1,6 @@
 ---
 title: "Bitwarden vs 1Password vs Proton Pass: prices compared"
-description: "Our pick for one person or a family of five: Bitwarden, free for one person, $47.88 a year for up to six. 1Password, Proton Pass and seven more compared on price and free plans. Prices checked 27 December 2026."
+description: "For one person: Bitwarden, free. For a family: Bitwarden, $47.88 a year for up to six, or RoboForm, $47.75 for up to five and $31.95 in the first year. 1Password, Proton Pass and six more compared. Checked 27 December 2026."
 date: 2026-12-27
 created: 2026-12-27
 source: https://github.com/datasets/comparethe/tree/main/password-managers
@@ -16,14 +16,15 @@ A password manager keeps your logins in one encrypted vault and fills them in fo
 
 ## Our pick
 
-**[Bitwarden](https://bitwarden.com/pricing/)**: the Free plan, $0, for one person; the Families plan, $3.99 a month for up to six people, charged as $47.88 once a year before tax. Free covers unlimited passwords on unlimited devices, so one person need not pay at all. Proton Pass is level with it at $0 for one person; Bitwarden costs less if that person later pays ($19.80 a year against $35.88) or adds a family ($47.88 against $59.88). For a family, Bitwarden and RoboForm are level on the regular price ($47.88 a year for six people against $47.75 for five), and RoboForm has no free plan that works on both phone and computer. Dashlane's, NordPass's, Apple's and Google's prices are not on this page. What Free does not give you: the built-in authenticator, file attachments and emergency access, which come with Premium at $1.65 a month ($19.80 a year), and sharing with more than one other person.
+For one person: **[Bitwarden](https://bitwarden.com/pricing/)** Free, $0. For a family, a choice of two within 13 cents a year of each other: Bitwarden Families, $47.88 a year for up to six people ($3.99 a month, charged yearly, before tax), or **[RoboForm](https://www.roboform.com/pricing-personal)** Family, $47.75 a year for up to five, on sale to new users at $31.95 for the first year (a sale, set by country). Take RoboForm if five accounts are enough and you want the first-year saving of about $16; take Bitwarden if you need a sixth account or already use its free plan.
+
+Bitwarden Free covers unlimited passwords on unlimited devices, so one person need not pay at all. Proton Pass is level with it at $0 for one person; Bitwarden costs less if that person later pays ($19.80 a year against $35.88) or adds a family ($47.88 against $59.88). RoboForm has no free plan that works on both phone and computer, so it is a choice only for a family that pays. Dashlane's, NordPass's, Apple's and Google's prices are not on this page. What Free does not give you: the built-in authenticator, file attachments and emergency access, which come with Premium at $1.65 a month ($19.80 a year), and sharing with more than one other person.
 
 - **If you want email aliases on a free plan:** [Proton Pass](https://proton.me/pass/pricing) Free includes 10 hide-my-email aliases, with unlimited logins and devices. Pass Family is $4.99 a month for up to six.
 - **If you want no account and nothing on a maker's servers:** [KeePassXC](https://keepassxc.org/download/), free and open source, keeps your passwords in a file on your own computer. It has no phone app of its own.
-- **If you are buying only for a family of up to five and want the lowest first-year price:** [RoboForm](https://www.roboform.com/pricing-personal) Family is on sale to new users at $31.95 for the first year, about $16 less than Bitwarden, then renews at $47.75.
-- **If you wonder whether the manager already on your devices is enough:** it can be if everyone at home uses Apple devices, or Chrome and Android. [Apple Passwords](https://support.apple.com/guide/passwords/welcome/mac) covers iPhone, iPad and Mac, and Windows only through iCloud for Windows alongside an Apple device; Apple lists no Android app. [Google Password Manager](https://passwords.google/) covers Android and Chrome, and iPhone through Chrome. Apple's is not enough for a household with an Android phone, nor Google's for one that does not use Chrome on its computers. Neither maker prints a price.
+- **If you wonder whether the manager already on your devices is enough:** it can be if everyone at home uses Apple devices, or Chrome and Android. [Apple Passwords](https://support.apple.com/guide/passwords/welcome/mac) covers iPhone, iPad and Mac, and Windows only through iCloud for Windows alongside an Apple device; Apple lists no Android app. [Google Password Manager](https://passwords.google/) covers Android and Chrome, and iPhone through Chrome. Neither maker prints a price.
 
-The pick would change if Bitwarden limited its free plan to one device, if Proton brought its paid prices down to match, or if RoboForm kept its sale price on renewal.
+The pick would change if Bitwarden limited its free plan to one device, if Proton brought its paid prices down to match, and the family choice would tilt to Bitwarden if RoboForm ended its sale, leaving the two plans 13 cents a year apart.
 
 ## What we compared on
 
@@ -41,7 +42,7 @@ The pick would change if Bitwarden limited its free plan to one device, if Proto
 | **Free plan** | Unlimited passwords and devices | None: a 14-day trial | Unlimited logins and devices |
 | **Sharing when free** | With one other person, in up to two shared folders | n/a | Vaults with 2 others; single items not included |
 
-**Deciding factor: price.** 1Password has no free plan and costs more at both sizes, even on its first-year offer. Bitwarden and Proton Pass are level at $0 for one person, so what you pay later decides: Premium at $19.80 a year against Pass Plus at $35.88, and a family at $47.88 against $59.88. Both makers say their apps are open source.
+**Deciding factor: price.** 1Password has no free plan and costs more at both sizes, even on its first-year offer. Bitwarden and Proton Pass are level at $0 for one person, so what you pay later decides: Premium at $19.80 a year against Pass Plus at $35.88, and a family at $47.88 against $59.88. For a family alone, RoboForm (not in this table) is 13 cents a year cheaper for five. Both makers say their apps are open source.
 
 ## All options
 
@@ -52,7 +53,7 @@ The pick would change if Bitwarden limited its free plan to one device, if Proto
 | **[Bitwarden](https://bitwarden.com/pricing/)** | **$0 Free; Premium $1.65 ($19.80/yr)** | **Families $3.99 ($47.88/yr), up to 6** | **✅ Unlimited passwords and devices** | **iPhone, Android, Windows, macOS, Linux, browsers** |
 | [Proton Pass](https://proton.me/pass/pricing) | $0 Free; Pass Plus $2.99 ($35.88/yr) | Pass Family $4.99 ($59.88/yr), up to 6 | ✅ Unlimited logins and devices | iOS, Android, Windows, macOS, Linux, browsers |
 | [KeePassXC](https://keepassxc.org/download/) | $0 | n/a: no accounts | ❌ Free, but computers only: no phone app of its own | Windows, macOS, Linux |
-| [RoboForm](https://www.roboform.com/pricing-personal) | Premium $2.49 ($29.88/yr); first year $19.90 for new users | Family $3.98 ($47.75/yr), up to 5; first year $31.95 for new users | ❌ Free plan is for a single device | Windows, Mac, iOS, Android, Linux, Chrome OS, browsers |
+| **[RoboForm](https://www.roboform.com/pricing-personal)** | Premium $2.49 ($29.88/yr); first year $19.90 for new users | **Family $3.98 ($47.75/yr), up to 5; first year $31.95 for new users** | ❌ Free plan is for a single device | Windows, Mac, iOS, Android, Linux, Chrome OS, browsers |
 | [LastPass](https://www.lastpass.com/pricing) | Premium $3 | Families $4, 6 accounts | ❌ Free plan is limited to one device type | Windows, Mac, Linux, mobile |
 | [Keeper](https://www.keepersecurity.com/pricing/personal-and-family.html) | Personal $3.33 ($39.99/yr) | Family $7.08 ($84.99/yr) or $7.50 ❓, 5 people | ❌ Free plan is one mobile device and ten records | iOS, Android, Mac, Windows, Linux |
 | [1Password](https://1password.com/pricing) | Individual $3.99; $2.99 in the first year for new customers | Families $5.99, 5 people; $4.49 in the first year for new customers | ❌ 14-day trial only | iOS, Android, macOS, Windows, Linux, browsers |
@@ -81,7 +82,7 @@ Left out: NordPass, whose pages we could not read.
 - Dashlane's prices, and whether it still has a free plan.
 - NordPass, at all.
 - Which of Keeper's two family prices is charged; whether Keeper or LastPass has a first-year offer; whether RoboForm's sale price is the same in every country, and when it ends.
-- What Apple's or Google's manager costs, and whether either caps passwords or the members of a shared group: their pages do not say.
+- What Apple's or Google's manager costs, whether either caps passwords, and whether Apple caps the members of a shared group: their pages do not say.
 - Whether the other seven makers publish their code, and what each maker's terms say about your data. We took no legal advice.
 
 ## Checked 27 Dec 2026
