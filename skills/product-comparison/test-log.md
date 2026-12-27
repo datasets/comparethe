@@ -118,4 +118,8 @@ A third fresh reader read all ten remade live pages and five of the eight unpubl
 
 What this adds: a pick moved onto a new product needs that product read as hard as the one it replaced, and "cheapest we could confirm" has to name the cheaper rows it could not confirm.
 
-Not yet tested: a page on a topic with no folder at all; a refresh that finds a changed price (the projectors page, once the offers on it end).
+## 27 December 2026: a topic with no folder (password managers)
+
+A fresh writer, given only the skill, made a page from nothing: Bitwarden, free for one person and $3.99 a month for a family of six, of eight read; NordPass refused requests and Dashlane's prices are drawn by script. Its ten notes on where the skill was silent were mostly about a reader of two sizes (one person, a family), a rival one cent cheaper, a category that bills by the year only, and an offer readable for one rival and not another. Four lines were added to `references/facts.md`. The page is with a checker.
+
+Not yet tested: a refresh that finds a changed price (the projectors page, once the offers on it end).
