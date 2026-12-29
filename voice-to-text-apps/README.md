@@ -18,11 +18,11 @@ Dictation apps type what you say into whatever app you are in. This page is for 
 
 **[Spokenly](https://spokenly.app/pricing) Free**, $0. Dictation with a speech model on your own computer has no word limit, no time limit and needs no account. It runs on Mac, Windows, Linux, iPhone and Android. An optional clean-up step, also on your computer and [also free](https://spokenly.app/wispr-flow-alternative), removes "um", punctuates, and turns "send it to John, no wait, to Maria" into "send it to Maria".
 
-Two settings matter. Spokenly [uses cloud models by default](https://spokenly.app/llms-full.txt), on a one-time trial allowance, so download a model under AI Models > Local Models and choose it. [Clean-up](https://spokenly.app/docs/local-model-cleanup) is off until you switch it on. On a Mac it needs Apple silicon and macOS 15 or later, and on macOS 15 it leaves dictations of more than about 100 words as they are; most Windows PCs of the last ten years can run it. It works best in English.
+Two settings matter. Spokenly [uses cloud models by default](https://spokenly.app/llms-full.txt), on a one-time trial allowance, so download a model under AI Models > Local Models and choose it. [Clean-up](https://spokenly.app/docs/local-model-cleanup) is off until you switch it on. On a Mac it needs Apple silicon and macOS 15 or later, and on macOS 15 it leaves dictations of more than about 100 words as they are; on Windows it needs an Intel Core processor from the 4th generation on, an AMD Ryzen, or an ARM64 processor. It works best in English.
 
 What it does not give you: Spokenly's own cloud models and hosted AI, which are Pro ($15 a month). The custom dictionary works with cloud models only. With a model on your computer you [replace words](https://spokenly.app/docs/word-replacements) afterwards or, on a Mac with a Whisper model, [give it a list of names](https://spokenly.app/docs/whisper-prompting).
 
-- **If you use only a Mac:** [FluidVoice](https://fluidvoice.com/) is just as good on paper. It is $0, works on your Mac with free clean-up, has a custom dictionary that works there too, and its Mac app is open source. Spokenly comes first because its Windows app is finished where FluidVoice's is a beta, and FluidVoice's maker calls its clean-up models research previews.
+- **If you use only a Mac:** [FluidVoice](https://fluidvoice.com/) is an equal choice on the facts we compared. It is $0, turns speech into text on your Mac, has free clean-up there on Apple silicon, and its Mac app is open source. Choose it if names and jargon matter most, because its custom dictionary works with models on your Mac. Choose Spokenly if you would rather not rely on clean-up models their maker calls research previews. We put Spokenly first overall because its Windows app is finished; FluidVoice's is a beta.
 - **If you want the least to set up and do not mind the cloud:** [Wispr Flow](https://wisprflow.ai/pricing). Clean-up is on from the start. The free plan slows after about 2,000 words a week on a Mac or Windows PC and stops at 5,000; without those limits, Pro is $15 a month, or $144 a year.
 - **If you want plain dictation from a small open source tool:** [Handy](https://handy.computer/), $0.
 
@@ -43,11 +43,11 @@ What would change the pick: accuracy. We compared published facts, not results. 
 |---|---|---|---|
 | **Price, one person** | Free; Local+ $39 once; Pro $15/month or $144/year | Free; Pro $15/month or $144/year | Free |
 | **Free use** | No word limit with models on your device | About 2,000 words a week on a Mac or Windows PC, then slower; stops at 5,000 | Everything |
-| **Clean-up** | On your device, off by default | Light clean-up on by default; [Medium also rewords](https://docs.wisprflow.ai/articles/4283510616-auto-cleanup-control-how-much-flow-edits-your-dictation-beta) | Optional, on your Mac or [Windows PC](https://fluidvoice.com/windows) |
+| **Clean-up** | On your device, off by default | Light clean-up on by default; [Medium also rewords](https://docs.wisprflow.ai/articles/4283510616-auto-cleanup-control-how-much-flow-edits-your-dictation-beta) | Optional, on your Mac or [Windows PC](https://fluidvoice.com/windows) (beta); the Mac clean-up models are research previews |
 | **Where your voice goes** | Your device with a local model; servers with a cloud model | [Always the cloud](https://wisprflow.ai/privacy) | Your device |
 | **Names and jargon** | Word replacements; dictionary with cloud models | Dictionary, and [reads nearby text](https://docs.wisprflow.ai/articles/4678293671-feature-context-awareness) in the app you are using | Dictionary |
 
-**Deciding factor: how much you dictate.** Someone who talks all day will pass 2,000 words a week. Wispr Flow then slows, stops at 5,000, and costs $144 to $180 a year without limits; the other two still cost nothing. The free apps save you that only if they are accurate enough for you.
+**Deciding factor: how much you dictate.** Someone who talks all day is likely to pass 2,000 words a week. Wispr Flow then slows, stops at 5,000, and costs $144 to $180 a year without limits. FluidVoice, and Spokenly with a model on your device, still cost nothing. That saves you money only if they are accurate enough for you. Between those two, it is your computer: on Windows, Spokenly's app is finished and FluidVoice's is a beta; on a Mac, either will do.
 
 **If you stay with Wispr Flow, check two switches.** On a computer, "Improve the model for everyone" and "Dictation cloud storage" [default to on](https://docs.wisprflow.ai/articles/9609615338-private-cloud-sync-and-data-sharing-preferences-in-wispr-flow). The first lets Wispr use your dictation to improve its models; the second keeps your audio and text on its servers. Both are in Settings > Data and Privacy.
 
@@ -60,8 +60,8 @@ What would change the pick: accuracy. We compared published facts, not results. 
 | **[Spokenly](https://spokenly.app/pricing)** | $0; Local+ $39 once; Pro $15/mo | ✅ No limit, models on your device | ✅ On your device; switch it on | ✅ Your device, once you choose a local model | Mac, Windows, Linux, iPhone, Android |
 | [FluidVoice](https://github.com/altic-dev/FluidVoice) | $0 | ✅ Everything | ✅ On your device; research preview | ✅ Your device | Mac; Windows, Linux, iPhone and Android betas |
 | [Wispr Flow](https://wisprflow.ai/pricing) | $0; Pro $15/mo | 🟡 About 2,000 words a week | ✅ On by default | ❌ Always the cloud | Mac, Windows, Linux, iPhone, iPad, Android |
-| [Handy](https://handy.computer/) | $0, open source | ✅ Everything | 🟡 Early version; you connect an AI model yourself | ✅ Your computer | Mac, Windows, Linux |
-| [Superwhisper](https://superwhisper.com/docs/billing/plans) | $0; Pro $8.49/mo | ✅ No limit, Whisper models | ❌ Pro only | ✅ Your device | Mac, Windows, Linux, iPhone, Android |
+| [Handy](https://handy.computer/) | $0, open source | ✅ Everything | 🟡 Clean-up is in alpha; you connect an AI model yourself | ✅ Your computer | Mac, Windows, Linux |
+| [Superwhisper](https://superwhisper.com/docs/billing/plans) | $0; Pro $8.49/mo | ✅ No limit, Whisper models | 🟡 Punctuation; removing "um" is Pro | ✅ Your device | Mac, Windows, Linux, iPhone, Android |
 | [Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac) | Included with macOS | ✅ Everything | 🟡 Punctuation; more on M3 or later | 🟡 Your Mac or Apple; a setting shows which | Mac |
 | [Windows voice typing](https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc) | Included with Windows | ✅ Everything | 🟡 Punctuation; "um" too on Copilot+ PCs | ❌ Microsoft's online service | Windows |
 | [VoiceInk](https://tryvoiceink.com/) | $25 once, 1 Mac | ❌ 7-day trial, unless you build it from its open code | ✅ Local model, or your own account with an AI provider | ✅ Your Mac, with a local model | Mac; separate iPhone and iPad app |
@@ -69,14 +69,14 @@ What would change the pick: accuracy. We compared published facts, not results. 
 | [Willow](https://help.willowvoice.com/en/articles/12854184-willow-pricing-plans-overview) | $0; Pro $15/mo | 🟡 2,000 words a week, then a weaker model | ✅ Included | ❌ The cloud; offline on Mac is Pro | Mac, Windows, iPhone, Android |
 | [Typeless](https://www.typeless.com/pricing) | $0; Pro $30/mo, or $144/year | 🟡 Limited words a week | ✅ Included | ❌ [The cloud](https://www.typeless.com/data-controls) | Mac, Windows, Linux, iPhone, Android |
 
-Left out: **MacWhisper** also has free system-wide dictation, but its page leads with transcribing recordings. **Dragon** and other older desktop dictation software were not compared.
+Left out: **[MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper)** also has free system-wide dictation, but its page leads with transcribing recordings. **Dragon** and other older desktop dictation software were not compared.
 
 ### Fine print
 
-- **Spokenly:** on Windows, clean-up needs a processor with AVX2 and three related features (Intel Core from the 4th generation, AMD Ryzen). Local+ adds dictating from a phone to your computer, settings sync and other recording displays. [Plans](https://spokenly.app/docs/upgrade-to-pro), [privacy](https://spokenly.app/privacy).
+- **Spokenly:** Local+ adds dictating from a phone to your computer, settings sync and other recording displays. [Plans](https://spokenly.app/docs/upgrade-to-pro), [privacy](https://spokenly.app/privacy).
 - **FluidVoice:** needs macOS 15 or later; Parakeet and clean-up need Apple silicon. The maker says you can use the Mac app at work, and asks companies planning a managed rollout to get in touch.
 - **Wispr Flow:** the maker says allowances vary by account. New accounts start with a 14-day trial by default. [Free limit](https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment), [plans](https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included).
-- **Superwhisper:** Pro is the cheapest monthly plan here with clean-up. Parakeet models are Pro too. New users get 3,000 words of Pro features.
+- **Superwhisper:** At $8.49, Pro is the cheapest paid monthly plan in this table, and it includes clean-up that removes "um". Parakeet models are Pro too. New users get 3,000 words of Pro features.
 - **Apple Dictation:** the extra correction needs macOS 27, an M3 chip or later and 12 GB of memory, in English.
 
 ## What we did not check
