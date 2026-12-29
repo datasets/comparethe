@@ -18,18 +18,18 @@ The line is the **frontier**: the best score you can get for the money. Gaps of 
 
 | App | Price a year | Ready to send | Free plan | Runs on |
 |---|---|---|---|---|
-| [Typeless](https://www.typeless.com/pricing) | $144 | 86% | Weekly word limit | Mac, Windows, Linux, phones |
-| [Earmark](https://www.tryearmark.com/#pricing) | $240 | 86% | 14-day trial | Mac, Windows |
-| [Speechify](https://speechify.com/mac/) | $0 or $139 ❓ | 86% | Yes, limit unclear | Mac, Windows |
-| **[Granola](https://www.granola.ai/voice-typing)** | **$0** | **85%** | **Unlimited** | Mac, Windows, phones |
-| [Wispr Flow](https://wisprflow.ai/pricing) | $144 | 84% | About 2,000 words a week | Mac, Windows, Linux, phones |
-| [Superwhisper](https://superwhisper.com/docs/billing/plans) | $85 | 81% | Unlimited on your device | Mac, Windows, Linux, phones |
-| [Aqua Voice](https://aquavoice.com/pricing) | $120 | 81% | 2,000 words in all | Mac, Windows, phones |
-| [Willow](https://help.willowvoice.com/en/articles/12854184-willow-pricing-plans-overview) | $144 | 77% | 2,000 words a week, then a weaker model | Mac, Windows, phones |
-| [Spokenly](https://spokenly.app/pricing) Pro | $144 | 74% | Unlimited on your device | Mac, Windows, Linux, phones |
-| [Monologue](https://www.monologue.to/pricing) | $144 | 65% | 1,000 words in all | Mac, iPhone, iPad |
-| [FluidVoice](https://fluidvoice.com/) | $0 | 49% | Free | Mac; others in beta |
-| [Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac) | $0 | 35% | Free | Mac |
+| <span style={{ whiteSpace: "nowrap" }}>[Typeless](https://www.typeless.com/pricing)</span> | $144 | 86% | Weekly word limit | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Earmark](https://www.tryearmark.com/#pricing)</span> | $240 | 86% | 14-day trial | Mac, Windows |
+| <span style={{ whiteSpace: "nowrap" }}>[Speechify](https://speechify.com/mac/)</span> | $0 or $139 ❓ | 86% | Yes, limit unclear | Mac, Windows |
+| **<span style={{ whiteSpace: "nowrap" }}>[Granola](https://www.granola.ai/voice-typing)</span>** | **$0** | **85%** | **Unlimited** | Mac, Windows, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Wispr Flow](https://wisprflow.ai/pricing)</span> | $144 | 84% | About 2,000 words a week | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Superwhisper](https://superwhisper.com/docs/billing/plans)</span> | $85 | 81% | Unlimited on your device | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Aqua Voice](https://aquavoice.com/pricing)</span> | $120 | 81% | 2,000 words in all | Mac, Windows, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Willow](https://help.willowvoice.com/en/articles/12854184-willow-pricing-plans-overview)</span> | $144 | 77% | 2,000 words a week, then a weaker model | Mac, Windows, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Spokenly](https://spokenly.app/pricing) Pro</span> | $144 | 74% | Unlimited on your device | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Monologue](https://www.monologue.to/pricing)</span> | $144 | 65% | 1,000 words in all | Mac, iPhone, iPad |
+| <span style={{ whiteSpace: "nowrap" }}>[FluidVoice](https://fluidvoice.com/)</span> | $0 | 49% | Free | Mac; others in beta |
+| <span style={{ whiteSpace: "nowrap" }}>[Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac)</span> | $0 | 35% | Free | Mac |
 
 ❓ Speechify's [Mac page](https://speechify.com/mac/) says free and unlimited; its [pricing page](https://speechify.com/pricing/) says unlimited costs $139. So it is a hollow dot, left off the line.
 
