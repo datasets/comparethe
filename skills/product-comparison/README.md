@@ -16,10 +16,11 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 
 **What is in it:**
 
-- [SKILL.md](SKILL.md): the twelve steps and the rules.
+- [SKILL.md](SKILL.md): the thirteen steps and the rules.
 - [references/facts.md](references/facts.md): how to read a maker's page, and what to do when it is blocked, silent, in another currency or contradicts itself.
 - [references/page.md](references/page.md): the frontmatter, the shape of a page, what breaks a page on DataHub, and how to choose and credit a hero image.
 - [references/check.md](references/check.md): the briefs for the checker, its second pass and the reader, and what to do with their reports.
+- [references/frontier.md](references/frontier.md) and [assets/frontier.html](assets/frontier.html): when to plot price against quality, and the chart to copy, with its list and chart switch.
 - [references/trial.md](references/trial.md): optional, for when a person asks for the products to be tried.
 
 **Where it comes from:** Rufus Pollock's [tool-evaluation](https://github.com/rufuspollock/skills/tree/main/skills/tool-evaluation) skill, which helps one person choose a tool in a chat. This one keeps its method (job stories, a few criteria taken from them, a pick and a backup, prices only from the maker's page with a date) and changes three things for a public page:

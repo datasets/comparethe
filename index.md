@@ -1,16 +1,16 @@
 ---
-description: Welcome 👋 to CompareThe＿ 🔍. We provide super-simple product comparisons in an accessible, non-spammy way.
+description: Data-driven product comparisons. See what paying more buys, with every price dated, sourced and open to reuse.
 ---
 
 # 🔍 CompareThe＿
 
-## *Simple, open product comparison*
+## *Data-driven product comparison: see what paying more buys*
 
 ### *A simple, open product comparison wiki powered by Markdown, Github and [Flowershow](https://flowershow.app)*
 
 Welcome 👋 to **CompareThe＿ 🔍**
 
-We provide **super-simple** product comparisons in an accessible, non-spammy way. We do this by collaborating to collect info from the web and organizing it in an open, accessible way. 
+We provide **data-driven** product comparisons in a simple, non-spammy way. Where quality can be measured, we plot it against price and mark the **efficient frontier**: the options that nothing else beats for the same money or less. The figures behind each page are open. We do this by collaborating to collect info from the web and organizing it in an open, accessible way. 
 
 ## Get started
 

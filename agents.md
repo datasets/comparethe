@@ -1,5 +1,9 @@
 # Agent Notes
 
+## What Comparethe is for
+
+Data-driven product comparison. Say so wherever we introduce it, and show the data behind each page. Its signature is the **frontier**: price against quality, with the options that nothing else beats for the same money or less marked on a line. Wherever quality can be put as a sourced number, the page carries that chart with a switch between list (first) and chart. How: [`skills/product-comparison/references/frontier.md`](./skills/product-comparison/references/frontier.md).
+
 ## Writing or refreshing a comparison
 
 Follow the `product-comparison` skill: [`skills/product-comparison/SKILL.md`](./skills/product-comparison/SKILL.md). A push to `main` republishes a page within about a minute, so merge only work a second agent has checked. Do not rewrite the pages Rufus worked himself (electric car guide, Web Analytics, E-book Readers, ChatGPT Atlas) beyond clear faults.

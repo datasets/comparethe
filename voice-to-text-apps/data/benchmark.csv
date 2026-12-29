@@ -1,0 +1,15 @@
+app,setup_tested,speech_processed,ready_to_send_pct,range_low,range_high,characters_to_fix_pct,price_usd_year,price_plan,price_note,price_source,score_source,checked
+Granola,Voice typing 7.971.4,cloud,84.8,,,0.55,0,Basic,Unlimited words on every plan; in beta,https://www.granola.ai/voice-typing,https://voicearena.com/dictation-bench,2026-12-29
+Typeless,"2.11.0, personalization off",cloud,86.3,83.5,88.9,0.65,144,"Pro, yearly",$30 a month if paid monthly,https://www.typeless.com/pricing,https://voicearena.com/dictation-bench,2026-12-29
+Earmark,"1.21.0, Formal style",cloud,86.1,83.8,88.4,0.64,240,"Pro, yearly",A meeting app that includes dictation,https://www.tryearmark.com/#pricing,https://voicearena.com/dictation-bench,2026-12-29
+Speechify,SpeechifyAI Mac app 3.28.0,cloud,85.5,83.0,88.0,0.27,,"Free, or Premium at $139 a year","Unconfirmed: the Mac page says free and unlimited, the pricing page puts unlimited voice typing in Premium",https://speechify.com/mac/ https://speechify.com/pricing/,https://voicearena.com/dictation-bench,2026-12-29
+Wispr Flow,"1.6.1631, Canto-2, Light clean-up",cloud,83.5,80.9,85.9,0.31,144,"Pro, yearly",$15 a month if paid monthly,https://wisprflow.ai/pricing,https://voicearena.com/dictation-bench,2026-12-29
+Superwhisper,"3.8.0, S2 cloud model, Polish Heavy",cloud,81.2,78.7,83.7,0.5,84.99,"Pro, yearly",$8.49 a month if paid monthly,https://superwhisper.com/docs/billing/plans,https://voicearena.com/dictation-bench,2026-12-29
+Aqua Voice,"0.22.45, Instant Mode",cloud,80.8,,,0.52,120,"Pro, yearly",$12 a month if paid monthly,https://aquavoice.com/pricing,https://voicearena.com/dictation-bench,2026-12-29
+Willow,"2.6.17, early-access model",cloud,76.8,73.8,79.6,0.65,144,"Pro, yearly",$15 a month if paid monthly,https://willowvoice.com/pricing,https://voicearena.com/dictation-bench,2026-12-29
+Spokenly Pro,"2.35.8, ElevenLabs Scribe cloud model",cloud,74.0,70.4,77.5,0.64,144,"Pro, yearly","The free set-up, with a model on your computer, was not tested",https://spokenly.app/pricing,https://voicearena.com/dictation-bench,2026-12-29
+Monologue,"1.5.3, remote model",cloud,64.5,60.8,68.0,1.03,144,"Pro, yearly",$15 a month if paid monthly,https://www.monologue.to/pricing,https://voicearena.com/dictation-bench,2026-12-29
+FluidVoice,"1.6.13, Fluid Speech Pro on the Mac, no clean-up",on the Mac,49.1,45.2,52.8,1.75,0,Free,Tested without its optional clean-up,https://fluidvoice.com/,https://voicearena.com/dictation-bench,2026-12-29
+Apple Dictation,"macOS 27.2, on the Mac",on the Mac,34.6,31.3,38.0,2.61,0,Included with macOS,Free with every Mac,https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac,https://voicearena.com/dictation-bench,2026-12-29
+Blurt,"0.1.70, AssemblyAI Dictation API",cloud,78.2,75.5,81.0,0.6,,Pay by use,"About $0.62 an hour of audio, with your own AssemblyAI account",https://www.assemblyai.com/blurt,https://voicearena.com/dictation-bench,2026-12-29
+FluidVoice Early Access,"1.6.15, Wave (4B) cloud model",cloud,82.8,80.0,85.4,0.36,,,No price found,https://fluidvoice.com/,https://voicearena.com/dictation-bench,2026-12-29

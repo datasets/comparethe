@@ -1,7 +1,7 @@
 {
   "name": "voice-to-text-apps",
-  "title": "Dictation apps compared: prices, free plans, clean-up and privacy",
-  "description": "One row per dictation app, read from the makers' own pages on 29 December 2026. No app was tested.",
+  "title": "Dictation apps compared: price, quality, free plans and privacy",
+  "description": "Prices and features read from the makers' own pages; quality scores from Voice Arena's Dictation Bench whitepaper 2.1 (23 December 2026). Read 29 December 2026. CC0 covers our own compilation of prices and features. The scores are Voice Arena's, quoted with attribution; its terms apply to them.",
   "created": "2026-12-29",
   "homepage": "https://datahub.io/compare/voice-to-text-apps",
   "licenses": [
@@ -85,6 +85,78 @@
             "name": "checked",
             "type": "date",
             "description": "Date read"
+          }
+        ],
+        "primaryKey": "app"
+      }
+    },
+    {
+      "name": "benchmark",
+      "path": "benchmark.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "app",
+            "type": "string"
+          },
+          {
+            "name": "setup_tested",
+            "type": "string",
+            "description": "Version and settings Voice Arena ran"
+          },
+          {
+            "name": "speech_processed",
+            "type": "string",
+            "description": "As tested"
+          },
+          {
+            "name": "ready_to_send_pct",
+            "type": "number",
+            "description": "Zero Edit Rate: share of 757 recordings that at least three of five AI judges would send unchanged"
+          },
+          {
+            "name": "range_low",
+            "type": "number",
+            "description": "Low end of the 95% range; empty where Voice Arena gives none"
+          },
+          {
+            "name": "range_high",
+            "type": "number",
+            "description": "High end of the 95% range"
+          },
+          {
+            "name": "characters_to_fix_pct",
+            "type": "number",
+            "description": "AMEND: share of characters needing a fix; lower is better"
+          },
+          {
+            "name": "price_usd_year",
+            "type": "number",
+            "description": "One person, no word limit, yearly plan, before tax; empty where there is no yearly price, none was found, or the maker's pages disagree"
+          },
+          {
+            "name": "price_plan",
+            "type": "string"
+          },
+          {
+            "name": "price_note",
+            "type": "string",
+            "description": "What qualifies the price"
+          },
+          {
+            "name": "price_source",
+            "type": "string"
+          },
+          {
+            "name": "score_source",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
           }
         ],
         "primaryKey": "app"

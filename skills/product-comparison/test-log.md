@@ -135,3 +135,11 @@ Not yet tested: a refresh that finds a changed price (the projectors page, once 
 Asked for a comparison with a small test, the writer went straight to test clips, scripts and model downloads before anyone had seen an outline, and was stopped. The skill now has an outline step (public pages only, nothing downloaded) and an optional [trial](references/trial.md) that waits until the page has passed its checks. A fresh agent given the new step and a request to "see how the top few actually perform" wrote an outline, parked the trial and installed nothing; its questions about length, the number of rows and what "up" meant were answered in the text. The trial guide itself has not yet been used on a page.
 
 First check of the page: about 90 claims, 2 wrong, 7 that said less than the maker. The closest rival had been marked down for a limit while the pick's own limits went unnamed, the same fault as on the social scheduling page.
+
+### The same page, later on 29 December: the pick changed again
+
+A few hours after the page went live, a search for "dictation benchmark" turned up a published test of 26 dictation tools by Voice Arena, dated six days earlier. The page had said that accuracy was not known. On that test the free on-device route behind the pick was untested, the on-device tools that were tested scored 35% and 49%, and Granola, a free app the page did not list, scored level with Wispr Flow.
+
+- The writer had read makers' pages only, as told. The skill now has a step for finding the number to plot, before the answer is settled, and searches for "<category> benchmark" (step 5, [frontier.md](references/frontier.md)).
+- The first remake then named Granola the pick while its own table showed Speechify scoring higher, possibly also at $0. Both the checker and the reader caught it. The rule in step 8, that no row may tie or beat the pick unexplained, already covered this; the chart makes a breach easy to see.
+- The checker also found that the test's scores cannot be offered under this repository's CC0 licence, and that the recordings were read aloud from scripts. frontier.md now asks for both.
