@@ -80,7 +80,7 @@ Every figure comes from the makers' own pages linked on this page, read on this 
 Notes on the shape:
 
 - The pick comes before anything else a reader has to scroll past. A reader who stops after "Our pick" should leave with an answer.
-- **The made-by line** is written before the check has happened. It becomes true only when step 9 is done, so the page is not merged until then (see Publishing).
+- **The made-by line** is written before the check has happened. It becomes true only when step 10 is done, so the page is not merged until then (see Publishing).
 - **Length.** The usual excess: a third head-to-head, fine print that lists every plan, a closing list of sources that repeats the links above. Each maker's page is linked once in the table (its pricing page) and where a fine-print fact needs another page.
 - A head-to-head heading is a search phrase ("Cursor vs Windsurf"). One, or two if the famous default and the closest rival are different products, or one three-column table for both; each ends on a deciding factor. If the pick is the famous default, compare it with the most-searched rival.
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Bold the pick's row. Sort by how well each fits the reader, best first: the pick (or both, where the answer is a choice of two), the alternatives named under it, then the other rows that meet the need, cheapest first, then the rest.

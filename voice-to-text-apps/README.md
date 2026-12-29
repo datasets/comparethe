@@ -1,7 +1,8 @@
 ---
-title: "Superwhisper vs Wispr Flow vs Handy: dictation apps compared"
-description: "Our pick for dictating on Mac or Windows: Superwhisper, free on your own device. Wispr Flow, Aqua Voice, Willow, VoiceInk, Handy and two more compared on price, privacy and clean-up. Checked 26 December 2026."
-date: 2026-12-26
+title: "Wispr Flow vs Spokenly vs FluidVoice: dictation compared"
+description: "Our pick for dictating on a Mac or Windows PC: Spokenly Free, $0, unlimited and on your own computer. Wispr Flow is $15 a month. Nine more apps compared on price, clean-up and privacy. Checked 29 December 2026."
+date: 2026-12-29
+created: 2025-12-28
 source: https://github.com/datasets/comparethe/tree/main/voice-to-text-apps
 hero_image: assets/hero.jpg
 hero_image_alt: "A man in a suit at a desk in 1908, holding a sheet of paper and speaking into the tube of a dictating machine"
@@ -9,77 +10,83 @@ hero_image_credit: "Photo copyrighted 1908 by Waldon Fawcett, Library of Congres
 hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Congressional_reporters_using_dictaphones_LCCN2003654917.jpg"
 ---
 
-Voice-to-text (dictation) apps let you hold a key, speak, and have the words typed into whatever app you are in. This page is for one person who wants to talk instead of type on a Mac or Windows computer: emails, messages, documents and prompts to AI tools.
+Dictation apps type what you say into whatever app you are in. This page is for one person who talks to a Mac or Windows computer all day (emails, notes, prompts to AI tools) and wonders whether a paid app such as Wispr Flow is worth it when free ones exist.
 
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+*How this page was made: AI agents compared these products from the makers' own published pages on 29 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 
-**[Superwhisper](https://superwhisper.com/)**: start on Free ($0), move to Pro at $8.49 a month if you want the text tidied for you. Free gives unlimited dictation that is turned into text on your own computer, so nothing you say leaves it. Pro is the cheapest monthly subscription on this page, and one licence covers your Macs, Windows PCs, iPhone and Android phone.
+**[Spokenly](https://spokenly.app/pricing) Free**, $0. Dictation with a speech model on your own computer has no word limit, no time limit and needs no account. It runs on Mac, Windows, Linux, iPhone and Android. An optional [clean-up step](https://spokenly.app/docs/local-model-cleanup), also on your computer, removes "um", punctuates, and turns "send it to John, no wait, to Maria" into "send it to Maria".
 
-What "on your own computer" means depends on the machine. On an Apple Silicon Mac the paragraph above holds as written; on an Intel Mac the maker says "Intel Macs work best with Cloud models. Offline models only run really well on Apple Silicon macs", and cloud models are Pro and send your audio to a server. On a [Windows](https://superwhisper.com/docs/get-started/windows) PC the free Whisper Large v3 Turbo model runs on the graphics chip where it supports Vulkan and otherwise on the processor, "which is much slower", and on Windows computers with ARM chips it is not supported yet: the maker calls Parakeet Multilanguage, a Pro model, "the only local voice model for Windows ARM", so Free's on-device dictation is not on offer there. Pro's clean-up uses a cloud model by default, so the text, though not the audio, leaves your computer, unless you choose the on-device S1-mini model, which is English only, works only in the Message and Mail modes and does not run on Windows ARM.
+Two settings matter. Spokenly [uses cloud models by default](https://spokenly.app/llms-full.txt), on a one-time trial allowance, so download a model under AI Models > Local Models and choose it. Clean-up is off until you switch it on; on a Mac it needs Apple silicon and macOS 15 or later.
 
-Why not the dictation that comes with the computer: it may be enough. Microsoft says Windows voice typing "uses online speech recognition" and needs an internet connection, though on Copilot+ PCs, in English, it also corrects "grammar, punctuation, and filler words" on the device. Apple's Dictation adds punctuation in supported languages, and in macOS 27 improves "spelling, punctuation, and capitalization" only in English on Macs with an M3 chip or later and at least 12 GB of memory. Both are free; Superwhisper Free keeps everything on the computer on any Mac or Windows PC it runs local models on, and its paid Pro modes go further, as far as "a full rewrite in your format".
+What it does not give you: Spokenly's own cloud models and hosted AI, which are Pro ($15 a month). The custom dictionary works with cloud models; with a model on your computer you fix names by [replacing words](https://spokenly.app/docs/word-replacements) after the fact.
 
-- **If you want it free and open source:** [Handy](https://handy.computer/) does the same basic job (press, speak, text appears, all on your computer) on Mac, Windows and Linux for nothing. Its downloads are for computers only, and tidying the text is an experimental setting you wire up yourself.
-- **If you are on a Mac and want to pay once:** [VoiceInk](https://tryvoiceink.com/) is $25 once for one Mac, with clean-up included, and its code is open.
-- **If you do not mind the cloud:** [Wispr Flow](https://wisprflow.ai/) Pro is $15 a month. Its free plan is the one to try if you dictate little: about 2,000 words a week on a computer.
+- **If you use only a Mac and want open source:** [FluidVoice](https://fluidvoice.com/), $0 for personal use. It also works on your Mac, with a custom dictionary and clean-up on the Mac that its maker calls a research preview. Its Windows version is a beta.
+- **If you want the least to set up and do not mind the cloud:** [Wispr Flow](https://wisprflow.ai/pricing). Clean-up is on from the start. The free plan slows after about 2,000 words a week on a computer; past that, Pro is $15 a month, or $144 a year.
+- **If you want plain dictation from a small open source tool:** [Handy](https://handy.computer/), $0.
 
-Superwhisper Free and Handy are close: both are free, unlimited and on your device. Superwhisper is the pick because it also has phone apps and a paid step up to clean-up with nothing to set up, while Handy's clean-up is an experimental setting. If plain dictation is all you want, take Handy.
-
-What would change the pick: if you dictate under 2,000 words a week and want polished text without paying, Wispr Flow's free plan may do that (its maker does not list clean-up as a paid extra) and Superwhisper's does not. What Superwhisper Free does not give you: any AI tidying, transcribing audio files, or meeting notes. Those are Pro.
+What would change the pick: accuracy. We compared published facts, not results. If you already pay for Wispr Flow, run Spokenly Free beside it for a day before you cancel.
 
 ## What we compared on
 
-1. **Price** for one person, billed monthly, in US dollars.
-2. **Where your voice goes** (the key one). A dictation app hears everything you say into every app. Some turn speech into text on your own computer; others send the audio to the maker's servers.
-3. **What you get without paying.**
-4. **Clean-up.** Whether the app removes "um", adds punctuation and formats the text, and whether that costs extra.
-5. **Where it runs.** Mac and Windows at least.
+1. **Price** for one person, and what is free (the key one).
+2. **Clean-up:** whether the app drops "um", handles changes of mind and punctuates, and whether that costs extra.
+3. **Where your voice goes:** turned into text on your computer, or sent to a server, and kept or not.
+4. **Where it runs.**
 
-## Superwhisper vs Wispr Flow
+**App or model?** A speech model (Whisper, Parakeet) turns sound into words. An app adds the shortcut, the typing into other apps and the clean-up. Spokenly, FluidVoice, VoiceInk and Handy all offer both Whisper and Parakeet, so what separates them is mostly the rest. Wispr Flow and Aqua Voice use their own models, on servers.
 
-| | Superwhisper | Wispr Flow |
+## Wispr Flow vs Spokenly
+
+| | Spokenly | Wispr Flow |
 |---|---|---|
-| **Price, one person** | Pro $8.49/month, $84.99/year or $249.99 once for the life of the product | Pro $15/month, or $144/year |
-| **Where your voice goes** | Your computer with local models; the maker's cloud if you choose cloud models (Pro) | The maker's servers: "Transcription always happens in the cloud" |
-| **Free plan** | Unlimited dictation with local Whisper models, no AI clean-up | Clean-up not listed as a paid extra; about 2,000 words a week on Mac and Windows before it slows, 5,000 before it stops |
+| **Price, one person** | Free; Local+ $39 once; Pro $15/month or $144/year | Free; Pro $15/month or $144/year |
+| **Free plan** | No word limit with models on your device | About 2,000 words a week on a computer, then slower; stops at 5,000 |
+| **Clean-up** | On your device, off by default | Light clean-up on by default; [Medium also rewords](https://docs.wisprflow.ai/articles/4283510616-auto-cleanup-control-how-much-flow-edits-your-dictation-beta) |
+| **Where your voice goes** | Your device with a local model; servers with a cloud model | [Always the cloud](https://wisprflow.ai/privacy) |
+| **Names and jargon** | Word replacements; dictionary with cloud models | Dictionary, and [reads nearby text](https://docs.wisprflow.ai/articles/4678293671-feature-context-awareness) in the app you are using |
 
-**Deciding factor: where the audio goes, then price.** Wispr Flow says plainly that it transcribes in the cloud; it deletes the audio afterwards unless you turn on cloud storage. Superwhisper can do the whole job on your machine, and when you do pay it costs a little over half as much per month. Wispr Flow is the better choice if you want polished text from the free plan, or you are buying for a team: its Pro plan has shared billing and a shared dictionary.
+**Deciding factor: how much you dictate.** Under 2,000 words a week, both are free, and Wispr Flow is less work to set up. Above that, Wispr Flow costs $144 to $180 a year and Spokenly still costs nothing. The paid plans cost the same, so Spokenly saves money only if its free version is good enough for you.
+
+**If you stay with Wispr Flow, check two switches.** On a computer, "Improve the model for everyone" and "Dictation cloud storage" [default to on](https://docs.wisprflow.ai/articles/9609615338-private-cloud-sync-and-data-sharing-preferences-in-wispr-flow). The first lets Wispr use your dictation to improve its models; the second keeps your audio and text on its servers. Both are in Settings > Data and Privacy.
 
 ## All options
 
-✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for one person, billed monthly, in US dollars, before tax, on the cheapest plan with unlimited dictation; the price column carries no marks. Under Where your voice goes, ✅ means speech is turned into text on your own computer; under Without paying, that dictation is free with no word limit; under Clean-up, that tidying the text is included.
+✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for one person, billed monthly, in US dollars, before tax; the price column carries no marks. ✅ means: under Free use, dictation with no word limit; under Clean-up, "um" removed and text tidied at no extra cost; under Where your voice goes, speech can be turned into text on your computer on the plan shown first.
 
-| App | Price | Where your voice goes | Without paying | Clean-up | Runs on |
+| App | Price | Free use | Clean-up | Where your voice goes | Runs on |
 |---|---|---|---|---|---|
-| **[Superwhisper](https://superwhisper.com/)** | $0 Free; Pro $8.49/mo | ✅ Your computer, with local models | ✅ Unlimited, local Whisper models | 🟡 Pro only | Mac, Windows, Linux, iOS, Android |
-| [Handy](https://handy.computer/) | $0, open source | ✅ Your computer | ✅ Everything | 🟡 Experimental; bring your own AI model | Mac, Windows, Linux |
-| [VoiceInk](https://tryvoiceink.com/) | $25 once, 1 Mac | ✅ Your Mac, with local models | ❌ 7-day trial | ✅ Included; local model or your own API key | Mac only |
-| [Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac) | $0, comes with the Mac | 🟡 Your Mac or Apple's servers; a setting shows which | ✅ Everything | 🟡 Punctuation; more on newer Macs | Mac |
-| [Windows voice typing](https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc) | $0, comes with Windows | ❌ Microsoft's online speech service | ✅ Everything | 🟡 Punctuation; more on Copilot+ PCs | Windows |
-| [Willow](https://willowvoice.com/) | $15/mo Pro | 🟡 The cloud, nothing kept by default; offline on Mac, Pro only | 🟡 2,000 words a week on the better model, then unlimited on a weaker one | ✅ Included | Mac, Windows, iOS, Android |
-| [Aqua Voice](https://aquavoice.com/) | $12/mo Pro | 🟡 The cloud; offline varies | ❌ 2,000 words | ✅ Included | Mac, Windows, iOS, Android |
-| [Wispr Flow](https://wisprflow.ai/) | $15/mo Pro | ❌ Always the cloud | 🟡 About 2,000 words a week | ✅ Included on Pro; ❓ on the free plan | Mac, Windows, Linux, iPhone, iPad, Android |
+| **[Spokenly](https://spokenly.app/pricing)** | $0; Pro $15/mo | ✅ No limit, models on your device | ✅ On your device; switch it on | ✅ Your device, once you choose a local model | Mac, Windows, Linux, iPhone, Android |
+| [FluidVoice](https://github.com/altic-dev/FluidVoice) | $0, personal use | ✅ Everything | 🟡 On your Mac; research preview | ✅ Your Mac | Mac; Windows, Linux and iPhone betas |
+| [Wispr Flow](https://wisprflow.ai/pricing) | $0; Pro $15/mo | 🟡 About 2,000 words a week | ✅ On by default | ❌ Always the cloud | Mac, Windows, Linux, iPhone, iPad, Android |
+| [Handy](https://handy.computer/) | $0, open source | ✅ Everything | 🟡 Alpha; you connect a language model | ✅ Your computer | Mac, Windows, Linux |
+| [Superwhisper](https://superwhisper.com/docs/billing/plans) | $0; Pro $8.49/mo | ✅ No limit, Whisper models | ❌ Pro only | ✅ Your device | Mac, Windows, Linux, iPhone, Android |
+| [Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac) | Included with macOS | ✅ Everything | 🟡 Punctuation; more on M3 or later | 🟡 Your Mac or Apple; a setting shows which | Mac |
+| [Windows voice typing](https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc) | Included with Windows | ✅ Everything | 🟡 Punctuation; "um" too on Copilot+ PCs | ❌ Microsoft's online service | Windows |
+| [VoiceInk](https://tryvoiceink.com/) | $25 once, 1 Mac | ❌ 7-day trial | ✅ Local model or your own key | ✅ Your Mac, with a local model | Mac; separate iPhone and iPad app |
+| [Aqua Voice](https://aquavoice.com/pricing) | $0; Pro $12/mo | ❌ 2,000 words in all | ✅ Included | ❌ The cloud; offline varies | Mac, Windows, iPhone, Android |
+| [Willow](https://help.willowvoice.com/en/articles/12854184-willow-pricing-plans-overview) | $0; Pro $15/mo | 🟡 2,000 words a week, then a weaker model | ✅ Included | ❌ The cloud; offline on Mac is Pro | Mac, Windows, iPhone, Android |
+| [Typeless](https://www.typeless.com/pricing) | $0; Pro $30/mo, or $144/year | 🟡 Limited words a week | ✅ Included | ❌ [The cloud](https://www.typeless.com/data-controls) | Mac, Windows, Linux, iPhone, Android |
 
-Left out: **Typeless**, because its Pro plan is $30 a month unless you pay for a year and it transcribes in the cloud ([pricing](https://www.typeless.com/pricing), [data controls](https://www.typeless.com/data-controls)). **MacWhisper**, because its own headline is transcribing recordings, though its page also lists system-wide dictation, with a one-off Pro licence at €64 ([macwhisper.com](https://www.macwhisper.com/)). **Dragon**: not compared. [**Whispering**](https://epicenter.so/whispering/) (now part of Epicenter; free, open source, on your computer) and [**SpeechPulse**](https://speechpulse.com/) (a one-off licence, on your computer) were not compared in detail.
+Left out: **MacWhisper** (€64 once for Pro) offers system-wide dictation, but its page leads with transcribing recordings. **Dragon** was not looked at.
 
 ### Fine print
 
-- **Superwhisper:** Free is "unlimited dictation with any local Whisper model, custom vocabulary, text replacements, and up to two modes without AI processing. Nothing you dictate leaves your device." Buying Pro inside the iPhone or Android app costs more. [Pricing](https://superwhisper.com/#pricing), [plans](https://superwhisper.com/docs/billing/plans), [introduction](https://superwhisper.com/docs/get-started/introduction), [voice models](https://superwhisper.com/docs/models/voice), [language models](https://superwhisper.com/docs/models/language), [choosing a model](https://superwhisper.com/docs/get-started/choose-your-model), [terms](https://superwhisper.com/terms).
-- **Handy:** MIT licence; post-processing is marked Alpha. [Code](https://github.com/cjpais/Handy), [post-processing](https://handy.computer/docs/post-processing).
-- **VoiceInk:** needs macOS 15 or later; on Intel Macs the maker recommends cloud transcription.
-- **Willow:** the free Basic plan is "Unlimited weaker speech-to-text model"; Willow's [help centre](https://help.willowvoice.com/en/articles/12854184-willow-pricing-plans-overview) adds that on Mac and Windows it gives 2,000 words a week on the better model first. [Pricing](https://willowvoice.com/pricing), [security](https://willowvoice.com/security).
-- **Aqua Voice** (the old address, withaqua.com, now goes to aquavoice.com): Free is "2,000 free words", not a weekly allowance. Its FAQ says "Offline availability varies by platform, app version, and mode". [Pricing](https://aquavoice.com/pricing), [FAQ](https://aquavoice.com/info/faq), [privacy](https://aquavoice.com/info/privacy).
-- **Wispr Flow:** the maker says free allowances vary by account. [Pricing](https://wisprflow.ai/pricing), [plans](https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included), [free limit](https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment), [privacy](https://wisprflow.ai/privacy).
+- **Spokenly:** its page on clean-up names no plan, and its lists of what Local+ and Pro add do not mention it, so we read it as free. The model is separate from the "AI text cleanup" that Pro hosts. Local+ adds dictating from a phone to your computer, settings sync and other recording displays. [Plans](https://spokenly.app/docs/upgrade-to-pro), [privacy](https://spokenly.app/privacy).
+- **FluidVoice:** needs macOS 15 or later; Parakeet and clean-up need Apple silicon. The Mac app's code is GPLv3. Use across a company needs a talk with the maker.
+- **Wispr Flow:** the maker says allowances vary by account. New accounts start with a 14-day trial by default. [Free limit](https://docs.wisprflow.ai/articles/4760791189-free-tier-weekly-word-cap-and-bonus-words-remove-desktop-trial-experiment), [plans](https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included).
+- **Superwhisper:** Parakeet models are Pro too. New users get 3,000 words of Pro features.
+- **Apple Dictation:** the extra correction needs macOS 27, an M3 chip or later and 12 GB of memory, in English.
 
 ## What we did not check
 
-- How accurate, fast or pleasant any of these is to use.
-- Whether the free plans may be used for paid work. We found no rule against it in Superwhisper's terms, and Handy's MIT licence allows it.
-- Which of Superwhisper's local models run on an Intel Mac (the maker gives no list; it says Cohere Transcribe needs Apple silicon), and whether a Pro licence covers Linux.
-- Whether Wispr Flow's free plan tidies text exactly as Pro does: the maker says the free plan includes "AI voice dictation" and does not list clean-up as a paid extra.
+- How accurate, fast or pleasant any of these is. That is the largest gap, and the reason to try before you cancel anything.
+- Whether Wispr Flow tidies text the same way on its free plan as on Pro; its pages list no difference.
+- Typeless's weekly free word count, which its pricing page does not give.
 
-## Checked 26 Dec 2026
+The table is also a data file, with a source for each row: [apps.csv](https://github.com/datasets/comparethe/blob/main/voice-to-text-apps/data/apps.csv).
+
+## Checked 29 Dec 2026
 
 Every figure comes from the makers' own pages linked on this page, read on this date.

@@ -16,15 +16,16 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 
 **What is in it:**
 
-- [SKILL.md](SKILL.md): the eleven steps and the rules.
+- [SKILL.md](SKILL.md): the twelve steps and the rules.
 - [references/facts.md](references/facts.md): how to read a maker's page, and what to do when it is blocked, silent, in another currency or contradicts itself.
 - [references/page.md](references/page.md): the frontmatter, the shape of a page, what breaks a page on DataHub, and how to choose and credit a hero image.
 - [references/check.md](references/check.md): the briefs for the checker, its second pass and the reader, and what to do with their reports.
+- [references/trial.md](references/trial.md): optional, for when a person asks for the products to be tried.
 
 **Where it comes from:** Rufus Pollock's [tool-evaluation](https://github.com/rufuspollock/skills/tree/main/skills/tool-evaluation) skill, which helps one person choose a tool in a chat. This one keeps its method (job stories, a few criteria taken from them, a pick and a backup, prices only from the maker's page with a date) and changes three things for a public page:
 
 - The reader is a kind of person, named in the first line, so there are no personal weights or 1 to 5 totals. The table uses ✅ 🟡 ❌ with a few words each, one criterion is marked as key, and the pick comes with "if you…" alternatives.
-- We have not used the products, so there is no trial plan. The page says it was compared from published information, and lists what was not checked.
+- We have not used the products, so there is no trial plan unless a person asks for one. The page says it was compared from published information, and lists what was not checked.
 - A second agent checks the page against the makers' pages, and a third reads it as a visitor, before it goes live.
 
 The page shape is taken from [Web analytics tools compared](https://datahub.io/compare/web-analytics).

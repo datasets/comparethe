@@ -1,0 +1,94 @@
+{
+  "name": "voice-to-text-apps",
+  "title": "Dictation apps compared: prices, free plans, clean-up and privacy",
+  "description": "One row per dictation app, read from the makers' own pages on 29 December 2026. No app was tested.",
+  "created": "2026-12-29",
+  "homepage": "https://datahub.io/compare/voice-to-text-apps",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "apps",
+      "path": "data/apps.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "app",
+            "type": "string"
+          },
+          {
+            "name": "maker_page",
+            "type": "string"
+          },
+          {
+            "name": "price_now_usd_month",
+            "type": "number",
+            "description": "Monthly price of the cheapest plan that types into other apps; 0 is free, empty means no free plan beyond a trial"
+          },
+          {
+            "name": "paid_plan",
+            "type": "string"
+          },
+          {
+            "name": "paid_usd_month",
+            "type": "number",
+            "description": "First paid plan, billed monthly, before tax"
+          },
+          {
+            "name": "paid_usd_year",
+            "type": "number",
+            "description": "The same plan, billed yearly: the whole year's charge"
+          },
+          {
+            "name": "one_off_price",
+            "type": "string"
+          },
+          {
+            "name": "free_use",
+            "type": "string"
+          },
+          {
+            "name": "clean_up",
+            "type": "string"
+          },
+          {
+            "name": "speech_processed",
+            "type": "string"
+          },
+          {
+            "name": "custom_words",
+            "type": "string",
+            "description": "How names and jargon can be taught; empty means not looked at"
+          },
+          {
+            "name": "runs_on",
+            "type": "string"
+          },
+          {
+            "name": "open_source",
+            "type": "string",
+            "description": "Licence, where the code is open; empty means the makers' pages read do not say it is"
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "Makers' pages the row was read from, separated by spaces"
+          },
+          {
+            "name": "checked",
+            "type": "date",
+            "description": "Date read"
+          }
+        ],
+        "primaryKey": "app"
+      }
+    }
+  ]
+}
