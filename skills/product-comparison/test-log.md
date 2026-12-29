@@ -152,5 +152,5 @@ The page passed its checks and was still wrong for a reader: 1,861 words, a disc
 
 - **The frontier did not suit dictation apps.** Most prices are $0 or $144, so the line came out flat and looked odd. Ranked bars replaced it, and frontier.md now says when to use which.
 - **One product can be several points.** Charts of AI models show several versions and effort levels from one maker. The step that matters to most people is free to first paid. The skill showed one plan per product; it now shows both where both have a figure. Not yet tried on a page.
-- **Quality is usually a blend.** Price against one narrow spec is often dull. The skill banned scores of our own; it now allows one built from sourced parts, with the recipe and data shown so readers can make their own. Not yet tried on a page.
+- **Quality is usually a blend.** Price against one narrow spec is often dull. The skill banned scores of our own; an overall score built from sourced parts is now the normal thing to chart, with its parts and weights shown. Readers changing the weights is a bonus. Not yet tried on a page.
 - **Name:** people search both "dictation" and "voice to text". The press and most makers say dictation, so it leads the title and the other goes in the first line.

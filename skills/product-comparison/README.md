@@ -26,7 +26,7 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 
 **Where it comes from:** Rufus Pollock's [tool-evaluation](https://github.com/rufuspollock/skills/tree/main/skills/tool-evaluation) skill, which helps one person choose a tool in a chat. This one keeps its method (job stories, a few criteria taken from them, a pick and a backup, prices only from the maker's page with a date) and changes three things for a public page:
 
-- The reader is a kind of person, named in the first line, so there are no personal weights or 1 to 5 totals; a blended quality score, where a chart needs one, shows its parts and weights. The table uses ✅ 🟡 ❌ with a few words each, one criterion is marked as key, and the pick comes with "if you…" alternatives.
+- The reader is a kind of person, named in the first line, so there are no personal weights or 1 to 5 totals; the overall score on a chart shows its parts and weights. The table uses ✅ 🟡 ❌ with a few words each, one criterion is marked as key, and the pick comes with "if you…" alternatives.
 - We have not used the products, so there is no trial plan unless a person asks for one. The page says it was compared from published information, and lists what was not checked.
 - A second agent checks the page against the makers' pages, and a third reads it as a visitor, before it goes live.
 

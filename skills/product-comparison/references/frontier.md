@@ -4,29 +4,34 @@ The chart Comparethe is known for. Each option is a point, price across, quality
 
 ## When to draw one
 
-Draw it when one number stands for what the reader cares about, and you can source it for at least five options, the pick and the best-known name among them. Use the first of these that exists:
+Draw it when quality can be put as a number for at least five options, the best-known names among them. The number is, in this order:
 
-1. **A published test** by somebody who is not one of the makers, with its method, date and settings on the page: a benchmark, a lab, a consumer body. Read the method, not just the ranking.
-2. **A measurable spec** the makers publish in the same unit: range in km, included gigabytes, minutes, resolution.
-3. **A recorded trial of our own** ([trial.md](trial.md)), only if a person asked for one.
-4. **A blended score of our own,** built from sourced parts, when two or three things together make up quality and no single number does. See below.
+1. **Our overall score:** the two to four things that matter most to the buyer, combined into one figure out of 100. This is the normal case, because quality is rarely one thing. How: next section.
+2. **One published test or measured spec on its own,** when it already covers most of what a buyer means by "good" (how often dictated text is ready to send), or when nothing else is sourced for every option.
 
-Prefer the measure closest to what people mean by "good". Price against one narrow spec is often a dull chart: ask what a buyer would want to know, and blend if it takes more than one thing.
+The figures behind either come from, best first: a published test by somebody who is not one of the makers, with its method and date (read the method, not just the ranking); a spec the makers publish in the same unit, such as range or included gigabytes; a yes/no fact from the makers' pages; a recorded trial of our own ([trial.md](trial.md)), only if a person asked for one.
 
-Never give a product a number with nothing behind it, or average star ratings. No sourced number, no chart: the table does the job.
+Price against one narrow spec is often a dull chart. Never give a product a number with nothing behind it, and never average star ratings. Nothing sourced, no chart: the table does the job.
 
-## A blended quality score
+## Our overall score
 
-It is our judgement, and it says so. That is fine as long as a reader can see how it was made and make their own.
+It is our judgement and the page says so. A reader must be able to see how it was made.
 
-1. Pick the two to four things that matter most to the named reader. Each needs a sourced figure, or a yes/no fact, for every product on the chart.
-2. Put each on 0 to 100 with a stated rule (the lowest and highest that matter to a buyer, not just the lowest and highest in the list).
-3. Give each a weight in round numbers that add to 100. Fix the weights before looking at who wins.
-4. Call it "our quality score" on the chart, and give the recipe in one or two sentences under the table: parts, weights, why.
-5. Publish parts, weights and result as columns in `data/`, so anyone can change the weights and get their own ranking.
+1. Pick the two to four things that matter most to the named reader. Each needs a sourced figure or fact for every product on the chart.
+2. Turn each into 0 to 100 with a stated rule: what counts as 0 and as 100 for a buyer. A yes/no fact is 0 or 100.
+3. Give each a weight in round numbers that add to 100. Fix the weights before looking at who wins. Price is never a part: it is the other axis.
+4. Multiply, add, round. Call it "Our score" on the chart.
+5. Say how in one or two sentences under the table: the parts, the weights, why. Put parts, weights and result in `data/`.
 6. Try two other sensible sets of weights. If the leader changes, say so on the page.
 
-A product missing a part is left off the chart and named below it, not guessed. Letting readers move the weights on the page itself is a later idea.
+Worked example, invented figures, with weights of 60 for accuracy, 25 for ease of fixing and 15 for working offline:
+
+| | Accuracy (60) | Easy to fix (25) | Works offline (15) | Our score |
+|---|---|---|---|---|
+| Tool A | 85 | 70 | 0 | 51 + 17.5 + 0 = **69** |
+| Tool B | 75 | 60 | 100 | 45 + 15 + 15 = **75** |
+
+A product missing a part is left off the chart and named below it, not guessed. A bonus, not needed: the open data lets readers put in their own weights. Do not build controls for that on the page.
 
 ## Which of the two charts
 
@@ -42,7 +47,7 @@ If a reader would need the line explained, it is the wrong chart. With bars, say
 ## Get the figures right
 
 - **Price is the whole price for the named reader, for the plan that was scored.** A test of a paid cloud model says nothing about the same product's free plan: call the point by its plan ("Spokenly Pro") and say the free one was not tested.
-- **One measure, one scale.** Never mix two tests, or two versions of one test, as if they were the same measure; combining different measures is a blended score, with its recipe shown. Where a test reports several sets, use its overall figure throughout.
+- **One measure, one scale.** Never mix two tests, or two versions of one test, as if they were the same measure; combining different measures is our overall score, with its parts and weights shown. Where a test reports several sets, use its overall figure throughout.
 - **Name who ran it and what they sell,** the sample, the settings and the limits, in a short paragraph below the table, never above the chart. Read its limitations section and repeat what matters to the named reader (scripted speech, one run, one platform).
 - **The scores belong to whoever ran the test.** Quote the ones you need with a link, check its terms, and say in `datapackage.json` that this repository's CC0 covers our prices and features, not their scores.
 - **Respect the margin.** If the test gives one, two options inside it are tied, and the page says "level", not "better". If it gives none for an option, say so.
