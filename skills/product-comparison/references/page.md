@@ -47,6 +47,10 @@ One line on how to read it, and which gaps are too small to matter.
 Who measured it, how, and what that leaves out, in a short paragraph. Then up to five short notes that change a choice.
 
 Prices are for [whom, which plan], from the makers' own pages on 26 December 2026. Links to the data files.
+
+## The [tools], one by one
+
+Best first. For each: a homepage screenshot, two or three sentences, the main thing to watch out for, a link to its own page.
 ```
 
 Notes on the shape:
@@ -54,7 +58,7 @@ Notes on the shape:
 - The chart and table come before any explanation. A page need not name one pick: "Which one?" says who should choose what, three to five lines.
 - Bold the row or rows on the frontier that most readers should start with.
 - A limit that would change the choice goes in "Which one?"; other limits go in the notes or are cut. What was not checked is a sentence, not a section.
-- **Length.** Under 800 words. The usual excess: explaining the method before showing the result, fine print on every plan, saying a caveat twice. Each maker is linked once, in the table.
+- **Length.** Under 800 words above the one-by-one section. The usual excess: explaining the method before showing the result, fine print on every plan, saying a caveat twice. In the table each name links to the product's own page here, which links to the maker.
 - No head-to-head table by default. If two famous names are what people search ("Cursor vs Windsurf"), give them one line in "Which one?".
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Bold the pick's row. Sort by how well each fits the reader, best first: the pick (or both, where the answer is a choice of two), the alternatives named under it, then the other rows that meet the need, cheapest first, then the rest.
 - A one-off price is written as such ("$25 once"), a tool that comes with the operating system as "Included with macOS"; a maker that sells only in another currency keeps it ("€59 once").
@@ -64,7 +68,7 @@ Notes on the shape:
 - A product from the old page that has shut down gets a short paragraph in the notes, with the date and a link to the maker's own notice; it does not go in the table.
 - "See also" links to other comparisons go in one line at the end.
 - A cell holds the fact; the notes hold the qualifications. Keep rows to one line where possible. Look at the live table: if a product name splits mid-word, wrap its link in `<span style={{ whiteSpace: "nowrap" }}>…</span>`.
-- Old pages often carry screenshots of the makers' sites. Drop them: they date fast and are not ours. The old text stays in git history.
+- Screenshots of the makers' homepages belong in the one-by-one section and on each product's page, taken fresh with [`scripts/homepage-shot.mjs`](../scripts/homepage-shot.mjs). Replace old ones.
 - Link to another comparison with its full address: `https://datahub.io/compare/<folder>`.
 
 ## What breaks a page

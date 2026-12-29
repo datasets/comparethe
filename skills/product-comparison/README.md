@@ -21,6 +21,7 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 - [references/page.md](references/page.md): the frontmatter, the shape of a page, what breaks a page on DataHub, and how to choose and credit a hero image.
 - [references/check.md](references/check.md): the briefs for the checker, its second pass and the reader, and what to do with their reports.
 - [references/frontier.md](references/frontier.md) and [assets/frontier.html](assets/frontier.html): when to plot price against quality, and the chart to copy.
+- [references/product-pages.md](references/product-pages.md) and [scripts/homepage-shot.mjs](scripts/homepage-shot.mjs): a page for each product, in one layout, with a screenshot of its homepage.
 - [references/trial.md](references/trial.md): optional, for when a person asks for the products to be tried.
 
 **Where it comes from:** Rufus Pollock's [tool-evaluation](https://github.com/rufuspollock/skills/tree/main/skills/tool-evaluation) skill, which helps one person choose a tool in a chat. This one keeps its method (job stories, a few criteria taken from them, a pick and a backup, prices only from the maker's page with a date) and changes three things for a public page:
