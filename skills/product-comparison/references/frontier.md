@@ -45,6 +45,8 @@ Put the figures in `data/benchmark.csv` (option, setting tested, score, margin, 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "100%", height: "530px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 ```
 
+For bars, the height is about 170px plus 28px a row (510px for twelve); check there is no empty strip below and nothing cut off on a phone.
+
 Follow it with one line: what the chart shows about paying more, and which gaps are too small to matter.
 
 Look at it before handing over, at 546 pixels (the page's column) and at phone width: no label over another or over the line (`side` moves one), and the famous names easy to find.

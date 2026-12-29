@@ -12,7 +12,7 @@ hero_image_source: "https://commons.wikimedia.org/wiki/File:Congressional_report
 
 Dictation apps, also called voice to text, type what you say in any app you use. The best-known cost about $144 a year. The free Granola now scores about as well.
 
-<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "100%", height: "560px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "100%", height: "510px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 Paying more buys little here: the top five score within three points of each other, and at least one of them is free. Gaps of two or three points are too small to be sure of.
 
