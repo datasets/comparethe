@@ -6,91 +6,64 @@ One folder per comparison in `datasets/comparethe`, with a `README.md`. DataHub 
 
 ```yaml
 ---
-title: "Tool A vs Tool B vs Tool C: widget polishers compared"
-description: "Our pick for a workshop of up to five people: Tool B, $12 a user a month. Tool A, Tool C and five more compared on price, noise and upkeep. Prices checked 26 December 2026."
+title: "Widget polishers compared: Tool A, Tool B, Tool C and more"
+description: "Widget polishers on one chart, price against quality: Tool A, Tool B, Tool C, Tool D, Tool E and more. December 2026."
 date: 2026-12-26
 created: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/widget-polishers
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "What the picture shows, for someone who cannot see it"
-hero_image_credit: "Author, licence"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:…"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:…"
 ---
 ```
 
-- **title:** the names people search ("A vs B vs C: …") or the category with what the page answers ("…: prices and limits compared"). Not "What is the best…": nobody tested anything. Short: 60 characters at most. No "ultimate guide", no year unless the year is the point.
-- **description:** about 200 characters, a little more if renamed products need both names. Search results cut at about 155, so put the pick and the reader first and the list of names after ("Our pick for a team of five: Tool B, $12 a user. Tool A, Tool C and five more compared…"). End with the date checked. This is the text search engines and link previews show.
+- **title:** one form for every page: "[Category as people search it] compared: A, B, C and more", with the two or three names most searched first. About 65 characters. No pick, no "best", no year.
+- **description:** the category, the names people search and what the page shows, in about 180 characters, ending with the month. No pick: it goes out of date first. This is the text search engines and link previews show.
 - **date:** the day the facts were checked, not the day the page was first made. `created` is the day the page was first made: keep an old page's, and for a stub use the date of the file's first commit (`git log --follow`, in case the folder was renamed). If the work runs past midnight, print the day the facts were read. Remove any `updated` field: `date` does that job.
 - **source:** the folder's address on GitHub.
 
 ## Shape
 
 ```markdown
-One or two sentences: what these tools are and who this page is for.
+What these tools do, what the best-known ones cost, and the one thing worth knowing. Two or three short sentences.
 
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
+<Iframe … the price-against-quality chart …>   (no number to plot: go straight to the table)
 
-## Our pick
+One line on how to read it, and which gaps are too small to matter.
 
-**[Name](https://maker.example)**, plan, price. One or two sentences of why, for the named reader, and what it does not give you. (Or, where two are level: both names, plans and prices, then the one question that tips it: "Choose A if…, B if…".)
-
-- **If you want it free:** …
-- **If you want open source / to self-host:** …
-- **If you are on Windows / a bigger team / …:** …
-
-What would change the pick, in a sentence.
-
-## What we compared on
-
-1. **Price** for [the reader's scale]. Mark the criterion that decides "(the key one)"; often it is this one.
-2. **[Criterion]:** what it means and why it matters here, in a sentence.
-3. …
-
-## [Pick] vs [its closest or best-known rival]
-
-| | Pick | Other |
-|---|---|---|
-| **Price, 5 people** | … | … |
-
-**Deciding factor: …** one or two sentences.
-
-## All options
-
-✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for [scale], billed monthly, in US dollars, before tax; the price column carries no marks, except ❓ where a price is not confirmed.
-
-| Tool | Price | [Key criterion] | … | Platforms |
+| Tool | Price | [Quality or key criterion] | … | Runs on |
 |---|---|---|---|---|
-| **[Pick](https://maker.example/pricing)** | $0 to 5 users; $12/user/mo Team | … | … | … |
+| … best first, five columns at most, a few words a cell … |
 
-Left out: one line on famous names not compared, with the reason.
+## Which one?
 
-### Fine print
+- **To pay nothing:** Name. Why, and the catch.
+- **If you already use [famous name]:** …
+- **If [privacy / self-hosting / a team] decides it:** …
 
-- **Name:** only what qualifies a cell above or the pick, with its link. One or two sentences a product.
+## About the scores   (or "Good to know" where there are none)
 
-## What we did not check
+Who measured it, how, and what that leaves out, in a short paragraph. Then up to five short notes that change a choice.
 
-- … (five lines at most)
-
-## Checked 26 Dec 2026
-
-Every figure comes from the makers' own pages linked on this page, read on this date.
+Prices are for [whom, which plan], from the makers' own pages on 26 December 2026. Links to the data files.
 ```
 
 Notes on the shape:
 
-- The pick comes before anything else a reader has to scroll past. A reader who stops after "Our pick" should leave with an answer.
-- **The made-by line** is written before the check has happened. It becomes true only when step 11 is done, so the page is not merged until then (see Publishing).
-- **Length.** The usual excess: a third head-to-head, fine print that lists every plan, a closing list of sources that repeats the links above. Each maker's page is linked once in the table (its pricing page) and where a fine-print fact needs another page.
-- A head-to-head heading is a search phrase ("Cursor vs Windsurf"). One, or two if the famous default and the closest rival are different products, or one three-column table for both; each ends on a deciding factor. If the pick is the famous default, compare it with the most-searched rival.
+- The chart and table come before any explanation. A page need not name one pick: "Which one?" says who should choose what, three to five lines.
+- Bold the row or rows on the frontier that most readers should start with.
+- A limit that would change the choice goes in "Which one?"; other limits go in the notes or are cut. What was not checked is a sentence, not a section.
+- **Length.** Under 800 words. The usual excess: explaining the method before showing the result, fine print on every plan, saying a caveat twice. Each maker is linked once, in the table.
+- No head-to-head table by default. If two famous names are what people search ("Cursor vs Windsurf"), give them one line in "Which one?".
 - In the big table every cell that says better or worse is a mark plus a few words, never a mark alone. Bold the pick's row. Sort by how well each fits the reader, best first: the pick (or both, where the answer is a choice of two), the alternatives named under it, then the other rows that meet the need, cheapest first, then the rest.
 - A one-off price is written as such ("$25 once"), a tool that comes with the operating system as "Included with macOS"; a maker that sells only in another currency keeps it ("€59 once").
-- A product sold only per person (no team plan) is priced as one plan each: multiply, and say so in the fine print.
-- A first-hand note on an old page stays only if it bears on the choice, in the fine print under its product, quoted with its date, and only if the product still has the same name and owner. Never add new ones. Everything else stays in git history.
+- A product sold only per person (no team plan) is priced as one plan each: multiply, and say so in the notes.
+- A first-hand note on an old page stays only if it bears on the choice, in the notes, quoted with its date, and only if the product still has the same name and owner. Never add new ones. Everything else stays in git history.
 - **Marks.** ✅ means it meets the named reader's need on that criterion, 🟡 that it does with a limit the cell names, ❌ that it does not or that the maker offers none (a hosted-only service is ❌ on self-hosting), ❓ that we could not confirm it on a maker's page. Say in the legend what ✅ means for each marked column if one meaning does not fit them all. A column is either marked or descriptive: columns that only describe (platforms, what kind of thing it is) carry no marks, and in a marked column every cell carries one, except "n/a" where the question makes no sense for that row (a seat limit for software you host yourself). The price column carries no ✅ 🟡 ❌; a price that is not confirmed, or is a prepaid term and not a monthly price, carries ❓ or a few words saying so. A row whose price is ❓ can never be called dearer or cheaper, and sorts after the priced rows of its group. A stated figure that is above the reader's need (15 jobs for a reader with three) is ✅; a limit is something short of the need. If a column would be mostly ❓, drop it.
-- A product from the old page that has shut down gets a short paragraph at the end of "Our pick", with the date and a link to the maker's own notice; it does not go in the table.
-- "See also" links to other comparisons go in one line just above the `Checked` heading.
-- A cell holds the fact; the fine print holds the qualifications. Keep rows to one line where possible.
+- A product from the old page that has shut down gets a short paragraph in the notes, with the date and a link to the maker's own notice; it does not go in the table.
+- "See also" links to other comparisons go in one line at the end.
+- A cell holds the fact; the notes hold the qualifications. Keep rows to one line where possible.
 - Old pages often carry screenshots of the makers' sites. Drop them: they date fast and are not ours. The old text stays in git history.
 - Link to another comparison with its full address: `https://datahub.io/compare/<folder>`.
 
@@ -119,7 +92,7 @@ A picture at the top right gives the page some life and becomes its link-preview
 - **Where:** [Wikimedia Commons](https://commons.wikimedia.org) first; also museum and library open collections (the Met, Rijksmuseum, Library of Congress, Smithsonian Open Access), NASA, and Unsplash-style sites only where the licence is clearly stated on the image's page.
 - **Licence:** public domain or CC0 first. CC BY or CC BY-SA is allowed with the credit. Nothing "non-commercial", "no derivatives", "all rights reserved" or unclear. Read the licence on the image's own page; do not trust a search result.
 - **File:** save as `assets/hero.jpg` in the folder, about 1280 pixels wide, under 300 KB, landscape. DataHub crops it to 3:2 from the centre, so choose a picture whose subject survives that, or crop it yourself. If it will not fit in 300 KB, lower the quality before the width. A still photo or drawing, not an SVG or an animation.
-- **Credit:** `hero_image_credit` is "Author, licence" (plus the year or place if it helps); `hero_image_credit_url` is the image's own page. `hero_image_alt` says what the picture shows.
+- **Credit:** none for public domain or CC0; keep the picture's own page in `hero_image_source`, which is not shown. A CC BY or CC BY-SA picture must carry `hero_image_credit` ("Author, licence") and `hero_image_credit_url`. `hero_image_alt` says what the picture shows.
 
 Commons keyword search is often busy or empty; listing a category (below) works better. To fetch from Commons, ask its API for a 1280-pixel version and identify yourself as `DataHub (datahub.io)` only:
 

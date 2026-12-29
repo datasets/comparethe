@@ -1,18 +1,16 @@
 ---
-title: "AI website builders: prices and AI limits compared"
+title: "AI website builders compared: Wix, WordPress.com, Lovable and more"
 description: "Our pick for one person's small site: WordPress.com Personal, $9 a month with its AI builder. Wix, Relume, Framer, Lovable, Hostinger and Squarespace compared on price and AI allowance. Checked 26 December 2026."
 date: 2026-12-26
 created: 2024-12-06
 source: https://github.com/datasets/comparethe/tree/main/ai-website-builders
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Black-and-white photograph of a print worker in a dust coat trimming lines of metal type on a small saw bench"
-hero_image_credit: "Willem van de Poll, 1949, Nationaal Archief, CC0"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Een_zetterijmedewerker_van_dagblad_De_Telegraaf_zaagt_de_regels_met_machinezet,_Bestanddeelnr_252-0358.jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Een_zetterijmedewerker_van_dagblad_De_Telegraaf_zaagt_de_regels_met_machinezet,_Bestanddeelnr_252-0358.jpg"
 ---
 
 AI website builders turn a written description into a working website, then let you change it by asking. This page is for one person or a small business that wants a small site on its own domain and does not write code.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 

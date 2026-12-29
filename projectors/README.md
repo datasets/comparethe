@@ -1,18 +1,16 @@
 ---
-title: "4K home projectors under $1,500: prices and specs compared"
+title: "4K projectors under $1,500 compared: JMGO, Epson, Nebula and more"
 description: "For a first living-room projector with Netflix built in: JMGO N1S 4K, $768, for evening viewing; Epson Home Cinema 2350 for a room bright by day. Five compared on makers' own US dollar prices, 26 December 2026."
 date: 2026-12-26
 created: 2025-08-20
 source: https://github.com/datasets/comparethe/tree/main/projectors
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "A desert scene projected on a large screen in a dark room, with a sofa in the corner"
-hero_image_credit: "Derek Jensen (Tysto), 2006, public domain"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Projection-screen-home2.jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Projection-screen-home2.jpg"
 ---
 
 A home projector throws a picture far bigger than a TV's onto a wall or screen. This page is for someone buying their first one for films and TV in a living room, who wants 4K, wants Netflix and other streaming apps built in so no extra box is needed, and has under $1,500 to spend.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 

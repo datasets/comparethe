@@ -1,17 +1,15 @@
 ---
-title: "Social media scheduling tools: prices for one person"
+title: "Social media schedulers compared: Buffer, Metricool, Postiz and more"
 description: "Our pick for one person posting to five networks, full YouTube videos included: Postiz or Mixpost, $29 a month. Cheapest: Zoho Social, $10 billed yearly. Pallyy, Buffer and Metricool compared. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/social-media-posting-tools
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "A woman standing on a wooden crate tacks a large 'Save Wheat' poster to the side of a horse-drawn wagon while a boy and a man look on, around 1918"
-hero_image_credit: "Unknown photographer, U.S. National Archives, public domain (Mobile, Alabama, about 1918)"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Tacking_up_U.S._Food_Administration_posters_at_Mobile,_Alabama.,_ca._1918_-_NARA_-_533644.tif"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Tacking_up_U.S._Food_Administration_posters_at_Mobile,_Alabama.,_ca._1918_-_NARA_-_533644.tif"
 ---
 
 A social media scheduling tool lets you write a post once and send it to several networks on a date you set. This page is for one person posting to five networks: LinkedIn, Facebook, X (Twitter), Instagram and YouTube. Makers count in channels: a channel is one account on one network.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 

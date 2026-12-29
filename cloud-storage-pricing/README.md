@@ -1,17 +1,15 @@
 ---
-title: "Cloud storage pricing: Amazon S3 vs Cloudflare R2 vs Backblaze B2"
+title: "Cloud storage compared: Amazon S3, Cloudflare R2, Backblaze and more"
 description: "Our pick for 1 TB stored and 2 TB downloaded a month: Backblaze B2, about $7. Amazon S3, Cloudflare R2, Wasabi, Google Cloud Storage and three more priced with the sums shown. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/cloud-storage-pricing
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Rows of red shelving in a storeroom, stacked with numbered reels of computer tape"
-hero_image_credit: "Linda Bartlett for the National Cancer Institute, 1980, public domain"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Computer_tapes.jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Computer_tapes.jpg"
 ---
 
 Object storage services keep files and data in "buckets" and bill by the amount stored and, often, by the amount downloaded. This page is for a small team that keeps 1 TB of files and serves 2 TB of downloads to the internet each month, and wants the lowest bill.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 

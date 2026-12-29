@@ -1,17 +1,15 @@
 ---
-title: "AI code editors: prices, models and limits compared"
+title: "AI code editors compared: VS Code, Cursor, Windsurf, Zed and more"
 description: "Our picks for one developer at $10 a month: VS Code with Copilot Pro for the most included use, Zed Pro for each lab's top models. Cursor (now Grok Build), Windsurf (now Devin Desktop) and four more compared. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/ai-code-editors
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Two programmers in 1946 standing at the ENIAC computer, setting switches and cables on its panels"
-hero_image_credit: "Unidentified U.S. Army photographer, 1946, public domain"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg"
 ---
 
 AI code editors are desktop editors with a model built in: it suggests code as you type (completions), and an agent can read the project and change several files at once. This page is for a developer working alone or in a small team who wants one editor and one paid plan, at about $20 a month or less. It compares what the plans cost and include, not how well they work.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 Two names have changed: Cursor's site now says "Cursor is now Grok Build", and Windsurf's leads to Devin Desktop, "the new name for Windsurf".
 

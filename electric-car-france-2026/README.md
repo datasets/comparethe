@@ -5,8 +5,7 @@ date: 2026-08-16
 source: https://github.com/datasets/comparethe/tree/main/electric-car-france-2026
 hero_image: assets/hero.jpg
 hero_image_alt: "A dark grey electric hatchback plugged into a kerbside charging post"
-hero_image_credit: "Bert76, taken in Lier, Belgium, public domain (CC0)"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Leopoldplein_laadpaal_1.jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Leopoldplein_laadpaal_1.jpg"
 ---
 
 *Part of [Buy a Car](buy-a-car.md) — CompareThe's umbrella page for car-buying research.*

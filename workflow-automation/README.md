@@ -1,17 +1,15 @@
 ---
-title: "Zapier alternatives for a small team: prices and limits"
+title: "Workflow automation compared: Zapier, Make, n8n and more"
 description: "Our pick for a team of up to five with no developer: Activepieces, free for five people. Zapier, Make, n8n, Pabbly Connect, Power Automate and IFTTT compared. Prices checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/workflow-automation
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Six women seen from behind, seated on swivel chairs at a long telephone switchboard with numbered positions, plugging cords into the board, in 1927"
-hero_image_credit: "Unknown photographer, 1927, U.S. National Archives, public domain"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Chesapeake_and_Potomac_Telephone_Company._View_of_row_of_operators._View_of_chairs_showing_type_of_chairs_used_by..._-_NARA_-_522875.tif"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Chesapeake_and_Potomac_Telephone_Company._View_of_row_of_operators._View_of_chairs_showing_type_of_chairs_used_by..._-_NARA_-_522875.tif"
 ---
 
 Workflow automation tools (Zapier and its alternatives) watch one app for an event and then do things in others: a form comes in, a row is added to the tracker, the team is told in chat, the client gets an email. This page is for a team of up to five people, with no developer, that wants a handful of such workflows of three or four steps each, running a few hundred times a month.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 

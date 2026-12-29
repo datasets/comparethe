@@ -4,8 +4,7 @@ description: "Looking for good translations of the I Ching into English, and web
 date: 2025-10-19
 hero_image: assets/hero.jpg
 hero_image_alt: "Diagram of the 64 hexagrams of the I Ching, in a circle around a square, with Chinese labels and handwritten notes"
-hero_image_credit: "Sent to Leibniz by Joachim Bouvet, dated 1701, public domain"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg"
 ---
 
 Looking for good translations of the I-Ching into English and/or websites where you can access it and use it.

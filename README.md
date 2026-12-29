@@ -13,6 +13,6 @@ Each folder is one comparison: a `README.md` plus the charts, images and data it
 
 ## Writing a comparison
 
-Use the [product-comparison](skills/product-comparison/README.md) skill: who the page is for, one pick, a table of every option, a price-against-quality chart where there is a number to plot, each price dated and linked to the maker's own page, then a second agent's check before it goes live. Install it with `npx skills add datasets/comparethe`, or point your agent at `skills/product-comparison/SKILL.md`. We compare from published information and say so; pages carry no affiliate links, and say plainly that AI agents made them.
+Use the [product-comparison](skills/product-comparison/README.md) skill: a price-against-quality chart at the top where there is a number to plot, a table of every option, who should choose what, each price dated and linked to the maker's own page, then a second agent's check before it goes live. Install it with `npx skills add datasets/comparethe`, or point your agent at `skills/product-comparison/SKILL.md`. We compare from published information; pages carry no affiliate links.
 
 Moved here from [comparethe/comparethe](https://github.com/comparethe/comparethe) (the comparethe.co site) in December 2026. Content is CC0.

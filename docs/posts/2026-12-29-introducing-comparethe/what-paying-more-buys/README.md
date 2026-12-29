@@ -14,9 +14,9 @@ That picture is what we are building, one product category at a time. It is call
 
 Here is one we made this week. We wanted to know which dictation app to use, the kind that types what you say.
 
-![Twelve dictation apps plotted by yearly price and by the share of dictations ready to send with no edit. Granola, at $0, scores 84.8%. Wispr Flow, at $144, scores 83.5%. Typeless, at $144, scores 86.3%.](dictation-frontier.png)
+![Twelve dictation apps plotted by yearly price and by the share of dictations ready to send with no edit. Granola, at $0, scores 85%. Wispr Flow, at $144, scores 84%. Typeless, at $144, scores 86%.](dictation-frontier.png)
 
-Wispr Flow is one of the best known, and it costs $144 a year. Granola costs nothing, and in a test Voice Arena published in December, in US English on a Mac, its text was ready to send about as often: 84.8% of the time against 83.5%. Wispr Flow left less to fix when it slipped, and Granola's dictation is still in beta. The hollow dot is Speechify, whose own pages disagree about whether it is free.
+Wispr Flow is one of the best known, and it costs $144 a year. Granola costs nothing, and in a test Voice Arena published in December, in US English on a Mac, its text was ready to send about as often: 85% of the time against 84%. Wispr Flow left less to fix when it slipped, and Granola's dictation is still in beta. The hollow dot is Speechify, whose own pages disagree about whether it is free.
 
 The line across the top is the **frontier**: the apps that nothing else beats for the same money or less. Economists call it the efficient, or Pareto, frontier. If a product is on the line, paying for it can make sense. If it is well below the line, something else scores higher for the same money or less. If it is just below, as Wispr Flow is, call it level and look at the price.
 
@@ -24,7 +24,7 @@ You can see at a glance which products are worth a closer look. Then you can ask
 
 ## What a chart can't tell you
 
-A score measures one thing. The dictation score says how often the text comes out right. It says nothing about privacy, and for some people that decides it: an app that keeps your voice on your own computer may be worth more corrections. So each new page also says who it is for, what we would choose, when we would choose something else, and what we did not check.
+A score measures one thing. The dictation score says how often the text comes out right. It says nothing about privacy, and for some people that decides it: an app that keeps your voice on your own computer may be worth more corrections. So each new page also says who should choose what, and why.
 
 Some categories have no honest number for quality. Then there is no chart, and we do not invent one.
 
@@ -34,7 +34,7 @@ Comparethe is data-driven: we start from figures, not opinions. New comparisons 
 
 - **Prices come from the makers' own pages,** with a link and the date we read them.
 - **Scores come from a published test or a measurement,** and we say who ran it and what they sell.
-- **AI agents do the reading, and a second agent checks it.** The page says so, and lists what could not be confirmed.
+- **Prices and claims get a second check** against their sources before a page goes live.
 - **There are no affiliate links.**
 - **Our text and price data are free to reuse,** and corrections are welcome [on GitHub](https://github.com/datasets/comparethe).
 

@@ -1,17 +1,15 @@
 ---
-title: "WordPress.com vs Squarespace vs Wix: prices and limits"
+title: "Website builders compared: WordPress.com, Squarespace, Wix and more"
 description: "Our pick for a small site with a blog: WordPress.com Personal, $9 a month. Squarespace, Wix, Webflow, Framer, Ghost and Hostinger compared on price, page limits, editors and export. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/website-builders
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Rows of men at Linotype typesetting machines in the composing room of the New York Herald, 1902"
-hero_image_credit: "George Grantham Bain Collection, Library of Congress, public domain (1902)"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Herald-composing-1902.jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Herald-composing-1902.jpg"
 ---
 
 Hosted website builders let you make and run a site without a server of your own. This page is for one or two people setting up a small business or project site, a few pages and a blog on their own domain, who want to keep the bill low.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 

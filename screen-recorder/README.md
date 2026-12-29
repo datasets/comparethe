@@ -1,17 +1,15 @@
 ---
-title: "Cap vs Loom vs ScreenPal: screen recorders for a small team"
+title: "Screen recorders compared: Loom, Cap, ScreenPal and more"
 description: "For a team of five sending screen videos by link: Cap Pro or ScreenPal, $12 a user a month each. Cap if you may ever self-host, ScreenPal for phone apps. Loom, Zight, Tella and others compared. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/screen-recorder
+hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "A group of men in hats and suits outside a brick building in 1925, most standing behind hand-cranked film cameras on wooden tripods"
-hero_image_credit: "Canadian Government Motion Picture Bureau, 1925, public domain"
-hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Cameramen_for_the_Canadian_Government_Motion_Picture_Bureau_in_1925.jpg"
+hero_image_source: "https://commons.wikimedia.org/wiki/File:Cameramen_for_the_Canadian_Government_Motion_Picture_Bureau_in_1925.jpg"
 ---
 
 Screen recorders capture your screen, with your face in a corner if you want it, and give you a link to send instead of a meeting. This page is for a team of up to five people who send that kind of video to colleagues and customers, on Mac or Windows.
-
-*How this page was made: AI agents compared these products from the makers' own published pages on 26 December 2026, and a second agent checked the prices and product claims against those pages; what could not be confirmed is listed below. Nobody tested the products. The name in the byline is the account the page is published from; they did not write it.*
 
 ## Our pick
 

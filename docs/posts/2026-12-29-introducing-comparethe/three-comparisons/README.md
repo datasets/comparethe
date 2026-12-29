@@ -14,7 +14,7 @@ Wispr Flow types what you say, does it well, and costs $144 a year. We put it on
 
 ![Twelve dictation apps plotted by yearly price and by the share of dictations ready to send with no edit.](dictation-frontier.png)
 
-Granola's dictation is free and scored 84.8% to Wispr Flow's 83.5%: about level. The scores are from a test Voice Arena published in December, in US English on a Mac.
+Granola's dictation is free and scored 85% to Wispr Flow's 84%: about level. The scores are from a test Voice Arena published in December, in US English on a Mac. The hollow dot is Speechify, whose own pages disagree about whether it is free.
 
 What the score leaves out: when Wispr Flow does slip there is less to fix, and Granola's dictation is still in beta. [See the comparison](https://datahub.io/compare/voice-to-text-apps).
 

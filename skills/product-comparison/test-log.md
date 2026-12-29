@@ -143,3 +143,7 @@ A few hours after the page went live, a search for "dictation benchmark" turned 
 - The writer had read makers' pages only, as told. The skill now has a step for finding the number to plot, before the answer is settled, and searches for "<category> benchmark" (step 5, [frontier.md](references/frontier.md)).
 - The first remake then named Granola the pick while its own table showed Speechify scoring higher, possibly also at $0. Both the checker and the reader caught it. The rule in step 8, that no row may tie or beat the pick unexplained, already covered this; the chart makes a breach easy to see.
 - The checker also found that the test's scores cannot be offered under this repository's CC0 licence, and that the recordings were read aloud from scripts. frontier.md now asks for both.
+
+### Rufus's read of that page, 29 December: the chart was too far down
+
+The page passed its checks and was still wrong for a reader: 1,861 words, a disclaimer and a long "Our pick" before the chart, a switch nobody would notice, 84.8% where a person says 85%, and a title ("Wispr Flow alternatives") that nobody unsure of the category would search. It is now about 700 words: two or three sentences, chart, table, "Which one?", notes. The page shape, the title form, the length, the rounding rule and the "no disclaimers" rule in the skill all come from this. The other pages made with the skill have the new titles and no disclaimers, but keep their old, longer shape until they are next remade.
