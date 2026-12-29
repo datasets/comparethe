@@ -13,7 +13,7 @@
   "resources": [
     {
       "name": "apps",
-      "path": "data/apps.csv",
+      "path": "apps.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",

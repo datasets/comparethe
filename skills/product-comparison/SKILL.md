@@ -46,7 +46,7 @@ Turn a topic ("screen recorders") into a page a stranger can act on and check: w
 - **Say how the page was made,** in the standard line near the top, and never write or imply that we installed, used, tested or timed anything, except results from a recorded trial, labelled as such.
 - **Claim nothing about ourselves that nobody has confirmed** ("independent", "we take no money from makers"). If DataHub, Datopian, Flowershow or anything else its people have a hand in appears on a page, say so beside its name.
 - **Every price has a plan name, a currency, a billing period and the date checked.** US dollars, billed monthly, unless the page says otherwise once above the table.
-- **When asked for data, give the table as `data/<name>.csv`** in the page's folder, one row per product with its source links and date checked, plus a `datapackage.json`. Page and file must agree.
+- **When asked for data, give the table as `data/<name>.csv`** in the page's folder, one row per product with its source links and date checked, plus `data/datapackage.json` (in `data/`, not beside `README.md`: there DataHub shows its title and description in place of the page's). Page and file must agree.
 - **Every fact that decides something links to the maker's page** it came from. No affiliate links or tracking parameters.
 - **❓ means "not confirmed on a maker's page".** Never ✅ on a guess, and never a ❓ where the maker does say somewhere.
 - **Say where a figure is, never what happened to us.** "From its comparison page" is a source. "Refused our request", "shown to us in yen" and "drawn by script" are a log: the reader cannot see any of it. One plain clause under "What we did not check" is enough.
