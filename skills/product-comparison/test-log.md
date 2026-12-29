@@ -147,3 +147,10 @@ A few hours after the page went live, a search for "dictation benchmark" turned 
 ### Rufus's read of that page, 29 December: the chart was too far down
 
 The page passed its checks and was still wrong for a reader: 1,861 words, a disclaimer and a long "Our pick" before the chart, a switch nobody would notice, 84.8% where a person says 85%, and a title ("Wispr Flow alternatives") that nobody unsure of the category would search. It is now about 700 words: two or three sentences, chart, table, "Which one?", notes. The page shape, the title form, the length, the rounding rule and the "no disclaimers" rule in the skill all come from this. The other pages made with the skill have the new titles and no disclaimers, but keep their old, longer shape until they are next remade.
+
+### Rufus's second read, 29 December: which chart, and what goes on it
+
+- **The frontier did not suit dictation apps.** Most prices are $0 or $144, so the line came out flat and looked odd. Ranked bars replaced it, and frontier.md now says when to use which.
+- **One product can be several points.** Charts of AI models show several versions and effort levels from one maker. The step that matters to most people is free to first paid. The skill showed one plan per product; it now shows both where both have a figure. Not yet tried on a page.
+- **Quality is usually a blend.** Price against one narrow spec is often dull. The skill banned scores of our own; it now allows one built from sourced parts, with the recipe and data shown so readers can make their own. Not yet tried on a page.
+- **Name:** people search both "dictation" and "voice to text". The press and most makers say dictation, so it leads the title and the other goes in the first line.
