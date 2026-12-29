@@ -18,7 +18,7 @@ Here is one we made this week. We wanted to know which dictation app to use, the
 
 Wispr Flow is one of the best known, and it costs $144 a year. Granola costs nothing, and in a test Voice Arena published in December, in US English on a Mac, its text was ready to send about as often: 84.8% of the time against 83.5%. Wispr Flow left less to fix when it slipped, and Granola's dictation is still in beta. The hollow dot is Speechify, whose own pages disagree about whether it is free.
 
-The line across the top is the **frontier**: the apps that nothing else beats for the same money or less. Economists call it the efficient, or Pareto, frontier. If a product is on the line, paying for it can make sense. If it is well below the line, something else scores higher for the same money or less. If it is just below, as Wispr Flow is, call it a tie and look at the price.
+The line across the top is the **frontier**: the apps that nothing else beats for the same money or less. Economists call it the efficient, or Pareto, frontier. If a product is on the line, paying for it can make sense. If it is well below the line, something else scores higher for the same money or less. If it is just below, as Wispr Flow is, call it level and look at the price.
 
 You can see at a glance which products are worth a closer look. Then you can ask a better question than "which is best?": is the next step up worth it to me?
 
