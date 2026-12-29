@@ -4,6 +4,7 @@ description: "Typeless for voice to text: the top score on our chart, by a whisk
 date: 2026-12-29
 app: Typeless
 category: voice-to-text
+hero: compact
 website: https://www.typeless.com/
 price_plan: "Pro"
 price_usd_month: 30

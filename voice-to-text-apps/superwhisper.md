@@ -4,6 +4,7 @@ description: "Superwhisper for voice to text: the cheapest paid app here, and it
 date: 2026-12-29
 app: Superwhisper
 category: voice-to-text
+hero: compact
 website: https://superwhisper.com/
 price_plan: "Pro"
 price_usd_month: 8.49

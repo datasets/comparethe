@@ -4,6 +4,7 @@ description: "Willow for voice to text: good for AI prompts and email, weaker on
 date: 2026-12-29
 app: Willow
 category: voice-to-text
+hero: compact
 website: https://willowvoice.com/
 price_plan: "Pro"
 price_usd_month: 15

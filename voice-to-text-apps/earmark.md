@@ -4,6 +4,7 @@ description: "Earmark for voice to text: a meeting assistant for product teams w
 date: 2026-12-29
 app: Earmark
 category: voice-to-text
+hero: compact
 website: https://www.tryearmark.com/
 price_plan: "Pro"
 price_usd_month: 25

@@ -4,6 +4,7 @@ description: "FluidVoice for voice to text: free, open source and private, but e
 date: 2026-12-29
 app: FluidVoice
 category: voice-to-text
+hero: compact
 website: https://fluidvoice.com/
 price_plan: "Free"
 price_usd_month: 0

@@ -4,6 +4,7 @@ description: "Apple Dictation for voice to text: already on your Mac and free, b
 date: 2026-12-29
 app: Apple Dictation
 category: voice-to-text
+hero: compact
 website: https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac
 price_plan: "Included with macOS"
 price_usd_month: 0

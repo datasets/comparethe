@@ -4,6 +4,7 @@ description: "Spokenly for voice to text: the free choice if your voice must sta
 date: 2026-12-29
 app: Spokenly
 category: voice-to-text
+hero: compact
 website: https://spokenly.app/
 price_plan: "Pro"
 price_usd_month: 15

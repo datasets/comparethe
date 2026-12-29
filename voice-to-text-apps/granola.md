@@ -4,6 +4,7 @@ description: "Granola for voice to text: free, unlimited, and level with Wispr F
 date: 2026-12-29
 app: Granola
 category: voice-to-text
+hero: compact
 website: https://www.granola.ai/voice-typing
 price_plan: "Basic"
 price_usd_month: 0
