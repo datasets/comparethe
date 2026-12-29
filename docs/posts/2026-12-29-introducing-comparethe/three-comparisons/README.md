@@ -10,11 +10,11 @@ All three come from [Comparethe](https://datahub.io/compare), our collection of 
 
 ## 1. Dictation: $144 a year, or nothing
 
-Wispr Flow types what you say, does it well, and costs $144 a year. We put it on a chart with 11 other dictation apps, price against how often the text is ready to send.
+Wispr Flow types what you say, does it well, and costs $144 a year. We put it on a chart with 11 other dictation apps, with how often the text is ready to send and what a year costs.
 
-![Twelve dictation apps plotted by yearly price and by the share of dictations ready to send with no edit.](dictation-frontier.png)
+![Bar chart of twelve dictation apps by the share of dictations ready to send with no edit, with the yearly price of each.](dictation-chart.png)
 
-Granola's dictation is free and scored 85% to Wispr Flow's 84%: about level. The scores are from a test Voice Arena published in December, in US English on a Mac. The hollow dot is Speechify, whose own pages disagree about whether it is free.
+Granola's dictation is free and scored 85% to Wispr Flow's 84%: about level. The scores are from a test Voice Arena published in December, in US English on a Mac. The striped bar is Speechify, whose own pages disagree about whether it is free.
 
 What the score leaves out: when Wispr Flow does slip there is less to fix, and Granola's dictation is still in beta. [See the comparison](https://datahub.io/compare/voice-to-text-apps).
 
@@ -28,7 +28,7 @@ Storage is not the reason. Nearly nine-tenths of the Amazon bill is the charge f
 
 We listed 24 versions of new electric cars on sale in France in August 2026, by price and range. Only 8 were on what we call the frontier: no cheaper car on the list went as far. Each of the other 16 was beaten on both by a car already on the list.
 
-That does not make them bad cars. You may want the boot, the badge or the fast charging. But you should know you are paying for those and not for distance. The line has its own blind spot: the cheapest car on it, the Dacia Spring, has a one-star Euro NCAP safety rating. [See the cars](https://datahub.io/compare/electric-car-france-2026).
+That does not make them bad cars. You may want the boot, the badge or the fast charging. But you should know you are paying for those and not for distance. The frontier has its own blind spot: the cheapest car on it, the Dacia Spring, has a one-star Euro NCAP safety rating. [See the cars](https://datahub.io/compare/electric-car-france-2026).
 
 ## Try your own
 

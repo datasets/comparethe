@@ -1,6 +1,6 @@
 # CompareThe
 
-Data-driven product comparisons, published at [datahub.io/compare](https://datahub.io/compare): what paying more buys, with the figures behind each page open to check and reuse. Where quality can be measured, a page plots price against quality and marks the frontier, the options that nothing else beats for the same money or less.
+Data-driven product comparisons, published at [datahub.io/compare](https://datahub.io/compare): what paying more buys, with the figures behind each page open to check and reuse. Where quality can be measured, a page opens on a chart of it beside price. Where paying more buys more, the chart marks the frontier: the options that nothing else beats for the same money or less.
 
 Each folder is one comparison: a `README.md` plus the charts, images and data it uses. DataHub publishes a folder as `datahub.io/compare/<folder>` and updates it when this repo changes.
 
@@ -13,6 +13,6 @@ Each folder is one comparison: a `README.md` plus the charts, images and data it
 
 ## Writing a comparison
 
-Use the [product-comparison](skills/product-comparison/README.md) skill: a price-against-quality chart at the top where there is a number to plot, a table of every option, who should choose what, each price dated and linked to the maker's own page, then a second agent's check before it goes live. Install it with `npx skills add datasets/comparethe`, or point your agent at `skills/product-comparison/SKILL.md`. We compare from published information; pages carry no affiliate links.
+Use the [product-comparison](skills/product-comparison/README.md) skill: a chart of quality and price at the top where there is a number to plot, a table of every option, who should choose what, each price dated and linked to the maker's own page, then a second agent's check before it goes live. Install it with `npx skills add datasets/comparethe`, or point your agent at `skills/product-comparison/SKILL.md`. We compare from published information; pages carry no affiliate links.
 
 Moved here from [comparethe/comparethe](https://github.com/comparethe/comparethe) (the comparethe.co site) in December 2026. Content is CC0.

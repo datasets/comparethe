@@ -11,7 +11,7 @@ metadata:
 
 Turn a topic ("screen recorders") into a page a stranger can act on and check: who it is for, what to choose, why, every option in one table, each price with a date and a link to the maker's page. A list of names, or a feature table with no answer, is not a comparison.
 
-**What makes these pages different is the data and the frontier.** Every figure is dated, linked and published as a file anyone can reuse. Wherever quality can be put as a number, the page shows price against quality and marks the frontier: the options that nothing else beats for the same money or less. A reader should see in ten seconds what paying more buys.
+**What makes these pages different is the data and the frontier.** Every figure is dated, linked and published as a file anyone can reuse. Wherever quality can be put as a number, the page opens on a chart of it beside price: the frontier (the options that nothing else beats for the same money or less) where paying more buys more, ranked bars where it does not. A reader should see in ten seconds what paying more buys.
 
 ## Before you start
 

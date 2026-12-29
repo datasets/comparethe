@@ -6,7 +6,7 @@ status: draft, nothing posted
 
 Copy for Comparethe's launch, written around the dictation comparison. The two blog folders are ready for `dh publish <folder> -p blog`; put them in the blog's queue after an independent read. LinkedIn is posted by a person. X and Instagram go out from DataHub's own accounts under the pack rules in `datasets/factory-posting`.
 
-Picture for all of them: [dictation-frontier.png](dictation-frontier.png).
+Picture for all of them: [dictation-chart.png](dictation-chart.png).
 
 ## X
 
@@ -14,7 +14,7 @@ Post:
 
 > Is Wispr Flow worth $144 a year?
 >
-> We put 12 dictation apps on one chart: price against how often the text is ready to send in Voice Arena's test.
+> We put 12 dictation apps on one chart: how often the text is ready to send in Voice Arena's test, and what a year costs.
 >
 > Wispr Flow: 84%, $144
 > Granola: 85%, $0 (in beta)
@@ -23,13 +23,13 @@ Post:
 
 Reply:
 
-> The line is the frontier: nothing beats those apps for the same money or less. Scores: Voice Arena, 757 recordings, US English, on a Mac. Prices: makers' pages. We didn't run the test. One to watch: Speechify, 86%, free on one of its pages, $139 on another.
+> The top five on the chart score within three points of each other. At least one is free, and the dearest costs $240 a year. Scores: Voice Arena, 757 recordings, US English, on a Mac. Prices: makers' pages. We didn't run the test. One to watch: Speechify, 86%, free on one of its pages, $139 on another.
 
 ## LinkedIn
 
 > Is Wispr Flow, the dictation app, worth $144 a year? A free app scored about level with it.
 >
-> We wanted to know which one we should use. So we put 12 dictation apps on one chart: what a year costs, against how often what you say comes out ready to send.
+> We wanted to know which one we should use. So we put 12 dictation apps on one chart: how often what you say comes out ready to send, and what a year costs.
 >
 > Granola, a meeting-notes app that now does dictation too, costs $0 and scored 85%. Wispr Flow scored 84%. We call that level, at very different prices.
 >
@@ -51,7 +51,7 @@ Picture: the chart. Caption:
 >
 > A free app scored about level with it. Granola: $0, 85% of dictations ready to send. Wispr Flow: $144, 84%.
 >
-> We put 12 dictation apps on one chart. The line is the frontier: nothing beats those apps for the same money or less. Find your app, then look up and to the left: anything there scores higher for less. The hollow dot is Speechify, whose own pages disagree about whether it is free.
+> We put 12 dictation apps on one chart. The longer the bar, the more often the text is ready to send. Orange is free. The striped bar is Speechify, whose own pages disagree about whether it is free.
 >
 > The catches: Granola's dictation is in beta, and Wispr Flow leaves less to fix when it slips.
 >

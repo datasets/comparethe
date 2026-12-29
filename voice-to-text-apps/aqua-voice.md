@@ -1,9 +1,9 @@
 ---
-title: "Aqua Voice: voice to text price, score and free plan"
-description: "Aqua Voice for voice to text: a solid middle choice, and cheap for students. Price, free plan, score, privacy and what to watch out for."
+title: "Aqua Voice dictation: price, score and free plan"
+description: "Aqua Voice, voice to text: a solid middle choice, and cheap for students. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Aqua Voice
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://aquavoice.com/
 price_plan: "Pro"
@@ -49,4 +49,4 @@ Aqua Voice scores a little below the leaders and costs a little less.
 
 [Voice Arena](https://voicearena.com/dictation-bench) played 757 recordings into Aqua Voice on a Mac, in US English. 81% came out ready to send as they were. It gives no breakdown by kind of writing for Aqua Voice. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.

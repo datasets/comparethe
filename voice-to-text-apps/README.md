@@ -1,6 +1,6 @@
 ---
-title: "Voice to text apps compared: Wispr Flow, Granola, Typeless and more"
-description: "Voice to text (dictation) apps on one chart, price against quality: Wispr Flow, Granola, Typeless, Speechify, Superwhisper, Aqua Voice, Willow, Spokenly, Apple Dictation and more. December 2026."
+title: "Dictation apps compared: Wispr Flow, Granola, Typeless and more"
+description: "The best-known dictation (voice to text) apps on one chart, by score and price: Wispr Flow, Granola, Typeless, Speechify, Superwhisper, Aqua Voice, Willow, Spokenly, Apple Dictation and more. December 2026."
 date: 2026-12-29
 created: 2025-12-28
 source: https://github.com/datasets/comparethe/tree/main/voice-to-text-apps
@@ -10,11 +10,11 @@ hero_image_alt: "A man in a suit at a desk in 1908, holding a sheet of paper and
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Congressional_reporters_using_dictaphones_LCCN2003654917.jpg"
 ---
 
-Voice to text apps type what you say, in any app you use. The best-known ones cost about $144 a year. The free Granola now scores about as well.
+Dictation apps, also called voice to text, type what you say in any app you use. The best-known cost about $144 a year. The free Granola now scores about as well.
 
-<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "100%", height: "530px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "100%", height: "560px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-The line is the **frontier**: the best score you can get for the money. Gaps of two or three points are too small to be sure of.
+Paying more buys little here: the top five score within three points of each other, and at least one of them is free. Gaps of two or three points are too small to be sure of.
 
 | App | Price a year | Ready to send | Free plan | Runs on |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ The line is the **frontier**: the best score you can get for the money. Gaps of 
 | <span style={{ whiteSpace: "nowrap" }}>[FluidVoice](fluidvoice.md)</span> | $0 | 49% | Free | Mac; others in beta |
 | <span style={{ whiteSpace: "nowrap" }}>[Apple Dictation](apple-dictation.md)</span> | $0 | 35% | Free | Mac |
 
-❓ Speechify's [Mac page](https://speechify.com/mac/) says free and unlimited; its [pricing page](https://speechify.com/pricing/) says unlimited costs $139. So it is a hollow dot, left off the line.
+❓ Speechify's [Mac page](https://speechify.com/mac/) says free and unlimited; its [pricing page](https://speechify.com/pricing/) says unlimited costs $139. So its bar is striped.
 
 ## Which one?
 

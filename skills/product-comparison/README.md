@@ -20,7 +20,7 @@ Or symlink `skills/product-comparison` into `~/.claude/skills/` and `~/.agents/s
 - [references/facts.md](references/facts.md): how to read a maker's page, and what to do when it is blocked, silent, in another currency or contradicts itself.
 - [references/page.md](references/page.md): the frontmatter, the shape of a page, what breaks a page on DataHub, and how to choose and credit a hero image.
 - [references/check.md](references/check.md): the briefs for the checker, its second pass and the reader, and what to do with their reports.
-- [references/frontier.md](references/frontier.md) and [assets/frontier.html](assets/frontier.html): when to plot price against quality, and the chart to copy.
+- [references/frontier.md](references/frontier.md) with [assets/frontier.html](assets/frontier.html) and [assets/ranked.html](assets/ranked.html): which chart to use, and the two to copy.
 - [references/product-pages.md](references/product-pages.md) and [scripts/homepage-shot.mjs](scripts/homepage-shot.mjs): a page for each product, in one layout, with a screenshot of its homepage.
 - [references/trial.md](references/trial.md): optional, for when a person asks for the products to be tried.
 

@@ -1,9 +1,9 @@
 ---
-title: "Typeless: voice to text price, score and free plan"
-description: "Typeless for voice to text: the top score on our chart, by a whisker, and the best of the group for code and email. Price, free plan, score, privacy and what to watch out for."
+title: "Typeless dictation: price, score and free plan"
+description: "Typeless, voice to text: the top score on our chart, by a whisker, and the best of the group for code and email. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Typeless
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://www.typeless.com/
 price_plan: "Pro"
@@ -62,4 +62,4 @@ Typeless turns speech into tidy text in any app, and has the highest score on ou
 
 Voice Arena gives no breakdown for Granola or Aqua Voice, so they are not in the last column. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.

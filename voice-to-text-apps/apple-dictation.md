@@ -1,9 +1,9 @@
 ---
-title: "Apple Dictation: voice to text price, score and free plan"
-description: "Apple Dictation for voice to text: already on your Mac and free, but expect to correct it. Price, free plan, score, privacy and what to watch out for."
+title: "Apple Dictation: price, score and free plan"
+description: "Apple Dictation, voice to text: already on your Mac and free, but expect to correct it. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Apple Dictation
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac
 price_plan: "Included with macOS"
@@ -60,4 +60,4 @@ Apple Dictation is built into every Mac. It is free and already there, but it ca
 
 Voice Arena gives no breakdown for Granola or Aqua Voice, so they are not in the last column. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.

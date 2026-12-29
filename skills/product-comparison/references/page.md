@@ -7,7 +7,7 @@ One folder per comparison in `datasets/comparethe`, with a `README.md`. DataHub 
 ```yaml
 ---
 title: "Widget polishers compared: Tool A, Tool B, Tool C and more"
-description: "Widget polishers on one chart, price against quality: Tool A, Tool B, Tool C, Tool D, Tool E and more. December 2026."
+description: "Widget polishers on one chart, by score and price: Tool A, Tool B, Tool C, Tool D, Tool E and more. December 2026."
 date: 2026-12-26
 created: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/widget-polishers
@@ -28,7 +28,7 @@ hero_image_source: "https://commons.wikimedia.org/wiki/File:…"
 ```markdown
 What these tools do, what the best-known ones cost, and the one thing worth knowing. Two or three short sentences.
 
-<Iframe … the price-against-quality chart …>   (no number to plot: go straight to the table)
+<Iframe … the chart of quality and price …>   (no number to plot: go straight to the table)
 
 One line on how to read it, and which gaps are too small to matter.
 

@@ -2,7 +2,7 @@
 
 ## What Comparethe is for
 
-Data-driven product comparison. Say so wherever we introduce it, and show the data behind each page. Its signature is the **frontier**: price against quality, with the options that nothing else beats for the same money or less marked on a line. Wherever quality can be put as a sourced number, the page opens on that chart, near the top, with the table straight under it. How: [`skills/product-comparison/references/frontier.md`](./skills/product-comparison/references/frontier.md).
+Data-driven product comparison. Say so wherever we introduce it, and show the data behind each page. Every page opens on a chart wherever quality can be put as a sourced number. Its signature chart is the **frontier**: price against quality, with the options that nothing else beats for the same money or less marked on a line. Use it where paying more really buys more; where prices bunch together or the line comes out flat, use ranked bars with the price beside each. Either way the table goes straight under it. How: [`skills/product-comparison/references/frontier.md`](./skills/product-comparison/references/frontier.md).
 
 ## Writing or refreshing a comparison
 

@@ -1,9 +1,9 @@
 ---
-title: "Spokenly: voice to text price, score and free plan"
-description: "Spokenly for voice to text: the free choice if your voice must stay on your own computer. Price, free plan, score, privacy and what to watch out for."
+title: "Spokenly dictation: price, score and free plan"
+description: "Spokenly, voice to text: the free choice if your voice must stay on your own computer. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Spokenly
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://spokenly.app/
 price_plan: "Pro"
@@ -61,4 +61,4 @@ Spokenly is free without limit if you run the speech model on your own computer.
 
 Voice Arena gives no breakdown for Granola or Aqua Voice, so they are not in the last column. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.

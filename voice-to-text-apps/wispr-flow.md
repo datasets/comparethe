@@ -1,9 +1,9 @@
 ---
-title: "Wispr Flow: voice to text price, score and free plan"
-description: "Wispr Flow for voice to text: the best-known dictation app, and a good one. Now matched by a free rival. Price, free plan, score, privacy and what to watch out for."
+title: "Wispr Flow dictation: price, score and free plan"
+description: "Wispr Flow, voice to text: the best-known dictation app, and a good one. Now matched by a free rival. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Wispr Flow
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://wisprflow.ai/
 price_plan: "Pro"
@@ -62,4 +62,4 @@ Wispr Flow is one of the best-known dictation apps. It is good, and it leaves li
 
 Voice Arena gives no breakdown for Granola or Aqua Voice, so they are not in the last column. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.

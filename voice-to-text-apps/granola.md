@@ -1,9 +1,9 @@
 ---
-title: "Granola: voice to text price, score and free plan"
-description: "Granola for voice to text: free, unlimited, and level with Wispr Flow. The place to start. Price, free plan, score, privacy and what to watch out for."
+title: "Granola dictation: price, score and free plan"
+description: "Granola, voice to text: free, unlimited, and level with Wispr Flow. The place to start. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Granola
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://www.granola.ai/voice-typing
 price_plan: "Basic"
@@ -51,4 +51,4 @@ Granola is a meeting-notes app that now lets you dictate into any app. That part
 
 [Voice Arena](https://voicearena.com/dictation-bench) played 757 recordings into Granola on a Mac, in US English. 85% came out ready to send as they were. It gives no breakdown by kind of writing for Granola. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.

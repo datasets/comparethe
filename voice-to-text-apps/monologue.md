@@ -1,9 +1,9 @@
 ---
-title: "Monologue: voice to text price, score and free plan"
-description: "Monologue for voice to text: dictation and notes for Apple users, but the score is low for the price. Price, free plan, score, privacy and what to watch out for."
+title: "Monologue dictation: price, score and free plan"
+description: "Monologue, voice to text: dictation and notes for Apple users, but the score is low for the price. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Monologue
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://www.monologue.to/
 price_plan: "Pro"
@@ -62,4 +62,4 @@ Monologue is a dictation and notes app for Apple users. It costs as much as Wisp
 
 Voice Arena gives no breakdown for Granola or Aqua Voice, so they are not in the last column. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.

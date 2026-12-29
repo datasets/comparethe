@@ -10,7 +10,7 @@ description: Data-driven product comparisons. See what paying more buys, with ev
 
 Welcome 👋 to **CompareThe＿ 🔍**
 
-We provide **data-driven** product comparisons in a simple, non-spammy way. Where quality can be measured, we plot it against price and mark the **efficient frontier**: the options that nothing else beats for the same money or less. The figures behind each page are open. We do this by collaborating to collect info from the web and organizing it in an open, accessible way. 
+We provide **data-driven** product comparisons in a simple, non-spammy way. Where quality can be measured, we chart it beside price, and where paying more buys more we mark the **efficient frontier**: the options that nothing else beats for the same money or less. The figures behind each page are open. We do this by collaborating to collect info from the web and organizing it in an open, accessible way. 
 
 ## Get started
 

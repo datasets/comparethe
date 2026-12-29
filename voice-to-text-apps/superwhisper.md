@@ -1,9 +1,9 @@
 ---
-title: "Superwhisper: voice to text price, score and free plan"
-description: "Superwhisper for voice to text: the cheapest paid app here, and it can work offline. Price, free plan, score, privacy and what to watch out for."
+title: "Superwhisper dictation: price, score and free plan"
+description: "Superwhisper, voice to text: the cheapest paid app here, and it can work offline. Price, free plan, score, privacy and what to watch out for."
 date: 2026-12-29
 app: Superwhisper
-category: voice-to-text
+category: dictation-apps
 hero: compact
 website: https://superwhisper.com/
 price_plan: "Pro"
@@ -62,4 +62,4 @@ Superwhisper is the cheapest paid app on our chart, and it can also run on your 
 
 Voice Arena gives no breakdown for Granola or Aqua Voice, so they are not in the last column. Gaps of two or three points are too small to be sure of.
 
-Compare it with the others: [voice to text apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
+Compare it with the others: [dictation apps compared](https://datahub.io/compare/voice-to-text-apps). Prices are for one person, before tax, read on 29 December 2026.
