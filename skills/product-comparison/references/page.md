@@ -11,7 +11,6 @@ description: "Widget polishers on one chart, by score and price: Tool A, Tool B,
 date: 2026-12-26
 created: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/widget-polishers
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "What the picture shows, for someone who cannot see it"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:…"

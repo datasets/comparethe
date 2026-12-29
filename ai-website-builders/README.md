@@ -4,7 +4,6 @@ description: "Our pick for one person's small site: WordPress.com Personal, $9 a
 date: 2026-12-26
 created: 2024-12-06
 source: https://github.com/datasets/comparethe/tree/main/ai-website-builders
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Black-and-white photograph of a print worker in a dust coat trimming lines of metal type on a small saw bench"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Een_zetterijmedewerker_van_dagblad_De_Telegraaf_zaagt_de_regels_met_machinezet,_Bestanddeelnr_252-0358.jpg"

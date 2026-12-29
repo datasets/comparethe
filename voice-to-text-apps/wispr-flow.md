@@ -4,7 +4,6 @@ description: "Wispr Flow, voice to text: the best-known dictation app, and a goo
 date: 2026-12-29
 app: Wispr Flow
 category: dictation-apps
-hero: compact
 website: https://wisprflow.ai/
 price_plan: "Pro"
 price_usd_month: 15

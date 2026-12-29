@@ -3,7 +3,6 @@ title: "Social media schedulers compared: Buffer, Metricool, Postiz and more"
 description: "Our pick for one person posting to five networks, full YouTube videos included: Postiz or Mixpost, $29 a month. Cheapest: Zoho Social, $10 billed yearly. Pallyy, Buffer and Metricool compared. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/social-media-posting-tools
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "A woman standing on a wooden crate tacks a large 'Save Wheat' poster to the side of a horse-drawn wagon while a boy and a man look on, around 1918"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Tacking_up_U.S._Food_Administration_posters_at_Mobile,_Alabama.,_ca._1918_-_NARA_-_533644.tif"

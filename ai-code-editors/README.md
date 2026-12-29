@@ -3,7 +3,6 @@ title: "AI code editors compared: VS Code, Cursor, Windsurf, Zed and more"
 description: "Our picks for one developer at $10 a month: VS Code with Copilot Pro for the most included use, Zed Pro for each lab's top models. Cursor (now Grok Build), Windsurf (now Devin Desktop) and four more compared. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/ai-code-editors
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Two programmers in 1946 standing at the ENIAC computer, setting switches and cables on its panels"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg"

@@ -4,7 +4,6 @@ description: "Speechify, voice to text: leaves the least to fix of any app here,
 date: 2026-12-29
 app: Speechify
 category: dictation-apps
-hero: compact
 website: https://speechify.com/voice-typing-dictation/
 price_plan: "Not confirmed"
 price_usd_month: 

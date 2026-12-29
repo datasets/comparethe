@@ -11,7 +11,6 @@ description: "Tool A for polishing widgets: one line on who it suits. Price, fre
 date: 2026-12-29
 app: Tool A
 category: widget-polishers
-hero: compact
 website: https://tool-a.example/
 price_plan: "Pro"           # the plan the prices and score are for
 price_usd_month: 15        # empty if not confirmed

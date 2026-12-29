@@ -4,7 +4,6 @@ description: "The best-known dictation (voice to text) apps on one chart, by sco
 date: 2026-12-29
 created: 2025-12-28
 source: https://github.com/datasets/comparethe/tree/main/voice-to-text-apps
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "A man in a suit at a desk in 1908, holding a sheet of paper and speaking into the tube of a dictating machine"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Congressional_reporters_using_dictaphones_LCCN2003654917.jpg"

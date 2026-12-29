@@ -4,7 +4,6 @@ description: "For a first living-room projector with Netflix built in: JMGO N1S 
 date: 2026-12-26
 created: 2025-08-20
 source: https://github.com/datasets/comparethe/tree/main/projectors
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "A desert scene projected on a large screen in a dark room, with a sofa in the corner"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Projection-screen-home2.jpg"

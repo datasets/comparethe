@@ -4,7 +4,6 @@ description: "Our pick for up to four habits, free and with no account: HabitKit
 date: 2026-12-26
 created: 2024-12-07
 source: https://github.com/datasets/comparethe/tree/main/habit-tracking-apps
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Blue ballpoint tally marks in groups of five on squared paper, one row for each of the days numbered 16, 17 and 18"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Tally_marks_counting_visitors.jpg"

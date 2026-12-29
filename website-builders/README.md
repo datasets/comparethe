@@ -3,7 +3,6 @@ title: "Website builders compared: WordPress.com, Squarespace, Wix and more"
 description: "Our pick for a small site with a blog: WordPress.com Personal, $9 a month. Squarespace, Wix, Webflow, Framer, Ghost and Hostinger compared on price, page limits, editors and export. Checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/website-builders
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Rows of men at Linotype typesetting machines in the composing room of the New York Herald, 1902"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Herald-composing-1902.jpg"

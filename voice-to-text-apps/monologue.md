@@ -4,7 +4,6 @@ description: "Monologue, voice to text: dictation and notes for Apple users, but
 date: 2026-12-29
 app: Monologue
 category: dictation-apps
-hero: compact
 website: https://www.monologue.to/
 price_plan: "Pro"
 price_usd_month: 15

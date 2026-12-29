@@ -4,7 +4,6 @@ description: "Aqua Voice, voice to text: a solid middle choice, and cheap for st
 date: 2026-12-29
 app: Aqua Voice
 category: dictation-apps
-hero: compact
 website: https://aquavoice.com/
 price_plan: "Pro"
 price_usd_month: 12

@@ -3,7 +3,6 @@ title: "Workflow automation compared: Zapier, Make, n8n and more"
 description: "Our pick for a team of up to five with no developer: Activepieces, free for five people. Zapier, Make, n8n, Pabbly Connect, Power Automate and IFTTT compared. Prices checked 26 December 2026."
 date: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/workflow-automation
-hero: compact
 hero_image: assets/hero.jpg
 hero_image_alt: "Six women seen from behind, seated on swivel chairs at a long telephone switchboard with numbered positions, plugging cords into the board, in 1927"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Chesapeake_and_Potomac_Telephone_Company._View_of_row_of_operators._View_of_chairs_showing_type_of_chairs_used_by..._-_NARA_-_522875.tif"
