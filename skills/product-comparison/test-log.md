@@ -127,3 +127,11 @@ A fresh writer, given only the skill, made a page from nothing: Bitwarden, free 
 A second fresh writer, with the rules added after the first test, answered "Notion vs Obsidian vs Evernote" with a choice of two: OneNote free, or Obsidian with Sync at $5 a month. It found two of the title's prices in the pricing pages' embedded data, as the new rule asks. Its notes on what the skill still leaves to guesswork: when added tie-break criteria count as drawn around the pick; which criterion is "key" when a choice of two is tipped by different things; what to do when a product outside the title's famous names is half the answer; whether a file a help page loads counts as the maker's page; and how far over 1,500 words is allowed. None of these has a rule yet.
 
 Not yet tested: a refresh that finds a changed price (the projectors page, once the offers on it end).
+
+## 29 December 2026: dictation apps remade, and an outline step added
+
+[Voice to text](../../voice-to-text-apps/README.md) was remade three days after its first remake: it had left out Spokenly and FluidVoice, two free apps that match or beat its pick, and it said Wispr Flow deletes audio unless cloud storage is turned on, when the maker's help page says that switch is on by default. The candidate list in step 3 had missed names a user of the category knew at once.
+
+Asked for a comparison with a small test, the writer went straight to test clips, scripts and model downloads before anyone had seen an outline, and was stopped. The skill now has an outline step (public pages only, nothing downloaded) and an optional [trial](references/trial.md) that waits until the page has passed its checks. A fresh agent given the new step and a request to "see how the top few actually perform" wrote an outline, parked the trial and installed nothing; its questions about length, the number of rows and what "up" meant were answered in the text. The trial guide itself has not yet been used on a page.
+
+First check of the page: about 90 claims, 2 wrong, 7 that said less than the maker. The closest rival had been marked down for a limit while the pick's own limits went unnamed, the same fault as on the social scheduling page.

@@ -1,6 +1,6 @@
 # Trying the products
 
-Optional, and only when a person asks for it. The page from public facts comes first and is useful without this.
+Optional, and only when a person asks for it. The page from public facts comes first, checked and read, whether or not it is published yet; it is useful without this.
 
 1. **Try only what makers' pages cannot answer** (accuracy, speed, ease), on the two or three products the answer turns on, plus whatever the reader already has as the baseline.
 2. **Write the inputs and the expected result before running anything.** Every product gets the same ones, in the same setting. Five to ten is enough to show a large difference; say on the page that it cannot show a small one.
