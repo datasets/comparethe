@@ -23,8 +23,8 @@ Aqua Voice scores a little below the leaders and costs a little less.
 
 | | Aqua Voice |
 |---|---|
-| **Price a year** | $120 |
-| **Price by the month** | $12 |
+| **Price a month, paid yearly** | $10 |
+| **Price a month, paid monthly** | $12 |
 | **Free plan** | 2,000 words in all |
 | **Ready to send, no edits** | 81% |
 | **Runs on** | Mac, Windows, iPhone, Android |
@@ -35,7 +35,7 @@ Aqua Voice scores a little below the leaders and costs a little less.
 
 ## Good for
 
-- Students get 70% off, which makes a year about $36.
+- Students get 70% off, which makes it about $3 a month, paid yearly.
 - Meeting notes are included: three meetings a month on Pro.
 
 ## Watch out for

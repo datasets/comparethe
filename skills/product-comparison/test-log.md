@@ -154,3 +154,10 @@ The page passed its checks and was still wrong for a reader: 1,861 words, a disc
 - **One product can be several points.** Charts of AI models show several versions and effort levels from one maker. The step that matters to most people is free to first paid. The skill showed one plan per product; it now shows both where both have a figure. Not yet tried on a page.
 - **Quality is usually a blend.** Price against one narrow spec is often dull. The skill banned scores of our own; an overall score built from sourced parts is now the normal thing to chart, with its parts and weights shown. Readers changing the weights is a bonus. Not yet tried on a page.
 - **Name:** people search both "dictation" and "voice to text". The press and most makers say dictation, so it leads the title and the other goes in the first line.
+
+### Rufus's third read, 30 December: keep both charts
+
+- **The frontier came back, with the bars kept below it.** Dropping it for bars was the wrong lesson from "the lines look wild". The fault was the drawing: a heavy stepped line and yearly prices. A thin straight line, prices by the month ($7, $10, $12 and $20 in place of $85 to $240) and a wider frame fixed it.
+- **Prices by the month,** even when paid yearly.
+- **Charts can be wider than the text.** The page has about 300 pixels free on the right on a computer; a width set in the page is enough, with no change to DataHub.
+- **Sorting** works in the bars, because they are a small web page of their own. A Markdown table cannot sort.

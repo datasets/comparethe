@@ -17,14 +17,14 @@ open_source: false
 screenshot: assets/screens/wispr-flow.jpg
 ---
 
-Wispr Flow is one of the best-known dictation apps. It is good, and it leaves little to fix, but it now costs $144 a year for about the score Granola gives you free.
+Wispr Flow is one of the best-known dictation apps. It is good, and it leaves little to fix, but it now costs $12 a month, paid yearly, for about the score Granola gives you free.
 
 ![Wispr Flow's website, December 2026](assets/screens/wispr-flow.jpg)
 
 | | Wispr Flow |
 |---|---|
-| **Price a year** | $144 |
-| **Price by the month** | $15 |
+| **Price a month, paid yearly** | $12 |
+| **Price a month, paid monthly** | $15 |
 | **Free plan** | About 2,000 words a week on a computer, then slower |
 | **Ready to send, no edits** | 84% |
 | **Runs on** | Mac, Windows, Linux, iPhone, iPad, Android |

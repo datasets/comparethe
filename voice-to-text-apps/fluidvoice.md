@@ -23,8 +23,8 @@ FluidVoice is free and open source, and keeps your speech on your own computer u
 
 | | FluidVoice |
 |---|---|
-| **Price a year** | $0 |
-| **Price by the month** | $0 |
+| **Price a month, paid yearly** | $0 |
+| **Price a month, paid monthly** | $0 |
 | **Free plan** | Free |
 | **Ready to send, no edits** | 49% |
 | **Runs on** | Mac; Windows, Linux, iPhone and Android in beta |

@@ -23,8 +23,8 @@ Spokenly is free without limit if you run the speech model on your own computer.
 
 | | Spokenly |
 |---|---|
-| **Price a year** | $0, or $144 for Pro |
-| **Price by the month** | $0, or $15 for Pro |
+| **Price a month, paid yearly** | $0, or $12 for Pro |
+| **Price a month, paid monthly** | $0, or $15 for Pro |
 | **Free plan** | Unlimited with models on your device |
 | **Ready to send, no edits** | 74% (Pro's cloud model) |
 | **Runs on** | Mac, Windows, Linux, iPhone, Android |

@@ -9,34 +9,36 @@ hero_image_alt: "A man in a suit at a desk in 1908, holding a sheet of paper and
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Congressional_reporters_using_dictaphones_LCCN2003654917.jpg"
 ---
 
-Dictation apps, also called voice to text, type what you say in any app you use. The best-known cost about $144 a year. The free Granola now scores about as well.
+Dictation apps, also called voice to text, type what you say in any app you use. The best-known cost about $12 a month if you pay for a year. The free Granola now scores about as well.
 
-<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "100%", height: "510px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying more buys little here: the top five score within three points of each other, and at least one of them is free. Gaps of two or three points are too small to be sure of.
+Paying more buys little here. The line joins the apps that nothing cheaper beats, and it is almost flat: Granola, free, scores 85%, and Typeless, at $12 a month, 86%. Gaps of two or three points are too small to be sure of.
 
-| App | Price a year | Ready to send | Free plan | Runs on |
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "540px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+
+| App | Price a month, paid yearly | Ready to send | Free plan | Runs on |
 |---|---|---|---|---|
-| <span style={{ whiteSpace: "nowrap" }}>[Typeless](typeless.md)</span> | $144 | 86% | Weekly word limit | Mac, Windows, Linux, phones |
-| <span style={{ whiteSpace: "nowrap" }}>[Earmark](earmark.md)</span> | $240 | 86% | 14-day trial | Mac, Windows |
-| <span style={{ whiteSpace: "nowrap" }}>[Speechify](speechify.md)</span> | $0 or $139 ❓ | 86% | Yes, limit unclear | Mac, Windows |
+| <span style={{ whiteSpace: "nowrap" }}>[Typeless](typeless.md)</span> | $12 | 86% | Weekly word limit | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Earmark](earmark.md)</span> | $20 | 86% | 14-day trial | Mac, Windows |
+| <span style={{ whiteSpace: "nowrap" }}>[Speechify](speechify.md)</span> | $0 or $12 ❓ | 86% | Yes, limit unclear | Mac, Windows |
 | **<span style={{ whiteSpace: "nowrap" }}>[Granola](granola.md)</span>** | **$0** | **85%** | **Unlimited** | Mac, Windows, phones |
-| <span style={{ whiteSpace: "nowrap" }}>[Wispr Flow](wispr-flow.md)</span> | $144 | 84% | About 2,000 words a week | Mac, Windows, Linux, phones |
-| <span style={{ whiteSpace: "nowrap" }}>[Superwhisper](superwhisper.md)</span> | $85 | 81% | Unlimited on your device | Mac, Windows, Linux, phones |
-| <span style={{ whiteSpace: "nowrap" }}>[Aqua Voice](aqua-voice.md)</span> | $120 | 81% | 2,000 words in all | Mac, Windows, phones |
-| <span style={{ whiteSpace: "nowrap" }}>[Willow](willow.md)</span> | $144 | 77% | 2,000 words a week, then a weaker model | Mac, Windows, phones |
-| <span style={{ whiteSpace: "nowrap" }}>[Spokenly](spokenly.md) Pro</span> | $144 | 74% | Unlimited on your device | Mac, Windows, Linux, phones |
-| <span style={{ whiteSpace: "nowrap" }}>[Monologue](monologue.md)</span> | $144 | 65% | 1,000 words in all | Mac, iPhone, iPad |
+| <span style={{ whiteSpace: "nowrap" }}>[Wispr Flow](wispr-flow.md)</span> | $12 | 84% | About 2,000 words a week | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Superwhisper](superwhisper.md)</span> | $7 | 81% | Unlimited on your device | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Aqua Voice](aqua-voice.md)</span> | $10 | 81% | 2,000 words in all | Mac, Windows, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Willow](willow.md)</span> | $12 | 77% | 2,000 words a week, then a weaker model | Mac, Windows, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Spokenly](spokenly.md) Pro</span> | $12 | 74% | Unlimited on your device | Mac, Windows, Linux, phones |
+| <span style={{ whiteSpace: "nowrap" }}>[Monologue](monologue.md)</span> | $12 | 65% | 1,000 words in all | Mac, iPhone, iPad |
 | <span style={{ whiteSpace: "nowrap" }}>[FluidVoice](fluidvoice.md)</span> | $0 | 49% | Free | Mac; others in beta |
 | <span style={{ whiteSpace: "nowrap" }}>[Apple Dictation](apple-dictation.md)</span> | $0 | 35% | Free | Mac |
 
-❓ Speechify's [Mac page](https://speechify.com/mac/) says free and unlimited; its [pricing page](https://speechify.com/pricing/) says unlimited costs $139. So its bar is striped.
+❓ Speechify's [Mac page](https://speechify.com/mac/) says free and unlimited; its [pricing page](https://speechify.com/pricing/) says unlimited costs $139 a year, about $12 a month. So it is hollow on the first chart and striped on the second.
 
 ## Which one?
 
-- **To pay nothing:** Granola. It is a meeting-notes app, but its voice typing works in any app. It is still in beta, and it [trains on anonymized data](https://www.granola.ai/security) unless you opt out (Wispr Flow on a computer also [uses your dictation](https://docs.wisprflow.ai/articles/9609615338-private-cloud-sync-and-data-sharing-preferences-in-wispr-flow) unless you switch that off). On a Mac, try Speechify too.
+- **To pay nothing:** Granola. It is a meeting-notes app, but its voice typing works in any app, free on every plan with no word limit. What Granola [charges for](https://www.granola.ai/pricing) is the meeting side: the free plan keeps 30 days of meeting history, and the paid one, from $14 a month, keeps it all. Voice typing is still in beta, so that could change, and it [trains on anonymized data](https://www.granola.ai/security) unless you opt out (Wispr Flow on a computer also [uses your dictation](https://docs.wisprflow.ai/articles/9609615338-private-cloud-sync-and-data-sharing-preferences-in-wispr-flow) unless you switch that off). On a Mac, try Speechify too.
 - **If you already pay for Wispr Flow:** try Granola for a week before you renew. Wispr Flow does have an edge: when it slips, there is less to fix.
-- **To keep your voice on your own computer:** Spokenly's free plan, once you switch it to a [local model](https://spokenly.app/docs/models) (it starts on a cloud one), or FluidVoice. Expect more mistakes: the two apps tested this way came last.
+- **To keep your voice on your own computer:** Spokenly's free plan, once you switch it to a [local model](https://spokenly.app/docs/models) (it starts on a cloud one), or FluidVoice. Expect more mistakes: FluidVoice and Apple Dictation, both tested on the Mac itself, came last. Spokenly's free set-up was not tested.
 - **For the top score on this chart:** Typeless, though its lead over Granola is tiny.
 
 ## About the scores
@@ -46,9 +48,9 @@ Paying more buys little here: the top five score within three points of each oth
 - **Paid or free?** Some apps give free users a weaker model, and Voice Arena used paid plans for those. It does not say which plan it used for Granola.
 - **Long dictations are harder.** Wispr Flow drops to 67% on them. Granola has no figure.
 - **Spokenly** was tested with a cloud model that comes with Pro, not with the free local ones. **FluidVoice** was tested without its optional clean-up. **Superwhisper's** score is for its cloud model, and **Willow's** for an early-access one.
-- **Not on the chart:** [Blurt](https://www.assemblyai.com/blurt) scored 78%; it is free, but you pay about $0.62 per hour of audio. Function Voice came top with 88% but, Voice Arena says, has no Mac app. [Handy](https://handy.computer/) (free, open source) and VoiceInk ($25 once) were not tested.
+- **Not on the chart:** [Blurt](https://www.assemblyai.com/blurt) scored 78%; it is free, but you pay about $0.62 per hour of audio. A FluidVoice early-access cloud model scored 83%; we found no price. Function Voice came top with 88% but, Voice Arena says, has no Mac app. [Handy](https://handy.computer/) (free, open source) and VoiceInk ($25 once) were not tested.
 
-Prices are for one person on the yearly plan, before tax, from the makers' own pages on 29 December 2026. Paying monthly costs more: $15 a month for Wispr Flow, $30 for Typeless. Download the [scores and prices](https://github.com/datasets/comparethe/blob/main/voice-to-text-apps/data/benchmark.csv) or [more on each app](https://github.com/datasets/comparethe/blob/main/voice-to-text-apps/data/apps.csv).
+Prices are for one person, before tax, from the makers' own pages on 29 December 2026: the yearly plan divided by 12, rounded to the dollar. You pay the year at once ($144 for Wispr Flow). Paying monthly costs more: $15 a month for Wispr Flow, $30 for Typeless. Download the [scores and prices](https://github.com/datasets/comparethe/blob/main/voice-to-text-apps/data/benchmark.csv) or [more on each app](https://github.com/datasets/comparethe/blob/main/voice-to-text-apps/data/apps.csv).
 
 ## The apps, one by one
 
@@ -90,7 +92,7 @@ Granola is a meeting-notes app that now lets you dictate into any app. That part
 
 [![Wispr Flow's website, December 2026](assets/screens/wispr-flow.jpg)](wispr-flow.md)
 
-Wispr Flow is one of the best-known dictation apps. It is good, and it leaves little to fix, but it now costs $144 a year for about the score Granola gives you free. **Watch out:** On a computer it always works in the cloud.
+Wispr Flow is one of the best-known dictation apps. It is good, and it leaves little to fix, but it now costs $12 a month, paid yearly, for about the score Granola gives you free. **Watch out:** On a computer it always works in the cloud.
 
 [More on Wispr Flow: prices, privacy and scores by kind of writing](wispr-flow.md)
 

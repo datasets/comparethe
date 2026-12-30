@@ -23,8 +23,8 @@ Typeless turns speech into tidy text in any app, and has the highest score on ou
 
 | | Typeless |
 |---|---|
-| **Price a year** | $144 |
-| **Price by the month** | $30 |
+| **Price a month, paid yearly** | $12 |
+| **Price a month, paid monthly** | $30 |
 | **Free plan** | A weekly word limit |
 | **Ready to send, no edits** | 86% |
 | **Runs on** | Mac, Windows, Linux, iPhone, Android |

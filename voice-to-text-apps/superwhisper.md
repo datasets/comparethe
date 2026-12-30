@@ -23,8 +23,8 @@ Superwhisper is the cheapest paid app on our chart, and it can also run on your 
 
 | | Superwhisper |
 |---|---|
-| **Price a year** | $0, or $85 for Pro |
-| **Price by the month** | $0, or $8.49 for Pro |
+| **Price a month, paid yearly** | $0, or $7 for Pro |
+| **Price a month, paid monthly** | $0, or $8.49 for Pro |
 | **Free plan** | Unlimited with models on your device |
 | **Ready to send, no edits** | 81% (Pro's cloud model) |
 | **Runs on** | Mac, Windows, Linux, iPhone, Android |
@@ -35,7 +35,7 @@ Superwhisper is the cheapest paid app on our chart, and it can also run on your 
 
 ## Good for
 
-- $85 a year, or $250 once for life.
+- $7 a month paid yearly ($85 at once), or $250 once for life.
 - The free plan has no word limit if you use a model on your device.
 - Over 100 languages.
 

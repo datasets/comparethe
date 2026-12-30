@@ -23,8 +23,8 @@ Speechify is best known for reading text aloud. Its voice typing scores level wi
 
 | | Speechify |
 |---|---|
-| **Price a year** | $0 or $139 ❓ |
-| **Price by the month** | See the site |
+| **Price a month, paid yearly** | $0 or $12 ❓ |
+| **Price a month, paid monthly** | See the site |
 | **Free plan** | Yes, but its pages disagree on the limit |
 | **Ready to send, no edits** | 86% |
 | **Runs on** | Mac, Windows |

@@ -138,6 +138,11 @@
             "description": "One person, no word limit, yearly plan, before tax; empty where there is no yearly price, none was found, or the maker's pages disagree"
           },
           {
+            "name": "price_usd_month_paid_yearly",
+            "type": "number",
+            "description": "price_usd_year divided by 12"
+          },
+          {
             "name": "price_plan",
             "type": "string"
           },

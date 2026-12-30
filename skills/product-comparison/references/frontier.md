@@ -1,4 +1,4 @@
-# The chart: a frontier or ranked bars
+# The charts: a frontier and ranked bars
 
 The chart Comparethe is known for. Each option is a point, price across, quality up. An option is **on the frontier** when nothing cheaper, or at the same price, scores higher. Everything below the line is beaten on both.
 
@@ -33,16 +33,15 @@ Worked example, invented figures, with weights of 60 for accuracy, 25 for ease o
 
 A product missing a part is left off the chart and named below it, not guessed. A bonus, not needed: the open data lets readers put in their own weights. Do not build controls for that on the page.
 
-## Which of the two charts
+## Both charts, frontier first
 
-Sketch the frontier first, then ask whether its shape says something.
+The page opens with the frontier and, one sentence later, the ranked bars. They answer different questions: the frontier shows what paying more buys, the bars rank every product by name and can be sorted.
 
-| What the figures look like | Chart |
-|---|---|
-| Prices spread out, and the line climbs in three or more steps, each bigger than the test's margin (cars by range, storage by price) | **Frontier:** [../assets/frontier.html](../assets/frontier.html) |
-| Prices bunch at one or two values, or the line is nearly flat, or most labels crowd one column (dictation apps: $0 or $144, top five within three points) | **Ranked bars,** score as length, price in its own column, free ones in the highlight colour: [../assets/ranked.html](../assets/ranked.html) |
+- **Frontier:** [../assets/frontier.html](../assets/frontier.html). Draw it even when the line comes out flat, because "paying more buys little" is a finding; say so in the sentence under it. Colour by free or paid, the same colours as the bars.
+- **Ranked bars:** [../assets/ranked.html](../assets/ranked.html). Score as length, price in its own column, free ones in the highlight colour. Readers click a heading to sort by name, score or price; a Markdown table cannot do that.
+- **Bars only** if every option costs the same.
 
-If a reader would need the line explained, it is the wrong chart. With bars, say what paying more buys in the one sentence under the chart.
+**Prices by the month for anything sold as a subscription:** the yearly plan divided by 12, labelled "a month, paid yearly", with the by-the-month price in the text or on the product's page. Months are how people think about these prices.
 
 ## Get the figures right
 
@@ -65,20 +64,20 @@ A product is often two or three offers: free, first paid plan, top plan. AI mode
 
 ## Draw it
 
-Copy the asset into the page's folder (`price-vs-quality.html` for a frontier, `scores-and-prices.html` for bars) and change only the `CONFIG` block. It sorts the bars, or works out the frontier, from the exact figures and shows them rounded. It is drawn to fit the page's column.
+Copy both assets into the page's folder (`price-vs-quality.html` for the frontier, `scores-and-prices.html` for the bars) and change only the `CONFIG` block. They sort the bars and work out the frontier from the exact figures and show them rounded. The frontier draws itself at whatever width it is given.
 
-**The chart goes at the top, straight after the opening two or three sentences, and the table straight under it.** Both are always in view: no switch, because readers miss it.
+**The charts go at the top, straight after the opening two or three sentences, and the table straight under them.** All are always in view: no switch, because readers miss it.
 
 Put the figures in `data/benchmark.csv` (option, setting tested, score, margin, price, plan, both sources, date) and keep file, chart and page in step. In the page:
 
 ```
-<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "100%", height: "530px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 ```
 
-For bars, the height is about 170px plus 28px a row (510px for twelve); check there is no empty strip below and nothing cut off on a phone.
+That width lets a chart spread past the text into the empty space on the right on a computer (up to 300px more), and fills the column on a phone or tablet. Only charts get it, not tables or text. Use the same width for the bars, with a plain height of about 200px plus 28px a row (540px for twelve); check there is no empty strip below and nothing cut off on a phone.
 
-Follow it with one line: what the chart shows about paying more, and which gaps are too small to matter.
+Follow the frontier with one or two sentences: what the chart shows about paying more, and which gaps are too small to matter.
 
-Look at it before handing over, at 546 pixels (the page's column) and at phone width: no label over another or over the line (`side` moves one), and the famous names easy to find.
+Look at it before handing over, at 350, 494, 621 and 960 pixels wide: no label over another or over the line (`side` moves one, `phone` moves it on narrow screens only, `nudge` parts two points that hide each other), and the famous names easy to find.
 
 The chart is also the picture for announcements: take a screenshot of it.

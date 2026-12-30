@@ -23,8 +23,8 @@ Apple Dictation is built into every Mac. It is free and already there, but it ca
 
 | | Apple Dictation |
 |---|---|
-| **Price a year** | $0 |
-| **Price by the month** | $0 |
+| **Price a month, paid yearly** | $0 |
+| **Price a month, paid monthly** | $0 |
 | **Free plan** | Included with your Mac |
 | **Ready to send, no edits** | 35% |
 | **Runs on** | Mac |

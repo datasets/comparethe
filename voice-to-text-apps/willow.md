@@ -23,8 +23,8 @@ Willow costs the same as Wispr Flow and scores about seven points lower.
 
 | | Willow |
 |---|---|
-| **Price a year** | $144 |
-| **Price by the month** | $15 |
+| **Price a month, paid yearly** | $12 |
+| **Price a month, paid monthly** | $15 |
 | **Free plan** | 2,000 words a week on a computer, then a weaker model |
 | **Ready to send, no edits** | 77% |
 | **Runs on** | Mac, Windows, iPhone, Android |

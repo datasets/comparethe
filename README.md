@@ -1,6 +1,6 @@
 # CompareThe
 
-Data-driven product comparisons, published at [datahub.io/compare](https://datahub.io/compare): what paying more buys, with the figures behind each page open to check and reuse. Where quality can be measured, a page opens on a chart of it beside price. Where paying more buys more, the chart marks the frontier: the options that nothing else beats for the same money or less.
+Data-driven product comparisons, published at [datahub.io/compare](https://datahub.io/compare): what paying more buys, with the figures behind each page open to check and reuse. Where quality can be measured, a page opens on a chart of it beside price. The chart marks the frontier: the options that nothing else beats for the same money or less.
 
 Each folder is one comparison: a `README.md` plus the charts, images and data it uses. DataHub publishes a folder as `datahub.io/compare/<folder>` and updates it when this repo changes.
 

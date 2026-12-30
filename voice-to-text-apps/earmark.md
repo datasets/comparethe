@@ -23,8 +23,8 @@ Earmark is a meeting assistant for product and engineering teams. Dictation is o
 
 | | Earmark |
 |---|---|
-| **Price a year** | $240 |
-| **Price by the month** | $25 |
+| **Price a month, paid yearly** | $20 |
+| **Price a month, paid monthly** | $25 |
 | **Free plan** | 14-day trial, then paid |
 | **Ready to send, no edits** | 86% |
 | **Runs on** | Mac, Windows |

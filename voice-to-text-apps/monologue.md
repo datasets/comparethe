@@ -23,8 +23,8 @@ Monologue is a dictation and notes app for Apple users. It costs as much as Wisp
 
 | | Monologue |
 |---|---|
-| **Price a year** | $144 |
-| **Price by the month** | $15 |
+| **Price a month, paid yearly** | $12 |
+| **Price a month, paid monthly** | $15 |
 | **Free plan** | 1,000 words in all |
 | **Ready to send, no edits** | 65% |
 | **Runs on** | Mac, iPhone, iPad |
