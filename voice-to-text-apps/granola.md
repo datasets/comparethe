@@ -36,6 +36,7 @@ Granola is a meeting-notes app that now lets you dictate into any app. That part
 ## Good for
 
 - Free, with unlimited words, on computers and phones. The paid plan, $14 a month, is for the [meeting notes](https://www.granola.ai/pricing): it keeps all your history, where the free plan keeps 30 days.
+- Past dictations stay on your Mac or PC [until you delete them](https://docs.granola.ai/help-center/voice-typing/dictation-history-and-privacy.md), unless you choose otherwise. Granola's pages list the 30-day limit for meetings only.
 - It adjusts to the app you are in: a greeting and paragraphs in an email, short lines in a chat.
 - You can add names and jargon to a dictionary.
 
@@ -44,7 +45,8 @@ Granola is a meeting-notes app that now lets you dictate into any app. That part
 - Voice typing is [in beta](https://docs.granola.ai/help-center/voice-typing/intro.md), so the offer could change. No page we read says how long it stays free.
 - It [trains on anonymized data](https://www.granola.ai/security) unless you opt out in Settings.
 - By default it also reads [some text from the app you are in](https://docs.granola.ai/help-center/voice-typing/dictation-history-and-privacy.md). You can switch that off.
-- One dictation can last 20 minutes at most.
+- On a phone, past dictations are [kept for 24 hours](https://docs.granola.ai/help-center/voice-typing/intro.md). On a computer, the recordings themselves go after 24 hours; the text stays.
+- One dictation can last 20 minutes at most on a computer, 15 on a phone.
 
 ## How it scored
 
