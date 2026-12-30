@@ -78,6 +78,10 @@ That width lets a chart spread past the text into the empty space on the right o
 
 Follow the frontier with one or two sentences: what the chart shows about paying more, and which gaps are too small to matter.
 
+Keep charts light: DataHub pages are always white, so a chart that follows the reader's dark mode looks like a black slab.
+
+A table of five or more columns pushes the whole page wider than a phone. Wrap it, with a blank line either side of the table, so that only the table scrolls: `<div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>` … `</div>`.
+
 Look at it before handing over, at 350, 494, 621 and 960 pixels wide: no label over another or over the line (`side` moves one, `phone` moves it on narrow screens only, `nudge` parts two points that hide each other), and the famous names easy to find.
 
 The chart is also the picture for announcements: take a screenshot of it.
