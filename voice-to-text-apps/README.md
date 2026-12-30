@@ -11,9 +11,9 @@ hero_image_source: "https://commons.wikimedia.org/wiki/File:Congressional_report
 
 Dictation apps, also called voice to text, type what you say in any app you use. The best-known cost about $12 a month if you pay for a year. The free Granola now scores about as well.
 
-<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(588px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying more buys little here. The line joins the apps that nothing cheaper beats, and it is almost flat: Granola, free, scores 85%, and Typeless, at $12 a month, 86%. Gaps of two or three points are too small to be sure of.
+Paying more buys little here. Granola, free, scores 85%. The highest score, Typeless at $12 a month, is 86%. Gaps of two or three points are too small to be sure of.
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "540px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
@@ -36,7 +36,7 @@ Paying more buys little here. The line joins the apps that nothing cheaper beats
 
 </div>
 
-❓ Speechify's [Mac page](https://speechify.com/mac/) says free and unlimited; its [pricing page](https://speechify.com/pricing/) says unlimited costs $139 a year, about $12 a month. So it is hollow on the first chart and striped on the second.
+❓ Speechify's [Mac page](https://speechify.com/mac/) says free and unlimited; its [pricing page](https://speechify.com/pricing/) says unlimited costs $139 a year, about $12 a month. So it is left off the first chart, and its bar on the second is striped.
 
 ## Which one?
 

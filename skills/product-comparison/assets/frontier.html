@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Price against quality</title>
 <!-- One file, no libraries. Change only the CONFIG block, and keep it in step with the page's data/ file.
-     A point is on the frontier when nothing cheaper, or at the same price, scores higher.
+     line:true joins the points that nothing cheaper, or at the same price, beats, and bolds their names. Off by default.
      nudge = pixels sideways, only to part two points that would hide each other.
      phone = another side for the label under 480px wide, or [right, down, "start|middle|end"] in pixels.
      sure:false = a figure the page marks as unconfirmed: drawn hollow and left out of the frontier. -->
@@ -17,6 +17,7 @@ const CONFIG = {
   money: v => v === 0 ? "$0" : "$" + v, score: v => Math.round(v) + "%",
   groups: { a: "First kind", b: "Second kind" },
   source: "Source and limits, in a sentence.",
+  line: false,
   points: [ // side: where the label goes, right | left | above | below | above-right | below-right | above-left
     { name: "Tool A", x: 0, y: 60, group: "a", side: "right", note: "Plan and what was measured", sure: true },
     { name: "Tool B", x: 10, y: 80, group: "b", side: "right", note: "Plan and what was measured", sure: true }
@@ -46,12 +47,12 @@ const CONFIG = {
 const C = CONFIG, $ = id => document.getElementById(id), H = 410, L = 56, R = 14, T = 28, B = 44; let W = 640;
 const X = v => L + v / C.xMax * (W - L - R), PX = p => X(p.x) + (p.nudge || 0), Y = v => H - B - (v - C.yMin) / (C.yMax - C.yMin) * (H - T - B);
 const front = []; let best = -Infinity;
-for (const p of C.points.filter(p => p.sure).sort((p, q) => p.x - q.x || q.y - p.y)) if (p.y > best) { best = p.y; front.push(p); }
+if (C.line) for (const p of C.points.filter(p => p.sure).sort((p, q) => p.x - q.x || q.y - p.y)) if (p.y > best) { best = p.y; front.push(p); }
 const mark = (g, x, y, hollow) => { const s = `fill="${hollow ? "var(--surface)" : `var(--${g})`}" stroke="${hollow ? `var(--${g})` : "var(--surface)"}" stroke-width="2"`;
   return g === "a" ? `<circle cx="${x}" cy="${y}" r="6.5" ${s}/>` : `<rect x="${x - 6}" y="${y - 6}" width="12" height="12" rx="2" ${s}/>`; };
 $("h").textContent = document.title = C.heading; $("sub").textContent = C.sub; $("src").textContent = C.source;
 const chip = (inner, t) => `<span><svg width="18" height="16" aria-hidden="true">${inner}</svg>${t}</span>`;
-$("key").innerHTML = Object.entries(C.groups).map(([g, t]) => chip(mark(g, 9, 8), t)).join("") + `${chip('<path class="line" d="M0 8H18"/>', "Best score for the money")}`
+$("key").innerHTML = Object.entries(C.groups).map(([g, t]) => chip(mark(g, 9, 8), t)).join("") + (C.line ? chip('<path class="line" d="M0 8H18"/>', "Best score for the money") : "")
   + (C.points.some(p => !p.sure) ? chip(mark(C.points.find(p => !p.sure).group, 9, 8, true), "Price not confirmed") : "");
 function draw() {
 W = Math.max(300, $("chart").clientWidth);
@@ -59,7 +60,7 @@ let s = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="group" aria-label="${C
 for (let v = C.yMin; v <= C.yMax; v += C.yStep) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="tick" x="${L - 18}" y="${Y(v) + 4}" text-anchor="end">${v}${C.yUnit}</text>`;
 for (let v = 0; v <= C.xMax; v += C.xStep) s += `<text class="tick" x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${C.money(v)}</text>`;
 s += `<text x="0" y="14">${C.yTitle}</text><text x="${W - R}" y="${H - 8}" text-anchor="end">${C.xTitle}</text>`;
-s += `<path class="line" d="M${front.map(p => `${PX(p)} ${Y(p.y)}`).join("L")}"/>`;
+if (front.length > 1) s += `<path class="line" d="M${front.map(p => `${PX(p)} ${Y(p.y)}`).join("L")}"/>`;
 const at = { right: [12, 4, "start"], left: [-12, 4, "end"], above: [0, -13, "middle"], below: [0, 22, "middle"], "above-right": [3, -12, "start"], "below-right": [9, 20, "start"], "above-left": [-3, -12, "end"] };
 C.points.forEach((p, i) => { const [dx, dy, a] = [at[p.side || "right"], W < 480 && p.phone].reduce((a, b) => b ? (at[b] || b) : a);
   s += `<g class="pt" tabindex="0" data-i="${i}" aria-label="${p.name}: ${C.money(p.x)}, ${C.score(p.y)}. ${p.note}"><circle cx="${PX(p)}" cy="${Y(p.y)}" r="15" fill="transparent"/>${mark(p.group, PX(p), Y(p.y), !p.sure)}<text class="${front.includes(p) ? "on" : ""}" x="${PX(p) + dx}" y="${Y(p.y) + dy}" text-anchor="${a}">${p.name}</text></g>`; });

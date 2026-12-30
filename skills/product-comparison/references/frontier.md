@@ -1,6 +1,6 @@
 # The charts: a frontier and ranked bars
 
-The chart Comparethe is known for. Each option is a point, price across, quality up. An option is **on the frontier** when nothing cheaper, or at the same price, scores higher. Everything below the line is beaten on both.
+The chart Comparethe is known for. Each option is a point, price across, quality up. An option is **on the frontier** when nothing cheaper, or at the same price, scores higher. Everything else is beaten: something at the same price or less scores higher.
 
 ## When to draw one
 
@@ -37,7 +37,7 @@ A product missing a part is left off the chart and named below it, not guessed. 
 
 The page opens with the frontier and, one sentence later, the ranked bars. They answer different questions: the frontier shows what paying more buys, the bars rank every product by name and can be sorted.
 
-- **Frontier:** [../assets/frontier.html](../assets/frontier.html). Draw it even when the line comes out flat, because "paying more buys little" is a finding; say so in the sentence under it. Colour by free or paid, the same colours as the bars.
+- **Frontier:** [../assets/frontier.html](../assets/frontier.html). Plot the points and draw no line: readers see which are high and to the left. Turn the line on (`line: true`) only when it climbs in three or more clear steps and a reader would get it without help. A flat picture is still a finding, "paying more buys little"; say so in the sentence under it. Colour by free or paid, the same colours as the bars.
 - **Ranked bars:** [../assets/ranked.html](../assets/ranked.html). Score as length, price in its own column, free ones in the highlight colour. Readers click a heading to sort by name, score or price; a Markdown table cannot do that.
 - **Bars only** if every option costs the same.
 
@@ -50,7 +50,7 @@ The page opens with the frontier and, one sentence later, the ranked bars. They 
 - **Name who ran it and what they sell,** the sample, the settings and the limits, in a short paragraph below the table, never above the chart. Read its limitations section and repeat what matters to the named reader (scripted speech, one run, one platform).
 - **The scores belong to whoever ran the test.** Quote the ones you need with a link, check its terms, and say in `datapackage.json` that this repository's CC0 covers our prices and features, not their scores.
 - **Respect the margin.** If the test gives one, two options inside it are tied, and the page says "level", not "better". If it gives none for an option, say so.
-- **An unconfirmed price** is drawn hollow (striped, in bars) and does not count towards the line.
+- **An option with an unconfirmed price is left off the frontier,** and the page says so. In the bars it stays, striped, with both prices given.
 - An option with no price or no score goes in the table or a line below it, not on the chart.
 
 ## One product, several prices

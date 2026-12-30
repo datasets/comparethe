@@ -161,3 +161,4 @@ The page passed its checks and was still wrong for a reader: 1,861 words, a disc
 - **Prices by the month,** even when paid yearly.
 - **Charts can be wider than the text.** The page has about 300 pixels free on the right on a computer; a width set in the page is enough, with no change to DataHub.
 - **Sorting** works in the bars, because they are a small web page of their own. A Markdown table cannot sort.
+- **The line went again, and so did the unconfirmed price.** Even drawn thin, a two-point line confused more than it told; the points alone work. Speechify, drawn hollow at $0 beside Granola, was misleading, so it is now only in the bars and the table.
