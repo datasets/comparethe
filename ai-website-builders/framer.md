@@ -13,7 +13,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/ai-website-builde
 screenshot: assets/screens/framer.jpg
 ---
 
-Framer builds good-looking small sites from a description, and keeps everything editable on a canvas. It is the cheapest of the three that lead.
+Framer makes small sites from a description, and keeps everything editable on a canvas. It is the cheapest of the three that lead.
 
 ![Framer's website, January 2027](assets/screens/framer.jpg)
 
