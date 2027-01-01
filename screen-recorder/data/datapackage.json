@@ -1,0 +1,132 @@
+{
+  "name": "screen-recorder",
+  "title": "Screen recorders compared: price, sharing, editing and limits",
+  "description": "Plans, prices and features read from the makers' own pages on 1 January 2027, and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/screen-recorder",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plan",
+            "type": "string"
+          },
+          {
+            "name": "price_usd_month_paid_yearly",
+            "type": "number",
+            "description": "One person; the yearly charge divided by 12, before tax. ScreenPal's team plan needs three people; its Solo Max price is the regular one, $7.50 in a sale on the day"
+          },
+          {
+            "name": "price_usd_month_paid_monthly",
+            "type": "number",
+            "description": "Empty where not found"
+          },
+          {
+            "name": "our_score",
+            "type": "number",
+            "description": "Our score out of 100: the four parts added"
+          },
+          {
+            "name": "sharing_of_35",
+            "type": "number"
+          },
+          {
+            "name": "editing_of_25",
+            "type": "number"
+          },
+          {
+            "name": "limits_of_20",
+            "type": "number",
+            "description": "Half for length (2 hours or more in full, 15 to 30 minutes half, 5 minutes nothing), half for no limit on the number of shared videos"
+          },
+          {
+            "name": "devices_of_20",
+            "type": "number"
+          },
+          {
+            "name": "share_link",
+            "type": "string",
+            "description": "'no or not listed' means the maker's pages we read do not list it on this plan"
+          },
+          {
+            "name": "password_or_private_link",
+            "type": "string"
+          },
+          {
+            "name": "view_counts",
+            "type": "string"
+          },
+          {
+            "name": "viewer_comments",
+            "type": "string"
+          },
+          {
+            "name": "trim",
+            "type": "string"
+          },
+          {
+            "name": "captions",
+            "type": "string"
+          },
+          {
+            "name": "cuts_silences_or_fillers",
+            "type": "string"
+          },
+          {
+            "name": "automatic_zooms",
+            "type": "string"
+          },
+          {
+            "name": "mac",
+            "type": "string"
+          },
+          {
+            "name": "windows",
+            "type": "string"
+          },
+          {
+            "name": "iphone",
+            "type": "string"
+          },
+          {
+            "name": "android",
+            "type": "string"
+          },
+          {
+            "name": "limits",
+            "type": "string"
+          },
+          {
+            "name": "score_if_equal_weights",
+            "type": "number"
+          },
+          {
+            "name": "score_if_50_20_15_15",
+            "type": "number"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "plan"
+      }
+    }
+  ]
+}
