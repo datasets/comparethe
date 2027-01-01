@@ -13,7 +13,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-p
 screenshot: assets/screens/bento.jpg
 ---
 
-Bento sends newsletters, sequences and app emails from one account, for the lowest price here that does everything on our list. It is less well known than most.
+Bento sends newsletters, sequences and app emails from one account, and does everything on our list.
 
 ![Bento's website, January 2027](assets/screens/bento.jpg)
 
@@ -34,7 +34,8 @@ Bento sends newsletters, sequences and app emails from one account, for the lowe
 
 ## Watch out for
 
-- App emails are [billed separately](https://bentonow.com/docs/account/billing.md).
+- Every email [must carry an unsubscribe link](https://bentonow.com/docs/deliverability/marketing-vs-transactional.md), even a password reset.
+- App emails are a [separate charge](https://bentonow.com/docs/account/billing.md) on the same bill.
 - People who unsubscribe still count if they use your product.
 - It lists A/B tests, but its help pages do not show how to run one.
 

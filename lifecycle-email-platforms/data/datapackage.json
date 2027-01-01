@@ -68,7 +68,7 @@
           {
             "name": "goals",
             "type": "string",
-            "description": "15 points. Measures an outcome, not only opens and clicks. 'no' includes tools whose pages list none"
+            "description": "15 points. Measures an outcome, not only opens and clicks. Half if the maker has it but does not say on which plan. 'no' includes tools whose pages list none"
           },
           {
             "name": "score_if_34_33_33",

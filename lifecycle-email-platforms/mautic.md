@@ -20,7 +20,7 @@ Mautic is open source: free software that you run on your own server.
 | | Mautic |
 |---|---|
 | **Price** | Free software; you pay for a server and an email sending service |
-| **Hosted by its partner** | From €248 a month |
+| **Hosted by its partner** | [From €248 a month](https://mautic.org/start-using-mautic/managed-mautic/), paid yearly, for up to 50,000 contacts |
 | **Open source** | Yes, GPL-3.0 |
 | **Our score** | 65 out of 100 |
 

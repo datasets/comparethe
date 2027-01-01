@@ -19,7 +19,7 @@ Customer.io goes deepest: it can test whole paths through a sequence against a g
 
 | | Customer.io |
 |---|---|
-| **Price a month, 5,000 contacts** | $139 at most, for 25,000 emails |
+| **Price a month, 5,000 contacts** | Up to $139, for 25,000 emails |
 | **How it is made up** | $0.55 for 1,000 emails, $0.02 for each active person over 250, $30 to store 5,000 |
 | **Next plan up** | From $1,000 a month |
 | **Free plan** | Free to start with 250 people; emails are paid for |
@@ -31,6 +31,7 @@ Customer.io goes deepest: it can test whole paths through a sequence against a g
 
 - Every feature on our list is [in the pay-as-you-go plan](https://customer.io/pricing).
 - People who do nothing that month [are not counted as active](https://docs.customer.io/accounts/billing/flex-plan/).
+- Companies that have raised under $10 million can [apply for a free first year](https://customer.io/pricing).
 
 ## Watch out for
 

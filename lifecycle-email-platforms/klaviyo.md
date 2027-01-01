@@ -6,7 +6,7 @@ app: "Klaviyo"
 category: "lifecycle-email-platforms"
 website: https://www.klaviyo.com/
 price_plan: "Klaviyo Email"
-price_usd_month_paid_yearly:
+price_usd_month_paid_yearly: 100
 our_score: 100.0
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
@@ -19,7 +19,7 @@ Klaviyo does everything on our list, and is made for online shops.
 
 | | Klaviyo |
 |---|---|
-| **Price a month** | From $20 for 500 contacts; 5,000 costs more |
+| **Price a month, 5,000 contacts** | $100 |
 | **Emails** | 50,000 with 5,000 contacts |
 | **Free plan** | 250 contacts |
 | **Our score** | 100 out of 100 |

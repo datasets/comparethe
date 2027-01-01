@@ -12,7 +12,7 @@ open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
 ---
 
-Drip does everything on our list, but is made for online shops.
+Drip does everything on our list, with no limit on emails.
 
 | | Drip |
 |---|---|
@@ -26,7 +26,7 @@ Drip does everything on our list, but is made for online shops.
 ## Good for
 
 - Tests [up to four versions](https://www.drip.com/features/a-b-testing) of an email.
-- Measures [orders and revenue](https://www.drip.com/features/workflow-split-testing), not only opens.
+- Measures [orders and revenue](https://www.drip.com/features/workflow-split-testing), and your own [conversions](https://developer.drip.com/#conversions), not only opens.
 
 ## Watch out for
 
