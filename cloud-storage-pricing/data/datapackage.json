@@ -1,0 +1,109 @@
+{
+  "name": "cloud-storage-pricing",
+  "title": "Object storage compared: price for 1 TB stored and 2 TB downloaded, and features",
+  "description": "Prices worked out from the makers' own pages on 1 January 2027, with features and our score.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/cloud-storage-pricing",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "cloud-storage-pricing",
+      "path": "cloud-storage-pricing.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "price_usd_month",
+            "type": "number",
+            "description": "1 TB (1,000,000,000,000 bytes) stored for a month and 2 TB downloaded to the internet, standard class, request charges left out, before tax"
+          },
+          {
+            "name": "our_score",
+            "type": "number",
+            "description": "Our score out of 100: the three parts added"
+          },
+          {
+            "name": "uptime_points_of_40",
+            "type": "number",
+            "description": "99.9% earns 30 points, no published promise 0"
+          },
+          {
+            "name": "protection_points_of_40",
+            "type": "number",
+            "description": "10 each for versioning, object lock, lifecycle rules and the S3 API"
+          },
+          {
+            "name": "regions_points_of_20",
+            "type": "number",
+            "description": "8 for the US, 8 for Europe, 4 for Asia-Pacific"
+          },
+          {
+            "name": "uptime_promise_pct",
+            "type": "number",
+            "description": "Monthly uptime in the maker's service agreement (for Azure, its documentation); empty where none was found"
+          },
+          {
+            "name": "versioning",
+            "type": "string"
+          },
+          {
+            "name": "object_lock",
+            "type": "string"
+          },
+          {
+            "name": "lifecycle_rules",
+            "type": "string"
+          },
+          {
+            "name": "s3_api",
+            "type": "string"
+          },
+          {
+            "name": "us",
+            "type": "string"
+          },
+          {
+            "name": "europe",
+            "type": "string"
+          },
+          {
+            "name": "asia_pacific",
+            "type": "string"
+          },
+          {
+            "name": "downloads",
+            "type": "string"
+          },
+          {
+            "name": "score_if_60_25_15",
+            "type": "number"
+          },
+          {
+            "name": "score_if_25_60_15",
+            "type": "number"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "service"
+      }
+    }
+  ]
+}
