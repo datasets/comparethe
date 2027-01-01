@@ -11,19 +11,20 @@ const CONFIG = {
   sub: "What each service offers, out of 100, and a month's bill for 1 TB stored and 2 TB downloaded.",
   scoreHead: "Our score", priceHead: "Price a month",
   max: 100, score: v => Math.round(v), money: v => v ? "$" + Math.round(v) : "Free",
-  keys: { free: "Free", paid: "Our score", unsure: "Price not confirmed" },
+  keys: { free: "These downloads are free", paid: "Downloads cost extra", unsure: "Price not confirmed" },
   source: "Price for 1 TB stored, 2 TB downloaded. Our score: uptime promise (40), data protection and S3 tools (40), regions (20). Makers' pages, 1 January 2027.",
   items: [
-    {"name": "IDrive e2", "y": 90.0, "x": 6.95, "note": "Downloads: Free up to 3 times what you store."},
-    {"name": "Tigris", "y": 90.0, "x": 19.9, "note": "Downloads: Free."},
-    {"name": "Amazon S3", "y": 90.0, "x": 194, "note": "Downloads: $0.09 a GB after the first 100 GB."},
-    {"name": "Google Cloud", "y": 90.0, "x": 230.04, "note": "Downloads: $0.12 a GiB after the first 100 GB."},
-    {"name": "Backblaze B2", "y": 86.0, "x": 6.88, "note": "Downloads: Free up to 3 times what you store."},
-    {"name": "Storj", "y": 84.0, "x": 21, "note": "Downloads: $7 a TB."},
-    {"name": "Cloudflare R2", "y": 80.0, "x": 18.32, "note": "Downloads: Free."},
-    {"name": "DigitalOcean", "y": 80.0, "x": 27.01, "note": "Downloads: 1 TiB included, then $0.01 a GiB."},
-    {"name": "Azure", "y": 80.0, "x": 186.1, "note": "Downloads: $0.087 a GB after the first 100 GB."},
-    {"name": "Hetzner", "y": 48.0, "x": 9.19, "note": "Downloads: 1 TB included, then $1.20 a TB."}
+    {"name": "IDrive e2", "y": 90.0, "x": 6.95, "kind": "free", "note": "Downloads: Free up to 3 times what you store."},
+    {"name": "OVHcloud", "y": 90.0, "x": 7.55, "kind": "free", "note": "Downloads: Free."},
+    {"name": "Tigris", "y": 90.0, "x": 18.53, "kind": "free", "note": "Downloads: Free."},
+    {"name": "Amazon S3", "y": 90.0, "x": 192.42, "kind": "paid", "note": "Downloads: $0.09 a GB after the first 100 GB."},
+    {"name": "Google Cloud", "y": 90.0, "x": 230.04, "kind": "paid", "note": "Downloads: $0.12 a GiB after the first 100 GB."},
+    {"name": "Backblaze B2", "y": 86.0, "x": 6.88, "kind": "free", "note": "Downloads: Free up to 3 times what you store."},
+    {"name": "Cloudflare R2", "y": 80.0, "x": 18.32, "kind": "free", "note": "Downloads: Free."},
+    {"name": "Storj", "y": 80.0, "x": 21, "kind": "paid", "note": "Downloads: $7 a TB."},
+    {"name": "DigitalOcean", "y": 80.0, "x": 27.01, "kind": "paid", "note": "Downloads: 1 TiB included, then $0.01 a GiB."},
+    {"name": "Azure", "y": 80.0, "x": 184.67, "kind": "paid", "note": "Downloads: $0.087 a GB after the first 100 GB."},
+    {"name": "Hetzner", "y": 48.0, "x": 9.19, "kind": "paid", "note": "Downloads: 1 TB included, then $1.20 a TB."}
   ]
 };
 </script>
@@ -54,7 +55,7 @@ const CONFIG = {
 <script>
 const C = CONFIG, $ = id => document.getElementById(id);
 $("h").textContent = document.title = C.heading; $("sub").textContent = C.sub; $("src").textContent = C.source;
-let by = "y", up = false; const items = [...C.items], kind = d => d.sure === false ? "unsure" : d.x === 0 ? "free" : "paid", price = d => d.price ?? C.money(d.x);
+let by = "y", up = false; const items = [...C.items], kind = d => d.sure === false ? "unsure" : d.kind ? d.kind : d.x === 0 ? "free" : "paid", price = d => d.price ?? C.money(d.x);
 $("key").innerHTML = Object.entries(C.keys).filter(([k]) => items.some(d => kind(d) === k)).map(([k, t]) => `<span><i class="${k}"></i>${t}</span>`).join("");
 const cost = d => d.x ?? 0.01; // an unconfirmed price sorts just after free
 const head = (k, t) => `<button type="button" data-by="${k}" aria-pressed="${by === k}" aria-label="Sort by ${t}">${t} ${by === k ? (up ? "▲" : "▼") : "<i>↕</i>"}</button>`;

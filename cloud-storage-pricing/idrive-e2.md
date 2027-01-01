@@ -11,7 +11,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pri
 screenshot: assets/screens/idrive-e2.jpg
 ---
 
-IDrive e2 is the cheapest way here to get everything on our list. Downloads are free up to three times what you store.
+IDrive e2 is the cheapest way here to get everything on our list, by about 60 cents. Downloads are free up to three times what you store.
 
 ![IDrive e2's website, January 2027](assets/screens/idrive-e2.jpg)
 

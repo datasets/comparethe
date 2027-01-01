@@ -5,20 +5,20 @@ date: 2027-01-01
 app: "Amazon S3"
 category: "object-storage"
 website: https://aws.amazon.com/s3/
-price_usd_month_1tb_stored_2tb_downloaded: 194
+price_usd_month_1tb_stored_2tb_downloaded: 192.42
 our_score: 90.0
 score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pricing/data/cloud-storage-pricing.csv
 screenshot: assets/screens/amazon-s3.jpg
 ---
 
-Amazon S3 is the original, and the one other services copy. Storing 1 TB costs $23; sending 2 TB to the internet adds $171.
+Amazon S3 is the original, and the one other services copy. Storing 1 TB costs $21; sending 2 TB to the internet adds $171.
 
 ![Amazon S3's website, January 2027](assets/screens/amazon-s3.jpg)
 
 | | Amazon S3 |
 |---|---|
-| **Month's bill, 1 TB stored and 2 TB downloaded** | $194 |
-| **The sum** | 1,000 GB × $0.023 + 1,900 GB × $0.09 = $194 |
+| **Month's bill, 1 TB stored and 2 TB downloaded** | $192 |
+| **The sum** | 931 GiB × $0.023 + 1,900 GB × $0.09 = $192 |
 | **Downloads** | $0.09 a GB after the first 100 GB |
 | **Free** | 100 GB of downloads a month |
 | **Region priced** | US East (N. Virginia), S3 Standard |
@@ -31,13 +31,13 @@ Amazon S3 is the original, and the one other services copy. Storing 1 TB costs $
 
 ## Good for
 
-- Everything on our feature list, and the widest choice of regions and cheaper storage classes.
+- Everything on our feature list, and files kept in [at least three separate sites](https://aws.amazon.com/s3/storage-classes/).
 - The natural choice if the rest of your system runs on Amazon.
 
 ## Watch out for
 
 - Downloads cost $0.09 a GB after the first 100 GB each month.
-- The same files and downloads cost about $7 at Backblaze B2 or IDrive e2.
+- The same files and downloads cost $7 or $8 at Backblaze B2, IDrive e2 or OVHcloud.
 
 ## How it scored
 

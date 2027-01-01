@@ -1,6 +1,6 @@
 // Homepage screenshots for a comparison's app sections and pages.
 // node homepage-shot.mjs <out-folder> name=https://… [name=https://… …]     (macOS, Chrome, Node 22+)
-// WAIT=20 waits longer for a slow animation.
+// WAIT=20 waits longer for a slow animation. HIDE=".popup, .backdrop" takes those elements out of the picture.
 // Opens each page in a throwaway Chrome, turns down optional cookies if asked, waits for it to draw, saves <name>.jpg at 1280x800.
 import { spawn } from "node:child_process";
 import { mkdtempSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
@@ -24,6 +24,7 @@ async function shot(name, url) {
   await sleep(2500);
   // A notice with no "reject" button: take it out of the picture, without accepting anything.
   await send("Runtime.evaluate", { expression: `[...document.querySelectorAll("body *")].filter(e => /cookie/i.test(e.innerText || "") && e.innerText.length < 900 && ["fixed", "sticky"].includes(getComputedStyle(e).position)).forEach(e => e.remove()); [...document.querySelectorAll("*")].filter(e => e.shadowRoot && /cookie/i.test(e.shadowRoot.textContent)).forEach(e => e.remove())` });
+  if (process.env.HIDE) await send("Runtime.evaluate", { expression: `document.querySelectorAll(${JSON.stringify(process.env.HIDE)}).forEach(e => e.remove())` });
   await sleep(300);
   const { data } = await send("Page.captureScreenshot", { format: "jpeg", quality: 78 });
   writeFileSync(join(out, `${name}.jpg`), Buffer.from(data, "base64")); console.log("saved", name); ws.close();

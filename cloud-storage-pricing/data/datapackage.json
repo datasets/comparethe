@@ -26,7 +26,7 @@
           {
             "name": "price_usd_month",
             "type": "number",
-            "description": "1 TB (1,000 GB) stored for a month and 2 TB downloaded to the internet, standard class, request charges left out, before tax"
+            "description": "1 TB (1,000,000,000,000 bytes) stored for a month and 2 TB downloaded to the internet, standard class, request charges left out, before tax"
           },
           {
             "name": "our_score",
@@ -36,7 +36,7 @@
           {
             "name": "uptime_points_of_40",
             "type": "number",
-            "description": "99.95% earns 85% of the points, 99.9% earns 75%, no published promise 0"
+            "description": "99.9% earns 30 points, no published promise 0"
           },
           {
             "name": "protection_points_of_40",

@@ -11,7 +11,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pri
 screenshot: assets/screens/cloudflare-r2.jpg
 ---
 
-Cloudflare R2 never charges for downloads, however many there are. That makes it the one to beat once people download far more than you store.
+Cloudflare R2 never charges for downloads, however many there are. The natural choice if your site already runs on Cloudflare.
 
 ![Cloudflare R2's website, January 2027](assets/screens/cloudflare-r2.jpg)
 
@@ -32,11 +32,12 @@ Cloudflare R2 never charges for downloads, however many there are. That makes it
 ## Good for
 
 - Free downloads with no limit.
-- Cheaper than Backblaze B2 once downloads pass about four times what you store.
+- No minimum size, time or monthly fee.
 
 ## Watch out for
 
 - [No versioning](https://developers.cloudflare.com/r2/api/s3/api/), so a file you overwrite is gone.
+- Its [bucket locks](https://developers.cloudflare.com/r2/buckets/bucket-locks/) are its own, so backup tools that need S3 object lock won't work with it.
 - The price went up by about a quarter for new accounts [on 1 January 2027](https://developers.cloudflare.com/r2/pricing/).
 
 ## How it scored

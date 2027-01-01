@@ -5,7 +5,7 @@ date: 2027-01-01
 app: "Azure Blob Storage"
 category: "object-storage"
 website: https://azure.microsoft.com/en-us/products/storage/blobs
-price_usd_month_1tb_stored_2tb_downloaded: 186.1
+price_usd_month_1tb_stored_2tb_downloaded: 184.67
 our_score: 80.0
 score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pricing/data/cloud-storage-pricing.csv
 screenshot: assets/screens/azure-blob.jpg
@@ -17,8 +17,8 @@ Azure Blob Storage is Microsoft's service, and the usual choice for companies al
 
 | | Azure Blob Storage |
 |---|---|
-| **Month's bill, 1 TB stored and 2 TB downloaded** | $186 |
-| **The sum** | 1,000 GB × $0.0208 + 1,900 GB × $0.087 = $186 |
+| **Month's bill, 1 TB stored and 2 TB downloaded** | $185 |
+| **The sum** | 931 GiB × $0.0208 + 1,900 GB × $0.087 = $185 |
 | **Downloads** | $0.087 a GB after the first 100 GB |
 | **Free** | 100 GB of downloads a month |
 | **Region priced** | East US, hot tier, one-site copies (LRS) |

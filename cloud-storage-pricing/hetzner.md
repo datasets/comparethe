@@ -11,7 +11,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pri
 screenshot: assets/screens/hetzner.jpg
 ---
 
-Hetzner keeps your files in Germany or Finland, for about $9 a month. It is the cheapest here with downloads included in a flat fee.
+Hetzner keeps your files in Germany or Finland, for about $9 a month. The base price covers 1 TB stored and 1 TB downloaded.
 
 ![Hetzner Object Storage's website, January 2027](assets/screens/hetzner.jpg)
 

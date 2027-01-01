@@ -5,20 +5,20 @@ date: 2027-01-01
 app: "Tigris"
 category: "object-storage"
 website: https://www.tigrisdata.com/
-price_usd_month_1tb_stored_2tb_downloaded: 19.9
+price_usd_month_1tb_stored_2tb_downloaded: 18.53
 our_score: 90.0
 score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pricing/data/cloud-storage-pricing.csv
 screenshot: assets/screens/tigris.jpg
 ---
 
-Tigris never charges for downloads and keeps copies near the people using them. It costs nearly three times what IDrive e2 does for the same month.
+Tigris never charges for downloads and keeps copies near the people using them. It costs more than twice what OVHcloud does for the same month.
 
 ![Tigris's website, January 2027](assets/screens/tigris.jpg)
 
 | | Tigris |
 |---|---|
-| **Month's bill, 1 TB stored and 2 TB downloaded** | $20 |
-| **The sum** | 995 GB × $0.02 = $19.90, after 5 GB free. Downloads are free |
+| **Month's bill, 1 TB stored and 2 TB downloaded** | $19 |
+| **The sum** | 926 GiB × $0.02 = $18.53, after 5 GB free. Downloads are free |
 | **Downloads** | Free |
 | **Free** | 5 GB stored |
 | **Our score** | 90 out of 100 |
@@ -37,7 +37,7 @@ Tigris never charges for downloads and keeps copies near the people using them. 
 ## Watch out for
 
 - [Now part of Dropbox](https://www.tigrisdata.com/), so plans may change.
-- Nearly three times the price of IDrive e2 or Backblaze B2 for our month.
+- More than twice the price of OVHcloud, which also has free downloads.
 
 ## How it scored
 

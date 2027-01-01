@@ -20,15 +20,16 @@ const CONFIG = {
   source: "Price for 1 TB stored, 2 TB downloaded. Our score: uptime promise (40), data protection and S3 tools (40), regions (20). Makers' pages, 1 January 2027.",
   line: false,
   points: [
-    {"name": "IDrive e2", "x": 6.95, "y": 90.0, "group": "b", "side": "above", "note": "Downloads: Free up to 3 times what you store.", "sure": true},
-    {"name": "Tigris", "x": 19.9, "y": 90.0, "group": "b", "side": "above", "note": "Downloads: Free.", "sure": true},
-    {"name": "Amazon S3", "x": 194, "y": 90.0, "group": "a", "side": "left", "note": "Downloads: $0.09 a GB after the first 100 GB.", "sure": true},
+    {"name": "OVHcloud", "x": 7.55, "y": 90.0, "group": "b", "side": "right", "nudge": 9, "phone": [-16, -29, "start"], "note": "Downloads: Free.", "sure": true},
+    {"name": "IDrive e2", "x": 6.95, "y": 90.0, "group": "b", "side": "above", "nudge": -5, "note": "Downloads: Free up to 3 times what you store.", "sure": true},
+    {"name": "Tigris", "x": 18.53, "y": 90.0, "group": "b", "side": "above", "note": "Downloads: Free.", "sure": true},
+    {"name": "Amazon S3", "x": 192.42, "y": 90.0, "group": "a", "side": "left", "note": "Downloads: $0.09 a GB after the first 100 GB.", "sure": true},
     {"name": "Google Cloud", "x": 230.04, "y": 90.0, "group": "a", "side": "above-left", "phone": "above-left", "note": "Downloads: $0.12 a GiB after the first 100 GB.", "sure": true},
-    {"name": "Backblaze B2", "x": 6.88, "y": 86.0, "group": "b", "side": "below", "phone": "below", "note": "Downloads: Free up to 3 times what you store.", "sure": true},
-    {"name": "Storj", "x": 21, "y": 84.0, "group": "a", "side": "right", "note": "Downloads: $7 a TB.", "sure": true},
-    {"name": "Cloudflare R2", "x": 18.32, "y": 80.0, "group": "b", "side": "left", "phone": [2, 22, "end"], "note": "Downloads: Free.", "sure": true},
-    {"name": "DigitalOcean", "x": 27.01, "y": 80.0, "group": "a", "side": "right", "phone": [-8, 22, "start"], "note": "Downloads: 1 TiB included, then $0.01 a GiB.", "sure": true},
-    {"name": "Azure", "x": 186.1, "y": 80.0, "group": "a", "side": "below", "phone": "below", "note": "Downloads: $0.087 a GB after the first 100 GB.", "sure": true},
+    {"name": "Backblaze B2", "x": 6.88, "y": 86.0, "group": "b", "side": "below", "phone": "below", "nudge": -5, "note": "Downloads: Free up to 3 times what you store.", "sure": true},
+    {"name": "Storj", "x": 21, "y": 80.0, "group": "a", "side": "above", "nudge": 3, "note": "Downloads: $7 a TB.", "sure": true},
+    {"name": "Cloudflare R2", "x": 18.32, "y": 80.0, "group": "b", "side": "left", "nudge": -3, "phone": [2, 22, "end"], "note": "Downloads: Free.", "sure": true},
+    {"name": "DigitalOcean", "x": 27.01, "y": 80.0, "group": "a", "side": "right", "nudge": 6, "phone": [-8, 22, "start"], "note": "Downloads: 1 TiB included, then $0.01 a GiB.", "sure": true},
+    {"name": "Azure", "x": 184.67, "y": 80.0, "group": "a", "side": "below", "phone": "below", "note": "Downloads: $0.087 a GB after the first 100 GB.", "sure": true},
     {"name": "Hetzner", "x": 9.19, "y": 48.0, "group": "a", "side": "right", "note": "Downloads: 1 TB included, then $1.20 a TB.", "sure": true}
   ]
 };

@@ -47,7 +47,7 @@ const CONFIG = {
 <script>
 const C = CONFIG, $ = id => document.getElementById(id);
 $("h").textContent = document.title = C.heading; $("sub").textContent = C.sub; $("src").textContent = C.source;
-let by = "y", up = false; const items = [...C.items], kind = d => d.sure === false ? "unsure" : d.x === 0 ? "free" : "paid", price = d => d.price ?? C.money(d.x);
+let by = "y", up = false; const items = [...C.items], kind = d => d.sure === false ? "unsure" : d.kind ? d.kind : d.x === 0 ? "free" : "paid", price = d => d.price ?? C.money(d.x);
 $("key").innerHTML = Object.entries(C.keys).filter(([k]) => items.some(d => kind(d) === k)).map(([k, t]) => `<span><i class="${k}"></i>${t}</span>`).join("");
 const cost = d => d.x ?? 0.01; // an unconfirmed price sorts just after free
 const head = (k, t) => `<button type="button" data-by="${k}" aria-pressed="${by === k}" aria-label="Sort by ${t}">${t} ${by === k ? (up ? "▲" : "▼") : "<i>↕</i>"}</button>`;
