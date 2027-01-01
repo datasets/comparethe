@@ -1,82 +1,126 @@
 ---
 title: "Screen recorders compared: Loom, Cap, ScreenPal and more"
-description: "For a team of five sending screen videos by link: Cap Pro or ScreenPal, $12 a user a month each. Cap if you may ever self-host, ScreenPal for phone apps. Loom, Zight, Tella and others compared. Checked 26 December 2026."
-date: 2026-12-26
+description: "Screen recorders on one chart, by our score and price: Loom, ScreenPal, Cap, Zight, Tella, Screenity, Screen Studio and OBS Studio, for teams that send videos by link. January 2027."
+date: 2027-01-01
+created: 2025-01-04
 source: https://github.com/datasets/comparethe/tree/main/screen-recorder
 hero_image: assets/hero.jpg
 hero_image_alt: "A group of men in hats and suits outside a brick building in 1925, most standing behind hand-cranked film cameras on wooden tripods"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Cameramen_for_the_Canadian_Government_Motion_Picture_Bureau_in_1925.jpg"
 ---
 
-Screen recorders capture your screen, with your face in a corner if you want it, and give you a link to send instead of a meeting. This page is for a team of up to five people who send that kind of video to colleagues and customers, on Mac or Windows.
+Screen recorders film your screen, with your face in a corner if you like, and give you a link to send. Loom, the best known, costs $15 a month for each person. ScreenPal's team plan does as much for $8.
 
-## Our pick
+<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-A choice of two at the same price: **[Cap](https://cap.so)** Pro or **[ScreenPal](https://screenpal.com/plans)** Team Business, each $12 per user a month billed monthly ($60 a month for five people; ScreenPal's rate is for three users or more). Both host unlimited videos behind share links and cost a third less than Loom. ScreenPal adds phone apps and a free plan with longer recordings, 15 minutes against Cap's 5 (we did not confirm it may be used at work).
+Paying more buys little here. The plans from $10 to $20 all score between 88 and 94, and gaps that small come down to one or two features.
 
-Choose between them on one question: might your team ever want to keep its videos on its own server? If yes, take Cap: it is open source, and its maker publishes the server software and a guide to running it, so you can carry on if Cap's prices or owners change. Doing that would need a server, someone to look after it and a $29 a year licence per person for the desktop app, with no support from Cap; none of that applies while you pay for Cap Pro. If no, take ScreenPal, the one with phone apps.
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "470px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-- **If you want it free:** [Loom](https://www.atlassian.com/software/loom) Starter allows 25 recordings of up to 5 minutes each, for up to 10 people. Cap's free plan is for personal use only.
-- **If you are on a Mac and making demos to publish:** [Screen Studio](https://screen.studio) zooms in on your clicks automatically and exports files at up to 4K (its share links play at 1080p). It costs $9 a month billed yearly, or $29 billed monthly.
-- **If you only need a file, not a link:** [OBS Studio](https://obsproject.com) and the [Screenity](https://screenity.io) Chrome extension are free and open source, and save the recording to your computer.
+<div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
-What would change the pick: if your company already runs on Jira and Confluence, Loom comes from the same maker (Atlassian).
+| App and plan | Price a month, paid yearly | Our score | Cuts silences, adds zooms? | Limits |
+|---|---|---|---|---|
+| **<span style={{ whiteSpace: "nowrap" }}>[ScreenPal Team Business](screenpal.md)</span>** | **$8** | **100** | Cuts silences, adds zooms | No limits |
+| <span style={{ whiteSpace: "nowrap" }}>[Loom Business + AI](loom.md)</span> | $20 | 94 | Cuts silences | No limits |
+| <span style={{ whiteSpace: "nowrap" }}>[Tella Pro](tella.md)</span> | $16 | 90 | Cuts silences, adds zooms | 6 hours a clip |
+| <span style={{ whiteSpace: "nowrap" }}>[Screenity Pro](screenity.md)</span> | $10 | 90 | Cuts silences, adds zooms | 2 hours each |
+| <span style={{ whiteSpace: "nowrap" }}>[Loom Business](loom.md)</span> | $15 | 88 | Neither | No limits |
+| <span style={{ whiteSpace: "nowrap" }}>[Zight Collaborate](zight.md)</span> | $12 | 88 | Neither | No limits |
+| <span style={{ whiteSpace: "nowrap" }}>[Cap Pro](cap.md)</span> | $8 | 84 | Adds zooms | No limits |
+| <span style={{ whiteSpace: "nowrap" }}>[Screen Studio](screen-studio.md)</span> | $9 | 71 | Cuts silences, adds zooms | Links up to 30 minutes |
+| **<span style={{ whiteSpace: "nowrap" }}>[ScreenPal Free](screenpal.md)</span>** | **$0** | **64** | Adds zooms | 15 minutes each, 10 hosted |
+| <span style={{ whiteSpace: "nowrap" }}>[Loom Starter (free)](loom.md)</span> | $0 | 44 | Neither | 5 minutes each, 25 in all |
+| <span style={{ whiteSpace: "nowrap" }}>[OBS Studio](obs-studio.md)</span> | $0 | 30 | No editor | No limits, but no links |
 
-## What we compared on
+</div>
 
-1. **Price** for five people, billed monthly.
-2. **Sharing by link** (the key one): a link anyone can open in a browser, and how many videos of what length.
-3. **What is free:** how far a team gets before paying, and whether the free plan may be used for work.
-4. **A way out:** is it open source, and can you run the sharing service on your own server?
-5. **Platforms.**
+## Which one?
 
-## Cap vs Loom vs ScreenPal
+- **For a team of three or more:** ScreenPal Team Business, $8 a person. It has every feature on our list and no limits. One or two people can't buy it at that price: take Cap, also $8.
+- **To pay nothing:** ScreenPal's free plan, if 15 minutes a recording is enough. Loom's free plan stops at [5 minutes and 25 recordings](https://www.atlassian.com/software/loom/pricing). Cap's is [for personal use only](https://cap.so/docs/commercial-license).
+- **If you use Loom now:** you could pay about half. Stay if your team lives in Jira or Confluence, which come from the same company.
+- **If you want your videos on your own server:** Cap. It is open source, and you can [run it yourself](https://cap.so/docs/self-hosting).
+- **If the video has to look good:** Tella, or Screen Studio on a Mac. Both add zooms and cut the silences for you.
+- **If you only need a file, not a link:** OBS Studio is free, with no limits.
 
-| | Cap Pro | Loom Business | ScreenPal Team Business |
-|---|---|---|---|
-| **Price, 5 people** | $60 ($12 a user) | $90 ($18 a user) | $60 ($12 a user, 3 or more) |
-| **Free plan** | Personal use only | 25 recordings, 5 minutes each | Recordings of 15 minutes each; hosted videos given as 10 in one place on its plans page and unlimited in another |
-| **Phone apps** | None listed | iOS and Android | iOS and Android |
-| **Run it on your own server** | Yes, open source | None listed | None listed |
+## About the scores
 
-**Deciding factor: price, then the way out.** Loom costs $30 a month more for the same unlimited links. Cap and ScreenPal are level on price and links; ScreenPal is ahead on phones and on the length of a free recording, Cap on being open source and self-hostable.
+We found no independent test of these apps, so the score counts what each plan can do, as its maker describes it. We did not test them. It says nothing about picture quality, reliability or how nice they are to use, so try the free plan or trial first.
 
-## All options
+- **Sharing (35 points):** a link, a password on it, view counts, and comments from viewers.
+- **Editing (25):** trim, captions, cutting silences or filler words, and zooms.
+- **Limits (20):** half for how long a recording can be, half for how many you can share.
+- **Devices (20):** Mac, Windows, iPhone and Android.
 
-✅ meets the need · 🟡 meets it with the limit named · ❌ does not, or the maker offers none · ❓ we could not confirm. A free plan is ✅ only where nothing is capped. On price, ✅ is $60 a month or less, 🟡 up to $90, ❌ more. Prices are for five people, billed monthly, in US dollars.
+A feature we could not find on the maker's pages counts as missing. With equal weights, or half the points on sharing, the order hardly moves and ScreenPal stays first.
 
-| Tool and plan | Price | Sharing by link (key) | Free plan | A way out | Platforms |
-|---|---|---|---|---|---|
-| **[Cap](https://cap.so/pricing) Pro** | ✅ $60 ($12 a user) | ✅ Unlimited links, any length | 🟡 Personal use only; 25 links a month, 5 minutes each | ✅ Open source; can run on your own server | Mac, Windows, Linux, Chrome |
-| **[ScreenPal](https://screenpal.com/plans) Team Business** | ✅ $60 ($12 a user, 3 or more users) | ✅ Unlimited hosted videos | 🟡 15 minutes a recording; hosted videos given as 10 in one place on its plans page and unlimited in another | ❌ None listed | Windows, Mac, iOS, Android, Chromebook |
-| [Zight](https://zight.com/pricing) Collaborate | 🟡 $75 ($15 a user) | ✅ Unlimited uploads and recording time | 🟡 One user; 5 minutes, 720p, 1 GB | ❌ None listed | Mac, Windows, Chrome, iOS, Android |
-| [Loom](https://www.atlassian.com/software/loom/pricing) Business | 🟡 $90 ($18 a user) | ✅ Unlimited videos and recording time | 🟡 25 recordings, 5 minutes each, up to 10 users | ❌ None listed | Mac, Windows, Chrome, iOS, Android |
-| [Tella](https://www.tella.com/pricing) Pro | ❌ $145 ($29 a user) | ✅ Unlimited videos | ❌ None; 7-day trial | ❌ None listed | Mac, Windows, Chrome |
-| [Screenity](https://screenity.io) Pro | ❓ $10 a month billed yearly; monthly figure not read | 🟡 Link from the editor; up to 2 hours a recording | 🟡 Chrome extension records and downloads; no link | 🟡 Recorder only is open source | Chrome extension and web editor |
-| [Screen Studio](https://screen.studio) | ❌ $145 ($29 each) | 🟡 Links play at 1080p, videos up to 30 minutes | ❌ None | ❌ None listed | Mac only |
-| [OBS Studio](https://obsproject.com) | ✅ $0 | ❌ None listed: it records to a file | ✅ All of it | ✅ Open source | Windows, Mac, Linux |
+Left out: Descript (an editor first; $50 a person for a team of five), Vidyard (for sales teams; from $59) and Camtasia ($15, sharing up to 25 videos). Your computer has a free recorder built in too, but it gives you a file, not a link.
 
-Left out: Kap ([latest release](https://github.com/wulkano/Kap/releases) October 2022); Screencast-O-Matic, now ScreenPal; and ScreenRec, Jam, ClickUp Clips, Camtasia, Descript, Vidyard, Snagit and the recorders built into macOS and Windows.
+Prices are for one person, before tax, from the makers' own pages on 1 January 2027: the yearly plan divided by 12, rounded to the dollar. Paying by the month costs more: $18 for Loom, $12 for ScreenPal and Cap, $29 for Tella and Screen Studio. Download the [scores, features and sources](https://github.com/datasets/comparethe/blob/main/screen-recorder/data/scores.csv).
 
-### Fine print
+## The apps, one by one
 
-- **Cap, the plan:** [pricing](https://cap.so/pricing) calls Free "personal use", and the [commercial licence page](https://cap.so/docs/commercial-license) counts "communication between team members of a company" as commercial use, so we compare Cap Pro ($8.16 a user a month billed yearly).
-- **Cap, running it yourself:** the [licence file](https://github.com/CapSoftware/Cap/blob/main/LICENSE) puts the code under AGPLv3, a free-software licence that "explicitly affirms your unlimited permission to run the unmodified Program", so a company needs no licence from Cap to run the server. The [self-hosting guide](https://cap.so/docs/self-hosting) starts it with one command, lists a secure web address and backups for real use, and says "We do not offer direct support for self-hosted deployments." The desktop app is separate: it "requires a commercial license to be used for commercial purposes", sold at "$29 per license, per year", and this "does not apply to versions of the app you build yourself from our source code, only to binaries that we distribute". So five people self-hosting pay $145 a year for the app, or build it themselves.
-- **ScreenPal:** Team Business is $8 a user a month "paid annually"; the $12 monthly rate is on its [checkout page](https://screenpal.com/subscribe?plan=team_plus). The plans page says all plans include "Create on desktop & mobile"; its answer on Solo plans names Android and iOS.
-- **Loom:** phone apps and Chrome extension are on its [recorder page](https://www.atlassian.com/software/loom/screen-recorder).
-- **Tella:** Pro is $16 a user a month "billed annually"; the [home page](https://www.tella.com) says "$29 billed monthly".
-- **Screenity:** the site shows $10 a month as "$120 billed yearly", and a monthly option whose figure we could not read; no team price. The recorder's [code](https://github.com/alyssaxuu/screenity) is GPLv3.
-- **Screen Studio:** no team price listed; the figure is five personal plans.
-- **OBS Studio:** [GPL-2.0](https://github.com/obsproject/obs-studio).
+### ScreenPal
 
-## What we did not check
+[![ScreenPal's website, January 2027](assets/screens/screenpal.jpg)](screenpal.md)
 
-- How the recordings look, how reliable the apps are, or how hard Cap's server is to run.
-- Screenity's monthly price, and whether ScreenPal's free plan may be used at work.
-- Loom's dollar prices are read from data in its pricing page, not its price table.
-- Whether Cap's commercial licence covers its Chrome extension. We took no legal advice.
-- Taxes, other currencies, and privacy and security claims.
+ScreenPal records, edits and shares from almost anything, phones and Chromebooks included. Its team plan is the cheapest paid plan here and ticks every box we checked. **Watch out:** The team price starts at three people.
 
-## Checked 26 Dec 2026
+[More on ScreenPal: prices, limits and score](screenpal.md)
 
-Every figure comes from the makers' own pages linked on this page, read on this date.
+### Loom
+
+[![Loom's website, January 2027](assets/screens/loom.jpg)](loom.md)
+
+Loom is the best-known name for sending a video in place of a meeting. It does the job on every device, for about twice what ScreenPal charges a team. **Watch out:** Cutting silences and filler words needs the dearer Business + AI plan, $20.
+
+[More on Loom: prices, limits and score](loom.md)
+
+### Tella
+
+[![Tella's website, January 2027](assets/screens/tella.jpg)](tella.md)
+
+Tella is for videos you want to look good: it cuts silences and adds zooms for you, and shares by link. It costs twice as much as ScreenPal's team plan. **Watch out:** No free plan, only a 7-day trial, and $29 if you pay by the month.
+
+[More on Tella: prices, limits and score](tella.md)
+
+### Screenity
+
+[![Screenity's website, January 2027](assets/screens/screenity.jpg)](screenity.md)
+
+Screenity records and edits in your browser, with nothing to install but an extension. The extension is free; links and editing cost $10 a month. **Watch out:** The free extension only saves files to your computer. Sharing by link needs Pro.
+
+[More on Screenity: prices, limits and score](screenity.md)
+
+### Zight
+
+[![Zight's website, January 2027](assets/screens/zight.jpg)](zight.md)
+
+Zight mixes screen videos with screenshots and GIFs, on computers and phones. It does most of what Loom does for $3 a month less. **Watch out:** No automatic zooms listed, and the free plan stops at 5 minutes a recording.
+
+[More on Zight: prices, limits and score](zight.md)
+
+### Cap
+
+[![Cap's website, January 2027](assets/screens/cap.jpg)](cap.md)
+
+Cap is the open-source answer to Loom, at about half the price. You can run the sharing service on your own server if you ever want to leave. **Watch out:** The free plan is for personal use, so work needs Pro.
+
+[More on Cap: prices, limits and score](cap.md)
+
+### Screen Studio
+
+[![Screen Studio's website, January 2027](assets/screens/screen-studio.jpg)](screen-studio.md)
+
+Screen Studio makes polished demos on a Mac, zooming in on your clicks as it goes. It is the one for videos you publish, more than for quick messages. **Watch out:** Mac only, and shared links stop at 30 minutes.
+
+[More on Screen Studio: prices, limits and score](screen-studio.md)
+
+### OBS Studio
+
+[![OBS Studio's website, January 2027](assets/screens/obs-studio.jpg)](obs-studio.md)
+
+OBS Studio is free, open source and made for recording and live streaming. It gives you a file, not a link. **Watch out:** No sharing and no editor: you need another tool for both.
+
+[More on OBS Studio: prices, limits and score](obs-studio.md)
