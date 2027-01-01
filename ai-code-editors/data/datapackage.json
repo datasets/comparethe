@@ -1,0 +1,94 @@
+{
+  "name": "ai-code-editors",
+  "title": "AI code editors compared: price, models and included use",
+  "description": "Plans, prices and included models read from the makers' own pages; model results from the public Terminal-Bench 4.1 leaderboard. Read 1 January 2027. CC0 covers our own compilation and score. The test results are Terminal-Bench's, quoted with attribution.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/ai-code-editors",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plan",
+            "type": "string",
+            "description": "Editor and plan"
+          },
+          {
+            "name": "price_usd_month",
+            "type": "number",
+            "description": "One developer, billed monthly, before tax"
+          },
+          {
+            "name": "our_score",
+            "type": "number",
+            "description": "Our score out of 100: model_points_of_70 + labs_points_of_30"
+          },
+          {
+            "name": "best_model_on_plan",
+            "type": "string",
+            "description": "The model on this plan with the best Terminal-Bench 4.1 result"
+          },
+          {
+            "name": "best_model_terminal_bench_pct",
+            "type": "number",
+            "description": "Share of Terminal-Bench 4.1 attempts solved by that model, in its maker's own agent at the highest setting listed, not in this editor (Copilot Fusion was run in GitHub's own Copilot command line)"
+          },
+          {
+            "name": "model_points_of_70",
+            "type": "number",
+            "description": "70 x result / 71.21, the best result on the leaderboard"
+          },
+          {
+            "name": "strong_labs_of_3",
+            "type": "integer",
+            "description": "How many of Anthropic, OpenAI and Google have a model on the plan that solved at least half the test"
+          },
+          {
+            "name": "labs_points_of_30",
+            "type": "number",
+            "description": "10 for each such lab"
+          },
+          {
+            "name": "included_use",
+            "type": "string",
+            "description": "Agent and chat use the plan price covers; not part of the score"
+          },
+          {
+            "name": "score_if_85_15",
+            "type": "number",
+            "description": "The score if the best model counted for 85 and choice for 15"
+          },
+          {
+            "name": "score_if_50_50",
+            "type": "number",
+            "description": "The score if the two parts counted equally"
+          },
+          {
+            "name": "price_and_plan_sources",
+            "type": "string"
+          },
+          {
+            "name": "test_source",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "plan"
+      }
+    }
+  ]
+}

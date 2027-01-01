@@ -7,6 +7,7 @@
      line:true joins the points that nothing cheaper, or at the same price, beats, and bolds their names. Off by default.
      nudge = pixels sideways, only to part two points that would hide each other.
      phone = another side for the label under 480px wide, or [right, down, "start|middle|end"] in pixels.
+     ticks:[5,10,20,50] with xMin above 0 = a price axis in multiples, for prices that run from a few dollars to hundreds. No free options then.
      sure:false = a figure the page marks as unconfirmed: drawn hollow and left out of the frontier. -->
 <script>
 const CONFIG = {
@@ -45,7 +46,7 @@ const CONFIG = {
 </main>
 <script>
 const C = CONFIG, $ = id => document.getElementById(id), H = 410, L = 56, R = 14, T = 28, B = 44; let W = 640;
-const X = v => L + v / C.xMax * (W - L - R), PX = p => X(p.x) + (p.nudge || 0), Y = v => H - B - (v - C.yMin) / (C.yMax - C.yMin) * (H - T - B);
+const X = v => L + (C.ticks ? Math.log(v / C.xMin) / Math.log(C.xMax / C.xMin) : v / C.xMax) * (W - L - R), PX = p => X(p.x) + (p.nudge || 0), Y = v => H - B - (v - C.yMin) / (C.yMax - C.yMin) * (H - T - B);
 const front = []; let best = -Infinity;
 if (C.line) for (const p of C.points.filter(p => p.sure).sort((p, q) => p.x - q.x || q.y - p.y)) if (p.y > best) { best = p.y; front.push(p); }
 const mark = (g, x, y, hollow) => { const s = `fill="${hollow ? "var(--surface)" : `var(--${g})`}" stroke="${hollow ? `var(--${g})` : "var(--surface)"}" stroke-width="2"`;
@@ -58,7 +59,7 @@ function draw() {
 W = Math.max(300, $("chart").clientWidth);
 let s = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="group" aria-label="${C.heading}.">`;
 for (let v = C.yMin; v <= C.yMax; v += C.yStep) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="tick" x="${L - 18}" y="${Y(v) + 4}" text-anchor="end">${v}${C.yUnit}</text>`;
-for (let v = 0; v <= C.xMax; v += C.xStep) s += `<text class="tick" x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${C.money(v)}</text>`;
+for (const v of C.ticks || Array.from({ length: Math.floor(C.xMax / C.xStep) + 1 }, (_, i) => i * C.xStep)) s += `<text class="tick" x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${C.money(v)}</text>`;
 s += `<text x="0" y="14">${C.yTitle}</text><text x="${W - R}" y="${H - 8}" text-anchor="end">${C.xTitle}</text>`;
 if (front.length > 1) s += `<path class="line" d="M${front.map(p => `${PX(p)} ${Y(p.y)}`).join("L")}"/>`;
 const at = { right: [12, 4, "start"], left: [-12, 4, "end"], above: [0, -13, "middle"], below: [0, 22, "middle"], "above-right": [3, -12, "start"], "below-right": [9, 20, "start"], "above-left": [-3, -12, "end"] };
