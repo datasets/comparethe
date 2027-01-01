@@ -7,7 +7,7 @@ category: "website-builders"
 website: https://wordpress.com/
 price_plan: "WordPress.com Personal"
 price_usd_month_paid_yearly: 4
-our_score: 86.5
+our_score: 86.53
 open_source: true
 score_source: https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv
 screenshot: assets/screens/wordpress-com.jpg

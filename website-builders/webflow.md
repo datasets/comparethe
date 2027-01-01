@@ -7,7 +7,7 @@ category: "website-builders"
 website: https://webflow.com/
 price_plan: "Webflow Premium"
 price_usd_month_paid_yearly: 25
-our_score: 67.4
+our_score: 67.39
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv
 screenshot: assets/screens/webflow.jpg

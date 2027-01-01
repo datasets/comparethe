@@ -9,7 +9,7 @@ hero_image_alt: "Six women seen from behind, seated on swivel chairs at a long t
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Chesapeake_and_Potomac_Telephone_Company._View_of_row_of_operators._View_of_chairs_showing_type_of_chairs_used_by..._-_NARA_-_522875.tif"
 ---
 
-Workflow automation tools watch one app and act in others: a form comes in, a row goes in the spreadsheet, the team is told in chat. Zapier, the best known, costs a team $69 a month. Pabbly Connect costs $16, and Activepieces is free for five people.
+Workflow automation tools watch one app and act in others: a form comes in, a row goes in the spreadsheet, the team is told in chat. Zapier, the best known, costs a team $69 a month. Pabbly Connect costs $16, Make a little less, and Activepieces is free for five people.
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
@@ -22,8 +22,8 @@ The first $16 lifts the score from 78 to 93. Only Zapier Team scores higher, for
 | Tool and plan | Price a month | Our score | Everyday apps | All apps | Can five people build? | When a run fails | Use included |
 |---|---|---|---|---|---|---|---|
 | <span style={{ whiteSpace: "nowrap" }}>[Zapier Team](zapier.md)</span> | $69 | 100 | 25 of 25 | 10,000+ | Yes | Retries and emails | 2,000 steps |
-| <span style={{ whiteSpace: "nowrap" }}>[Make Core](make.md)</span> | $9 or $11 | 93 | 25 of 25 | 3,500+ | Yes | Retries and emails | 10,000 steps |
-| **<span style={{ whiteSpace: "nowrap" }}>[Pabbly Connect Standard](pabbly-connect.md)</span>** | **$16** | **93** | 25 of 25 | 2,000+ | Yes | Retries and emails | 10,000 steps |
+| **<span style={{ whiteSpace: "nowrap" }}>[Make Core](make.md)</span>** | **$9 or $11** | **93** | 25 of 25 | 3,500+ | Yes | Retries and emails | 10,000 steps |
+| <span style={{ whiteSpace: "nowrap" }}>[Pabbly Connect Standard](pabbly-connect.md)</span> | $16 | 93 | 25 of 25 | 2,000+ | Yes | Retries and emails | 10,000 steps |
 | <span style={{ whiteSpace: "nowrap" }}>[Integrately Growth](integrately.md)</span> | $99 | 85 | 25 of 25 | 1,500+ | Yes | Retries and emails | 30,000 steps |
 | <span style={{ whiteSpace: "nowrap" }}>[Zoho Flow Professional](zoho-flow.md)</span> | $41 | 81 | 22 of 25 | 1,000+ | Yes | Retries and emails | 10,000 steps |
 | <span style={{ whiteSpace: "nowrap" }}>[Power Automate Premium](power-automate.md)</span> | $75 | 81 | 22 of 25 | 1,000+ | Yes | Retries and emails | 40,000 actions a day each |
@@ -38,10 +38,10 @@ Everyday apps are 25 common ones, such as Gmail, Slack, Excel, HubSpot and Shopi
 
 ## Which one?
 
-- **To pay nothing:** [Activepieces](https://www.activepieces.com/pricing). Five people can build, with 1,000 runs a month. First [check that your apps are there](https://www.activepieces.com/pieces): it has about 770. If you outgrow the free plan, $16 buys 10,000 runs.
-- **If Activepieces lacks one of your apps:** [Pabbly Connect](https://www.pabbly.com/connect/), $16, or [Make](https://www.make.com/en/pricing), $9 or $11. Pabbly needs a year's payment, $192, for more than one person to build.
+- **To pay nothing:** [Activepieces](https://www.activepieces.com/pricing). Five people can build, with 1,000 runs a month. First [check that your apps are there](https://www.activepieces.com/pieces): it has about 770. Past 1,000 runs, its next plan is $16.
+- **If Activepieces lacks one of your apps:** [Make](https://www.make.com/en/pricing), over 3,000 apps. Its pages say $9 or $11, so check, but either is less than [Pabbly Connect](https://www.pabbly.com/connect/) at $16, which scores the same and must be paid as $192 for the year.
 - **If you use unusual apps:** [Zapier](https://zapier.com/pricing). It connects over 10,000. One person pays $39 for 1,500 steps, a team $69.
-- **If someone on the team writes code:** [n8n](https://n8n.io/pricing/), about $21, or free on your own server.
+- **If someone on the team writes code:** [n8n](https://n8n.io/pricing/), about $21, or free on your own server without the sharing features.
 - **If you live in Microsoft 365:** [Power Automate](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing). Your licence [already covers](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs) workflows between its standard apps. Others take Premium, $15 for each person who builds.
 
 Count your steps before you choose. Activepieces and n8n count a whole run as one. The others count each action, so 400 runs of a workflow with three actions use about 1,200, and 1,600 at Make, which counts the first step too. Make's free plan stops at 1,000.
@@ -55,9 +55,9 @@ The score is for a team of up to five with no developer. It counts what each mak
 - **Five people can build (20):** on the plan priced.
 - **When a run fails (20):** half if it can try again by itself, half if it can email you without your building anything. Most make you switch retrying on.
 
-Gaps of two or three points are too small to matter. With other sensible weights the top three stay the same.
+Gaps of two or three points are too small to matter. With equal weights, or 40 points for everyday apps, the top three stay the same.
 
-[BenchTruth](https://benchtruth.com/reliability) ran Zapier and Make side by side in 2026. A typical delivery took 4 seconds on Zapier and 1 on Make.
+One test site, [BenchTruth](https://benchtruth.com/reliability), timed them in 2026: a typical run took 4 seconds on Zapier and 1 on Make.
 
 Left out: IFTTT, whose handling of failures we could not confirm; [Relay.app](https://relay.app/), which shut down in September 2026; [Pipedream](https://pipedream.com/docs/workflows), which closed its workflows in December; and [Val Town](https://blog.val.town/winding-down), which closes this month.
 

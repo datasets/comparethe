@@ -7,7 +7,7 @@ category: "website-builders"
 website: https://ghost.org/
 price_plan: "Ghost(Pro) Starter"
 price_usd_month_paid_yearly: 15
-our_score: 67.2
+our_score: 67.25
 open_source: true
 score_source: https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv
 screenshot: assets/screens/ghost.jpg

@@ -13,9 +13,9 @@ A website builder lets you make and run a site without a server of your own. For
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Above $4 a month, paying more buys no higher score. WordPress.com at $4 is level with Squarespace at $19 and Ghost at $29, and above Webflow at $25.
+Above $4 a month, paying more buys almost no extra score. WordPress.com at $4 is level with Squarespace at $19 and Ghost at $29, and above Webflow at $25.
 
-<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "450px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "470px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 <div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
@@ -47,7 +47,7 @@ Be careful with [Hostinger](https://www.hostinger.com/website-builder). Its $2 a
 
 ## About the scores
 
-We did not build a site with each one. The score joins one measurement to two facts from the makers' own pages:
+We did not build a site with each one. The score joins one measurement to two facts from the makers' own pages (for Weebly's export, Square's forum):
 
 - **Speed for real visitors (50 points):** the share of sites that pass, from the [HTTP Archive Technology Report](https://httparchive.org/reports/techreport/landing), which uses Google's [Chrome UX Report](https://developer.chrome.com/docs/crux/methodology) (CC BY 4.0). It covers from 2,500 sites on Hostinger to 157,000 on Wix. It measures what people built, so their pictures count as much as the builder.
 - **You can take your blog posts with you (30):** a tool from the maker saves them as a file or sends them to another host. Hostinger gets half, because its help says some posts may need copying by hand. Wix gets none: it has only [another company's app](https://www.wix.com/app-market/builds-by-luke-site-data-backup-export) for this.
@@ -55,7 +55,7 @@ We did not build a site with each one. The score joins one measurement to two fa
 
 Gaps of two or three points are too small to matter. With equal weights, or 70 points for speed, WordPress.com, Squarespace and Ghost's $29 plan still lead. On speed alone Wix is first. On desktop computers the order changes: Wix and Framer are at the top and WordPress.com drops to 65%.
 
-Not counted: looks, ease of use, shops and support. Free plans are not shown, because they don't let you use your own domain.
+Not counted: looks, ease of use, shops and support. These builders' free plans are not shown, because they don't let you use your own domain.
 
 Left out: [Jimdo](https://www.jimdo.com/pricing/), $12, whose sites are the fastest we saw at 93%, because we could not confirm how you get your posts out; GoDaddy, whose prices we could not confirm; and WordPress on a host of your own, where price and speed depend on the host.
 

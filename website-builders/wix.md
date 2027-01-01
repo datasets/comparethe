@@ -7,7 +7,7 @@ category: "website-builders"
 website: https://www.wix.com/
 price_plan: "Wix Light"
 price_usd_month_paid_yearly: 17
-our_score: 61.1
+our_score: 61.11
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv
 screenshot: assets/screens/wix.jpg

@@ -7,7 +7,7 @@ category: "website-builders"
 website: https://www.framer.com/
 price_plan: "Framer Basic"
 price_usd_month_paid_yearly: 10
-our_score: 66.4
+our_score: 66.39
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv
 screenshot: assets/screens/framer.jpg

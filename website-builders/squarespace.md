@@ -7,7 +7,7 @@ category: "website-builders"
 website: https://www.squarespace.com/
 price_plan: "Squarespace Basic"
 price_usd_month_paid_yearly: 19
-our_score: 86.4
+our_score: 86.38
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv
 screenshot: assets/screens/squarespace.jpg

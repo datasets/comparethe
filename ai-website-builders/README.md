@@ -1,7 +1,7 @@
 ---
-title: "AI website builders compared: Wix, WordPress.com, Lovable and more"
-description: "Our pick for one person's small site: WordPress.com Personal, $9 a month with its AI builder. Wix, Relume, Framer, Lovable, Hostinger and Squarespace compared on price and AI allowance. Checked 26 December 2026."
-date: 2026-12-26
+title: "AI website builders compared: Wix, Framer, Lovable and more"
+description: "Wix, Framer, Webflow, WordPress.com, Squarespace, Hostinger and Lovable on one chart: price, speed for real visitors and our score, for a small site built by describing it. January 2027."
+date: 2027-01-01
 created: 2024-12-06
 source: https://github.com/datasets/comparethe/tree/main/ai-website-builders
 hero_image: assets/hero.jpg
@@ -9,72 +9,120 @@ hero_image_alt: "Black-and-white photograph of a print worker in a dust coat tri
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Een_zetterijmedewerker_van_dagblad_De_Telegraaf_zaagt_de_regels_met_machinezet,_Bestanddeelnr_252-0358.jpg"
 ---
 
-AI website builders turn a written description into a working website, then let you change it by asking. This page is for one person or a small business that wants a small site on its own domain and does not write code.
+An AI website builder makes a site from your description, then changes it when you ask. With your own domain, they cost from $2 to $21 a month, paid yearly.
 
-## Our pick
+<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-**[WordPress.com](https://wordpress.com/ai-website-builder/)**, Personal plan, $9 a month billed monthly ($4 a month billed yearly). It is the lowest month-by-month price we found (Framer and Hostinger also sell by the month, at prices we could not confirm), the first build is not metered, and the plan then carries 10,000 AI credits a month (credits are the units these makers meter AI work in). WordPress.com's [credits guide](https://wordpress.com/support/ai/ai-credits/) says "a quick text edit uses a few credits", and its builder page says you can "export your full site anytime". It does not give you a free try: the AI builder needs a paid plan, refundable within seven days on monthly billing. Nor does the monthly plan include a domain name: its price list gives a .com at $13 a year, or you can connect one bought elsewhere at no charge ([domain prices](https://wordpress.com/support/domains/domain-pricing-and-available-tlds/?currency=USD), [domains guide](https://wordpress.com/support/domains/)). Wix, the best-known rival, costs $24 a month and its sites cannot leave Wix.
+Ten dollars is enough. Framer at $10 scores level with Webflow at $15 and Wix at $17. Lovable, the best-known of the new AI ones, costs the most and scores the least for a plain site: only 20% of its sites pass Google's speed test.
 
-- **If you want to see a published site before paying:** [Wix](https://www.wix.com/ai-website-builder). Its free plan publishes, with Wix ads, and chatting with its building agent, Aria, uses no credits. Light, $24 a month, adds your domain but cannot take online payments. [Relume](https://www.relume.ai/pricing) also publishes free, with a Relume badge, and its hosting is $16 a month, but it does not say how much AI its paid plans include.
-- **If you want to own the code:** [Lovable](https://lovable.dev/pricing), Pro, $25 a month, says "you own your code", but is built mainly for web apps.
-- **If you will pay for four years at once:** [Hostinger](https://www.hostinger.com/ai-website-builder), Premium, $143.52 for 48 months, with 250 AI credits given once.
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "430px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-What would change the pick: needing to try the AI before paying, which points to Wix, or changes that cost far more than "a few" credits each.
+<div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
-## What we compared on
+| Builder and plan | Price a month, paid yearly | Our score | Sites that pass the speed test | Can you take the site away? | Edit by hand? | Live site before you pay? | AI included |
+|---|---|---|---|---|---|---|---|
+| <span style={{ whiteSpace: "nowrap" }}>[Wix Light](wix.md)</span> | $17 | 81 | 82% | Part of it | Yes | Yes | Chat is free; some tools use credits |
+| <span style={{ whiteSpace: "nowrap" }}>[Webflow Basic](webflow.md)</span> | $15 | 79 | 75% | Part of it | Yes | Yes | Not stated for one site |
+| **<span style={{ whiteSpace: "nowrap" }}>[Framer Basic](framer.md)</span>** | **$10** | **78** | 73% | Part of it | Yes | Yes | 1,000 credits a month |
+| **<span style={{ whiteSpace: "nowrap" }}>[WordPress.com Personal](wordpress-com.md)</span>** | **$4** | **71** | 73% | Yes | Yes | No | 10,000 credits a month |
+| <span style={{ whiteSpace: "nowrap" }}>[Squarespace Basic](squarespace.md)</span> | $19 | 68 | 73% | Part of it | Yes | Preview or trial | 10 credits, once |
+| <span style={{ whiteSpace: "nowrap" }}>[Hostinger Premium](hostinger.md)</span> | $2 for 4 years, then $11 | 62 | 49% | Yes | Text and code only | Preview or trial | 250 credits, once |
+| <span style={{ whiteSpace: "nowrap" }}>[Lovable Pro](lovable.md)</span> | $21 | 52 | 20% | Yes | Text and code only | Preview or trial | 100 credits a month |
 
-1. **Price** for one site on your own domain, one person, billed monthly.
-2. **AI included on that plan** (the key one): whether the plan's AI covers building a small site and changing it month after month, by the maker's own figures.
-3. **Free plan:** whether you can build and publish before paying.
-4. **Moving out:** whether you can take the site or its code elsewhere.
+</div>
 
-## WordPress.com vs Wix
+## Which one?
 
-| | WordPress.com Personal | Wix Light |
-|---|---|---|
-| **Price** | $9/mo; $4/mo billed yearly | $24/mo; $17/mo billed yearly |
-| **AI included** | First build uses no credits; then 10,000 a month; 100,000 more for $10 | Chatting with Aria uses no credits; image generation and some other tools do |
-| **Before paying** | No AI builder on the free plan; 7-day refund on monthly plans | Free plan publishes, with Wix ads |
-| **Moving out** | "Export your full site anytime" | Site "must run on Wix's servers" |
-| **Selling online** | The builder can make a store with the WooCommerce plugin; fees not checked | Not on Light; Core, $36/mo, is the first plan that takes payments |
+- **For most small sites:** [Framer](https://www.framer.com/pricing), $10. Build it and put it online free, then pay when you want your own domain. The free plan is for non-commercial sites.
+- **To pay the least, or be free to leave:** [WordPress.com](https://wordpress.com/ai-website-builder/), $4. You can move the site to any other WordPress host. You pay before you can try the AI.
+- **If you expect to keep chatting with the AI:** [Wix](https://www.wix.com/ai-website-builder), $17. Talking to its assistant uses no credits, and its sites are the fastest here.
+- **If you want an app, not just a site:** [Lovable](https://lovable.dev/pricing), $21. Members' areas and booking tools are what it is for.
 
-**Deciding factor: price and the way out.** WordPress.com costs $15 a month less and lets you take the site away. Choose Wix if you will not pay before seeing a published site.
+Be careful with [Hostinger](https://www.hostinger.com/ai-website-builder). Its $2 a month is $96 paid today for four years, with 250 AI credits once.
 
-## All options
+## Newer builders we could not score
 
-Prices are for one site on your own domain, one person, billed monthly, in US dollars, before tax. Price: ✅ under $20 billed monthly; 🟡 $20 to $30, or less only by paying a year or more ahead. AI: ✅ the maker's own words or example show it covers a small site; 🟡 an allowance the maker does not size, or a one-time grant with other AI help included; ❌ a small one-time grant alone. Elsewhere ✅ yes, 🟡 in part, ❌ no. ❓ the maker's pages do not say, or disagree.
+These have no published speed figure, so they have no score.
 
-| Tool | Price | AI included (key) | Free plan | Moving out |
-|---|---|---|---|---|
-| **[WordPress.com](https://wordpress.com/pricing/)** | ✅ $9/mo Personal | ✅ First build unmetered; 10,000 credits a month, "a few" per quick text edit | 🟡 The free plan publishes on a wordpress.com address with ads, but without the AI builder; 7-day refund on monthly plans | ✅ "Export your full site anytime" |
-| [Relume](https://www.relume.ai/pricing) | ✅ $16/mo Launch hosting | 🟡 Free plan has "enough monthly AI usage to build a full website"; amounts for changes and for paid plans not given | ✅ Publishes, with a Relume badge | 🟡 Exports to Figma, Webflow or React |
-| [Wix](https://www.wix.com/plans) | 🟡 $24/mo Light | ✅ Aria chat uses no credits; other AI tools do | ✅ Publishes, with Wix ads | ❌ Must stay on Wix's servers |
-| [Lovable](https://lovable.dev/pricing) | 🟡 $25/mo Pro | ✅ 100 credits a month, plus 5 a day; a landing page costs 1.7 | 🟡 5 credits a day, up to 30 a month; publishing is invite-only, up to 10 people | ✅ "You own your code" |
-| [Hostinger](https://www.hostinger.com/ai-website-builder) | 🟡 $2.99/mo Premium, paid as $143.52 for 48 months | 🟡 250 credits, once, for building by prompt; AI help in its drag-and-drop builder is included | ❌ No free plan; a free trial | ✅ Code export included |
-| [Framer](https://www.framer.com/pricing) | 🟡 $10/mo Basic, billed yearly | 🟡 1,000 credits a month; cost per prompt not given | 🟡 Framer address, 500 credits; "ideal for non-commercial use" | ❓ Framer's help pages disagree |
-| [Squarespace](https://www.squarespace.com/pricing) | ❓ $25/mo Basic, our reading of a range | ❌ 10 credits, once | ❌ 14-day trial; paid plan to publish | 🟡 Some content, as a WordPress file |
+<div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
-Left out: [v0](https://v0.app/pricing) (built for web apps; Plus is $30 a user a month, shown as cut from $90), Durable, 10Web and Bolt (pricing pages read, not compared); Webflow and GoDaddy (not looked at).
+| Builder and plan | Price a month, paid yearly | Live site before you pay? | Can you take the site away? |
+|---|---|---|---|
+| [10Web](https://10web.io/pricing-platform/) AI Starter | $14 | [Yes](https://10web.io/ai-website-builder/) | Yes, it is WordPress |
+| [Base44](https://base44.com/pricing) Starter | $16 | [Yes](https://docs.base44.com/Getting-Started/Quick-start-guide.md) | From the $40 plan |
+| [B12](https://www.b12.io/pricing/) Website | $20 | [Yes](https://www.b12.io/pricing/) | [As code](https://support.b12.io/en/what-happens-if-you-leave-b12), for a developer to rebuild |
+| [Durable](https://durable.com/pricing) Launch | $22 | A private preview | Not stated |
+| [bolt.diy](https://github.com/stackblitz-labs/bolt.diy), open source | Free, plus your own AI bill | Runs on your computer | Yes |
 
-### Fine print
+</div>
 
-- **WordPress.com:** the credits guide lists "building your site for the first time with the AI website builder" among things that use no credits, though the pricing page says of the builder "usage limits apply". When credits run out the agent pauses until the monthly reset. Monthly plans "do not include a free domain name". Every paid plan can install plugins, WooCommerce included.
-- **Wix:** the monthly rates ($24 Light, $36 Core) are in [Wix's cost guide](https://www.wix.com/blog/how-much-is-a-wix-website). [Its guide to the builder](https://www.wix.com/blog/how-much-does-wix-harmony-cost) says Aria "helps you generate pages, sections, text, images" and "Chatting with Aria doesn't use AI credits", but [its help centre](https://support.wix.com/en/article/about-ai-credits) reserves the right to change which AI tools use credits. [Hosting](https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere).
-- **Lovable** is built mainly for web apps; the 1.7-credit landing page, with images, is its own example.
-- **Hostinger:** "All plans are paid upfront", with a 30-day money-back guarantee. Premium has no online store and renews at $10.99 a month, billed 12 months at a time. The free trial needs no card; credit top-ups and a 1-month term are in [its help article on credits](https://www.hostinger.com/support/hostinger-credits-how-the-shared-balance-works/).
-- **Framer:** "$10 per month billed yearly" is from [Framer's own comparison](https://www.framer.com/compare/framer-vs-webflow); Basic stops at 30 pages. One help page says ["Framer does not offer HTML export for self-hosting"](https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/); another says you can ["download these files at any time"](https://www.framer.com/help/articles/porting-your-data-from-framer/) and move them.
-- **Squarespace:** [its cost guide](https://www.squarespace.com/blog/how-much-does-a-website-cost) gives "$25 to $139 per month when billed monthly"; we take the bottom to be Basic. "Your site is private during your trial". [Export limits](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content).
+## About the scores
 
-## What we did not check
+We did not build a site with each one, and the score does not say how good the AI's designs look. It joins one measurement to three facts from the makers' own pages:
 
-- How good the sites are, or how easy the builders are to use: nothing was tested.
-- What a typical change costs in credits on WordPress.com, Framer or Relume's paid plans, and whether Framer's free 500 credits are monthly or once.
-- Framer's price billed monthly and which of its export statements is right; Squarespace's dollar price for Basic billed monthly.
-- Hostinger's prices for terms shorter than 48 months, and whether its free trial can publish.
-- Which plan Relume's export needs, and store or payment fees anywhere.
+- **Speed for real visitors (35 points):** the share of each platform's sites that passed Google's [Core Web Vitals](https://web.dev/articles/vitals) on phones in November 2026, from the [HTTP Archive Technology Report](https://httparchive.org/reports/techreport/landing), which uses Google's [Chrome UX Report](https://developer.chrome.com/docs/crux/methodology) (CC BY 4.0). It covers every site on the platform, and most were not built by AI.
+- **Taking your site away (25):** all of it earns 25, part of it half.
+- **Editing by hand without using up AI credits (20):** a visual editor earns 20, text or code only earns half.
+- **A live site before you pay (20):** a preview or a trial earns half.
 
-See also: [website builders](https://datahub.io/compare/website-builders), which compares the ordinary plans for a small site with a blog and reaches the same pick, WordPress.com Personal.
+Gaps of two or three points are too small to matter. With equal weights the same three lead. Count freedom to leave for most, 40 points, and WordPress.com comes first.
 
-## Checked 26 Dec 2026
+Prices are for one site on your own domain, in US dollars before tax, from the makers' pages on 1 January 2027: the yearly plan divided by 12, except Hostinger's four-year one. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/ai-website-builders/data/scores.csv). For builders without the AI, see [website builders compared](https://datahub.io/compare/website-builders).
 
-Every figure comes from the makers' own pages linked on this page, read on this date.
+## The builders, one by one
+
+Best score first.
+
+### Wix
+
+[![Wix's website, January 2027](assets/screens/wix.jpg)](wix.md)
+
+Wix's sites are the fastest here for real visitors. You chat with its assistant to build the site, then drag things around yourself. **Watch out:** The site has to stay on Wix.
+
+[More on Wix: prices, limits and score](wix.md)
+
+### Webflow
+
+[![Webflow's website, January 2027](assets/screens/webflow.jpg)](webflow.md)
+
+Webflow's AI gives you a first draft, and a full design tool to finish it with. It suits people who care about the details. **Watch out:** The $15 plan has no blog; with one, it is $25.
+
+[More on Webflow: prices, limits and score](webflow.md)
+
+### Framer
+
+[![Framer's website, January 2027](assets/screens/framer.jpg)](framer.md)
+
+Framer builds good-looking small sites from a description, and keeps everything editable on a canvas. It is the cheapest of the three that lead. **Watch out:** You can take your content away, but not the site itself.
+
+[More on Framer: prices, limits and score](framer.md)
+
+### WordPress.com
+
+[![WordPress.com's website, January 2027](assets/screens/wordpress-com.jpg)](wordpress-com.md)
+
+WordPress.com's AI builds an ordinary WordPress site, which you can move to any other WordPress host. **Watch out:** You have to pay before you can use the AI.
+
+[More on WordPress.com: prices, limits and score](wordpress-com.md)
+
+### Squarespace
+
+[![Squarespace's website, January 2027](assets/screens/squarespace.jpg)](squarespace.md)
+
+Squarespace asks a few questions and arranges one of its templates for you. The AI is a starting point more than a helper you keep talking to. **Watch out:** Basic comes with 10 AI credits, once.
+
+[More on Squarespace: prices, limits and score](squarespace.md)
+
+### Hostinger
+
+[![Hostinger's website, January 2027](assets/screens/hostinger.jpg)](hostinger.md)
+
+Hostinger is the cheapest to start, and lets you download the code of what its AI builds. **Watch out:** The $2 means $96 today, for four years.
+
+[More on Hostinger: prices, limits and score](hostinger.md)
+
+### Lovable
+
+Lovable writes real code, so it can build more than a website: a booking tool, say, or a members' area. For a plain site that is more than you need. **Watch out:** Only 20% of its sites pass the speed test.
+
+[More on Lovable: prices, limits and score](lovable.md)

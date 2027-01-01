@@ -30,7 +30,7 @@ Hostinger is the cheapest to start, at $2 a month, if you pay for four years at 
 
 ## Good for
 
-- $96 covers four years.
+- $96 covers four years. The $2.99 in the picture is for a dearer plan.
 - You can [share the account](https://www.hostinger.com/support/1583777-how-to-share-access-to-your-account-at-hostinger/) with someone else.
 
 ## Watch out for
