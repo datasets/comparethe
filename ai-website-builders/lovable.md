@@ -22,7 +22,7 @@ Lovable writes real code, so it can build more than a website: a booking tool, s
 | **Our score** | 62 out of 100 |
 | **Sites that pass the speed test** | 20% |
 
-[Website](https://lovable.dev/) · [Prices](https://docs.lovable.dev/features/website-access.md)
+[Website](https://lovable.dev/) · [Prices](https://docs.lovable.dev/introduction/subscription-plans.md)
 
 ## Good for
 

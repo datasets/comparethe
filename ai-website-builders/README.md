@@ -33,7 +33,7 @@ Ten dollars buys as good a score as any: Framer at $10 is level with Webflow at 
 
 ## Which one?
 
-- **For most small sites:** [Framer](https://www.framer.com/pricing), $10. Build it and put it online free, then pay when you want your own domain. WordPress.com is $6 less and as fast, but you pay before you can try it.
+- **For most small sites:** [Framer](https://www.framer.com/pricing), $10. Build it and put it online free if it is non-commercial, then pay when you want your own domain. WordPress.com is $6 less and as fast, but you pay before you can try it.
 - **To pay the least, or be free to leave:** [WordPress.com](https://wordpress.com/ai-website-builder/), $4. You can move the site to any other WordPress host. You pay before you can try the AI.
 - **If speed matters most:** [Wix](https://www.wix.com/ai-website-builder), $17. More of its sites pass the speed test than any other here.
 - **If you want an app, not just a site:** [Lovable](https://lovable.dev/pricing), $21.
@@ -52,7 +52,7 @@ Too few of their sites have been measured for speed, or none, so they have no sc
 | [Base44](https://base44.com/pricing) Starter | $16 | [Yes](https://docs.base44.com/Getting-Started/Quick-start-guide.md) | From the $40 plan |
 | [B12](https://support.b12.io/en/b12-website-subscription-plans-and-pricing) Website | $20 | [Yes](https://www.b12.io/pricing/) | [As code](https://support.b12.io/en/what-happens-if-you-leave-b12), for a developer to rebuild |
 | [Durable](https://durable.com/pricing) Launch | $22 | A private preview | Not stated |
-| [Bolt](https://bolt.new/pricing) Pro | $25 paid monthly | Yes | Yes, as code; there is an [open source version](https://github.com/stackblitz-labs/bolt.diy) |
+| [Bolt](https://bolt.new/pricing) Pro | [$18](https://support.bolt.new/account/billing.md) | [Yes](https://support.bolt.new/bolt-cloud/hosting/publish.md) | [Yes, as code](https://support.bolt.new/managing-projects/projects-files.md); there is an [open source version](https://github.com/stackblitz-labs/bolt.diy) |
 
 </div>
 
@@ -109,7 +109,7 @@ WordPress.com's AI builds an ordinary WordPress site, which you can move to any 
 
 [![Squarespace's website, January 2027](assets/screens/squarespace.jpg)](squarespace.md)
 
-Squarespace's AI makes a polished first version from a few questions, and you can [ask it for changes](https://www.squarespace.com/websites/ai-website-builder) afterwards. **Watch out:** Basic comes with 10 AI credits, once.
+Squarespace's AI makes a polished first version from your description, and you can [ask it for changes](https://www.squarespace.com/websites/ai-website-builder) afterwards. **Watch out:** Basic comes with 10 AI credits, once.
 
 [More on Squarespace: prices, limits and score](squarespace.md)
 

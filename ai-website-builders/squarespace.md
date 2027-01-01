@@ -13,7 +13,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/ai-website-builde
 screenshot: assets/screens/squarespace.jpg
 ---
 
-Squarespace's AI makes a polished first version from a few questions, and you can [ask it for changes](https://www.squarespace.com/websites/ai-website-builder) afterwards.
+Squarespace's AI makes a polished first version from your description, and you can [ask it for changes](https://www.squarespace.com/websites/ai-website-builder) afterwards.
 
 ![Squarespace's website, January 2027](assets/screens/squarespace.jpg)
 
