@@ -19,8 +19,8 @@ Paying buys nothing in this score. The free, open source apps lead because they 
 
 | App | Price for five habits | Our score | Runs on | Your data, by the maker's word | Can you export it? | Goals like three times a week? |
 |---|---|---|---|---|---|---|
-| **<span style={{ whiteSpace: "nowrap" }}>[Table Habit](table-habit.md)</span>** | **Free** | **100** | iPhone, Android, computer | Nothing collected, no account | Yes | Yes |
 | **<span style={{ whiteSpace: "nowrap" }}>[Loop Habit Tracker](loop.md)</span>** | **Free** | **100** | Android | Nothing collected, no account | Yes | Yes |
+| **<span style={{ whiteSpace: "nowrap" }}>[Table Habit](table-habit.md)</span>** | **Free** | **100** | iPhone, Android, computer | Nothing collected, no account | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[HabitKit](habitkit.md)</span> | Free up to 4 | 87 | iPhone, Android | Use or crash reports, no account | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[Streaks](streaks.md)</span> | $6, once | 87 | iPhone, Apple Watch, Mac | Use or crash reports, no account | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[HabitNow](habitnow.md)</span> | Not stated | 87 | Android | Use or crash reports, no account | Yes | Yes |
@@ -58,14 +58,6 @@ Prices are in US dollars before tax, from the makers' pages on 1 January 2027. S
 
 Best score first.
 
-### Table Habit
-
-[![Table Habit's website, January 2027](assets/screens/table-habit.jpg)](table-habit.md)
-
-Table Habit is free and open source, and the only app here that scores full marks and runs on an iPhone. It shows your habits as a grid of days. **Watch out:** It is little known, and made mostly by one person.
-
-[More on Table Habit: price, privacy and score](table-habit.md)
-
 ### Loop Habit Tracker
 
 [![Loop Habit Tracker's website, January 2027](assets/screens/loop.jpg)](loop.md)
@@ -73,6 +65,14 @@ Table Habit is free and open source, and the only app here that scores full mark
 Loop Habit Tracker is the best-known free one on Android, open source since 2014. Each habit gets a score that dips when you miss a day, and doesn't start again from zero. **Watch out:** There is no iPhone version.
 
 [More on Loop Habit Tracker: price, privacy and score](loop.md)
+
+### Table Habit
+
+[![Table Habit's website, January 2027](assets/screens/table-habit.jpg)](table-habit.md)
+
+Table Habit is free and open source, and the only app here that scores full marks and runs on an iPhone. It shows your habits as a grid of days. **Watch out:** It is little known, and made mostly by one person.
+
+[More on Table Habit: price, privacy and score](table-habit.md)
 
 ### HabitKit
 
