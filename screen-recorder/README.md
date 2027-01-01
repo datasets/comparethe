@@ -31,7 +31,7 @@ Past $8, paying more buys little. Most paid plans score between 88 and 94, and g
 | <span style={{ whiteSpace: "nowrap" }}>[Zight Collaborate](zight.md)</span> | $12 | 88 | Neither | No limits |
 | <span style={{ whiteSpace: "nowrap" }}>[Screen Studio](screen-studio.md)</span> | $9 | 80 | Both | Links up to 30 minutes |
 | **<span style={{ whiteSpace: "nowrap" }}>[ScreenPal Free](screenpal.md)</span>** | **$0** | **58** | Neither | 15 minutes each, 10 hosted |
-| <span style={{ whiteSpace: "nowrap" }}>[Loom Starter (free)](loom.md)</span> | $0 | 52 | Neither | 5 minutes each, 25 in all |
+| <span style={{ whiteSpace: "nowrap" }}>[Loom Starter (free)](loom.md)</span> | $0 | 53 | Neither | 5 minutes each, 25 in all |
 | <span style={{ whiteSpace: "nowrap" }}>[OBS Studio](obs-studio.md)</span> | $0 | None | No editor | Files only, no links |
 
 </div>

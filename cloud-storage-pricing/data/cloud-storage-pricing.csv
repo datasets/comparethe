@@ -1,18 +1,11 @@
-Provider,Storage Price ($/TB),Download Price ($/TB),URL,Notes
-IDrive e2,5,0,,$0 for download bandwidth - 1:3 upload:download ratio allowed <- questionable data privacy - custom domains offered - has audit logging - supports event notifications with AWS SQS - $0.01/GB overage on bandwidth - has replication
-Backblaze B2,6,0,,$0 for download bandwidth if through Worker (or $0.01/GB past a 1:3 upload:download ratio) <- decent data privacy record - no custom domains - has audit logging - has replication
-Vultr,18,10,https://www.vultr.com/products/object-storage/#pricing,$0.01/GB for download <-
-Wasabi,6.9,0,,$0 for download bandwidth - 1:1 and billed for 90 days <- has audit logging - no custom domains - min object size billed at 4 kilobytes
-Storj,4,7,,$0.007/GB for download <- not good for small files due to segment pricing
-Scaleway,13,11,https://www.scaleway.com/en/pricing/storage/,"$0.011/GB for download <- estimate, had to do EUR to USD conversion"
-Cloudflare R2,15,0,,"$0.00/GB for download, $4.50 / million for uploads and $0.36 / million for downloads requests"
-DigitalOcean,20,10,,$0.01/GB for download
-Google GCS,20,80,https://cloud.google.com/storage/pricing#network-egress,$0.08/GB for download (best case) <-
-IBM Storage,20.9,50,https://cloud.ibm.com/objectstorage/create#pricing,$0.05/GB for download (best case) <-
-Amazon AWS S3,21,50,https://aws.amazon.com/s3/pricing/,$0.05/GB for download (best case) <-
-Oracle Cloud,25.5,8.5,https://www.oracle.com/cloud/storage/pricing/,"$0.0085/GB for download, $0 for download bandwidth if through Worker <-"
-Alibaba Cloud,17.3,94,https://www.alibabacloud.com/en/product/oss/pricing?_p_lc=1#tab1-1,"$0.094/GB for download (best case during peak), assuming Beijing <-"
-Akamai Linode,20,5,,$0.005/GB for download
-OVH Object,8,11,,$0.011/GB for download
-Hetzner,5.3,1.06,,"$0.00106/GB for download after 1:1 ratio <- estimate, had to do EUR to USD conversion - min object size billed at 64 kilobytes"
-Telnyx Cloud,23,0,https://telnyx.com/the-better-amazon-s3-alternative,$0.00/GB for download - does not supported presigned URLs due to crazy bad auth design choice <-
+service,price_usd_month,our_score,uptime_points_of_40,protection_points_of_40,regions_points_of_20,uptime_promise_pct,versioning,object_lock,lifecycle_rules,s3_api,us,europe,asia_pacific,downloads,score_if_60_25_15,score_if_25_60_15,sources,checked
+IDrive e2,6.95,90.0,30.0,40.0,20.0,99.9,yes,yes,yes,yes,yes,yes,yes,Free up to 3 times what you store,85.0,93.8,https://www.idrive.com/s3-storage-e2/pricing https://www.idrive.com/terms_sla https://www.idrive.com/s3-storage-e2/faq-buckets https://www.idrive.com/s3-storage-e2/s3-compatible-api,2027-01-01
+Tigris,19.9,90.0,30.0,40.0,20.0,99.9,yes,yes,yes,yes,yes,yes,yes,Free,85.0,93.8,https://www.tigrisdata.com/pricing/ https://www.tigrisdata.com/docs/legal/sla/ https://www.tigrisdata.com/docs/api/s3/ https://www.tigrisdata.com/docs/buckets/object-lock/,2027-01-01
+Amazon S3,194,90.0,30.0,40.0,20.0,99.9,yes,yes,yes,yes,yes,yes,yes,$0.09 a GB after the first 100 GB,85.0,93.8,https://aws.amazon.com/s3/pricing/ https://aws.amazon.com/s3/sla/ https://aws.amazon.com/s3/features/,2027-01-01
+Google Cloud Storage,230.04,90.0,30.0,40.0,20.0,99.9,yes,yes,yes,yes,yes,yes,yes,$0.12 a GiB after the first 100 GB,85.0,93.8,https://cloud.google.com/storage/pricing https://cloud.google.com/storage/sla https://cloud.google.com/storage/docs/interoperability,2027-01-01
+Backblaze B2,6.88,86.0,30.0,40.0,16.0,99.9,yes,yes,yes,yes,yes,yes,no or not listed,Free up to 3 times what you store,82.0,90.8,https://www.backblaze.com/cloud-storage/pricing https://www.backblaze.com/company/policy/sla https://www.backblaze.com/docs/cloud-storage-lifecycle-rules https://www.backblaze.com/docs/cloud-storage-data-regions,2027-01-01
+Storj,21,84.0,34.0,30.0,20.0,99.95,yes,yes,no or not listed,yes,yes,yes,yes,$7 a TB,84.8,81.2,https://www.storj.io/pricing/ https://www.storj.io/legal/terms-of-service/ https://storj.dev/dcs/api/s3/s3-compatibility,2027-01-01
+Cloudflare R2,18.32,80.0,30.0,30.0,20.0,99.9,no or not listed,yes,yes,yes,yes,yes,yes,Free,78.8,78.8,https://developers.cloudflare.com/r2/pricing/ https://www.cloudflare.com/r2-service-level-agreement/ https://developers.cloudflare.com/r2/api/s3/api/ https://developers.cloudflare.com/r2/buckets/bucket-locks/,2027-01-01
+DigitalOcean Spaces,27.01,80.0,30.0,30.0,20.0,99.9,yes,no or not listed,yes,yes,yes,yes,yes,"1 TiB included, then $0.01 a GiB",78.8,78.8,https://www.digitalocean.com/pricing/spaces-object-storage https://www.digitalocean.com/sla/spaces https://docs.digitalocean.com/products/spaces/reference/s3-compatibility/,2027-01-01
+Azure Blob Storage,186.1,80.0,30.0,30.0,20.0,99.9,yes,yes,yes,no or not listed,yes,yes,yes,$0.087 a GB after the first 100 GB,78.8,78.8,https://azure.microsoft.com/en-us/pricing/details/storage/blobs/ https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy https://learn.microsoft.com/en-us/azure/storage/blobs/immutable-storage-overview,2027-01-01
+Hetzner,9.19,48.0,0.0,40.0,8.0,,yes,yes,yes,yes,no or not listed,yes,no or not listed,"1 TB included, then $1.20 a TB",31.0,66.0,https://www.hetzner.com/storage/object-storage/ https://docs.hetzner.com/storage/object-storage/faq/general/,2027-01-01
