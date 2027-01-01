@@ -30,7 +30,7 @@ Plunk is open source. You can pay by the email, or run it yourself and pay only 
 ## Good for
 
 - No charge for contacts, however many you have.
-- [Events start sequences](https://docs.useplunk.com/workflows.md), and they can branch.
+- [Events start sequences](https://docs.useplunk.com/workflows.md), and they can send people down different paths.
 
 ## Watch out for
 

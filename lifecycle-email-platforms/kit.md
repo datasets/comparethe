@@ -7,7 +7,7 @@ category: "lifecycle-email-platforms"
 website: https://kit.com/
 price_plan: "Kit Creator"
 price_usd_month_paid_yearly:
-our_score: 50.0
+our_score: 42.5
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
 ---
@@ -18,7 +18,7 @@ Kit is for writers and course makers. It is good at newsletters and selling cour
 |---|---|
 | **Price a month** | $33 paid yearly for 1,000 contacts; 5,000 costs more, and the price is only in its calculator |
 | **Free plan** | Up to 10,000 contacts, newsletters only |
-| **Our score** | 50 out of 100 |
+| **Our score** | 43 out of 100 |
 
 [Website](https://kit.com/) · [Prices](https://kit.com/pricing)
 
@@ -33,6 +33,6 @@ Kit is for writers and course makers. It is good at newsletters and selling cour
 
 ## How it scored
 
-50 out of 100: 20 of 40 for reacting to what people do, 15 of 30 for handling all your email, 15 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
+43 out of 100: 20 of 40 for reacting to what people do, 15 of 30 for handling all your email, 8 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
 
 Compare it with the others: [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms). Prices are before tax, read on 1 January 2027.

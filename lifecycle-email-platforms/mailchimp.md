@@ -13,7 +13,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-p
 screenshot: assets/screens/mailchimp.jpg
 ---
 
-Mailchimp is the name everyone knows, and is strongest at newsletters.
+Mailchimp does most of our list, and its events and branching work on the $100 plan.
 
 ![Mailchimp's website, January 2027](assets/screens/mailchimp.jpg)
 

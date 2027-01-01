@@ -26,7 +26,7 @@
           {
             "name": "price_usd_month_paid_yearly",
             "type": "number",
-            "description": "Before tax, for 5,000 contacts and 25,000 emails a month, app emails included where the maker sells them separately. Makers with no yearly price: the monthly one. Empty where no US dollar price was found. ActiveCampaign's is from a February 2026 page plus Postmark's $15"
+            "description": "Before tax, for 5,000 contacts and 25,000 emails a month, app emails included (up to 3,000 a month) where the maker sells them separately. Makers with no yearly price: the monthly one. Empty where no US dollar price was found. ActiveCampaign's is from a February 2026 page plus Postmark's $15"
           },
           {
             "name": "price_usd_month_paid_monthly",
@@ -63,12 +63,12 @@
           {
             "name": "ab_tests",
             "type": "string",
-            "description": "15 points. Any test of two versions of an email"
+            "description": "15 points. Tests two versions of an email. Half if only on newsletters or only on subject lines"
           },
           {
             "name": "goals",
             "type": "string",
-            "description": "15 points. Measures an outcome, not only opens and clicks. Half if the maker has it but does not say on which plan. 'no' includes tools whose pages list none"
+            "description": "15 points. Measures an outcome, not only opens and clicks. Half if only on newsletters, or if the maker does not say on which plan. 'no' includes tools whose pages list none"
           },
           {
             "name": "score_if_34_33_33",

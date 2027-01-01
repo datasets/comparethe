@@ -7,7 +7,7 @@ category: "lifecycle-email-platforms"
 website: https://loops.so/
 price_plan: "Loops Growth"
 price_usd_month_paid_yearly: 49
-our_score: 100.0
+our_score: 92.5
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
 screenshot: assets/screens/loops.jpg
@@ -23,7 +23,7 @@ Loops puts newsletters, sequences and app emails in one plan at one price, with 
 | **Emails** | Unlimited |
 | **Next step up** | $99 for 10,000 contacts |
 | **Free plan** | 1,000 contacts and 4,000 emails a month |
-| **Our score** | 100 out of 100 |
+| **Our score** | 93 out of 100 |
 
 [Website](https://loops.so/) · [Prices](https://loops.so/pricing)
 
@@ -39,6 +39,6 @@ Loops puts newsletters, sequences and app emails in one plan at one price, with 
 
 ## How it scored
 
-100 out of 100: 40 of 40 for reacting to what people do, 30 of 30 for handling all your email, 30 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
+93 out of 100: 40 of 40 for reacting to what people do, 30 of 30 for handling all your email, 23 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
 
 Compare it with the others: [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms). Prices are before tax, read on 1 January 2027.

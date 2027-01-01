@@ -29,13 +29,14 @@ Sequenzy does everything on our list for the lowest price here, and charges by e
 ## Good for
 
 - No charge for [contacts](https://www.sequenzy.com/pricing), however many you have.
-- [Goals](https://docs.sequenzy.com/concepts/goals.md) show which emails led to a sale or an upgrade.
+- [Goals](https://docs.sequenzy.com/concepts/goals.md) count sales or upgrades that follow an opened or clicked email.
 - A free plan that includes sequences.
 
 ## Watch out for
 
 - [Founded in 2025](https://www.sequenzy.com/about), so it has a short record.
-- The bill rises with emails: $49 a month for 60,000, paid monthly.
+- App emails count towards the 30,000. [Over the limit](https://docs.sequenzy.com/help/email-limits.md), newsletters stop; sequences and app emails carry on at first, but can be paused if you stay over. 60,000 emails cost $49, paid monthly.
+- It says [prices will go up](https://www.sequenzy.com/pricing), but you keep the price you bought at while you stay subscribed. Fees are not refunded.
 
 ## How it scored
 
