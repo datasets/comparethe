@@ -36,7 +36,7 @@ Paying more buys a higher score, up to about $1,000. The JMGO N1S Ultra, on sale
 
 </div>
 
-Brightness is each maker's own figure. Daylight washes out a projected picture, so it matters most if you watch by day. ❓ Dangbei's [service page](https://us.dangbei.com/pages/after-sales-service-policy) says one year; its [refund policy](https://us.dangbei.com/policies/refund-policy) says two.
+Brightness is each maker's own figure. Daylight washes out a projected picture, so it matters most if you watch by day. ❓ On the warranty, Dangbei's [service page](https://us.dangbei.com/pages/after-sales-service-policy) says one year; its [refund policy](https://us.dangbei.com/policies/refund-policy) says two.
 
 ## Which one?
 
