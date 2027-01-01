@@ -1,0 +1,97 @@
+{
+  "name": "ai-website-builders",
+  "title": "AI website builders compared: price, real-visitor speed and freedom to leave",
+  "description": "Plans and features read from the makers' own pages on 1 January 2027; speed from the HTTP Archive Technology Report for November 2026; and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/ai-website-builders",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plan",
+            "type": "string"
+          },
+          {
+            "name": "price_usd_month_paid_yearly",
+            "type": "number",
+            "description": "The yearly charge divided by 12, before tax. Hostinger: $95.52 for 48 months, then $10.99 a month"
+          },
+          {
+            "name": "our_score",
+            "type": "number"
+          },
+          {
+            "name": "speed_points_of_35",
+            "type": "number"
+          },
+          {
+            "name": "leave_points_of_25",
+            "type": "number",
+            "description": "All: the whole site or its code can run elsewhere. Half: part of it"
+          },
+          {
+            "name": "by_hand_points_of_20",
+            "type": "number",
+            "description": "All: visual editor. Half: text or code only"
+          },
+          {
+            "name": "live_free_points_of_20",
+            "type": "number",
+            "description": "All: the free plan publishes a public site. Half: a preview or trial"
+          },
+          {
+            "name": "sites_passing_pct_mobile",
+            "type": "number",
+            "description": "Share of all sites on this platform, not only AI-built ones, passing Google's Core Web Vitals for phone visitors, November 2026: HTTP Archive Technology Report, from the Chrome UX Report (CC BY 4.0, Google). Not covered by our CC0"
+          },
+          {
+            "name": "sites_passing_mobile",
+            "type": "number"
+          },
+          {
+            "name": "sites_tested_mobile",
+            "type": "number"
+          },
+          {
+            "name": "ai_included",
+            "type": "string"
+          },
+          {
+            "name": "score_if_equal_weights",
+            "type": "number"
+          },
+          {
+            "name": "score_if_leaving_counts_40",
+            "type": "number",
+            "description": "Weights: speed 30, leaving 40, by hand 15, live free 15"
+          },
+          {
+            "name": "source_speed",
+            "type": "string"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "plan"
+      }
+    }
+  ]
+}
