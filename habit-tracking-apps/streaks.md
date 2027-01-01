@@ -12,7 +12,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/habit-tracking-ap
 screenshot: assets/screens/streaks.jpg
 ---
 
-Streaks is a polished app for iPhone and Apple Watch, paid for once. It can tick off a habit by itself from Apple's Health app, such as a daily walk.
+Streaks is an Apple Design Award winner for iPhone and Apple Watch, paid for once. It can tick off a habit by itself from Apple's Health app, such as a daily walk.
 
 ![Streaks's website, January 2027](assets/screens/streaks.jpg)
 
@@ -34,7 +34,7 @@ Streaks is a polished app for iPhone and Apple Watch, paid for once. It can tick
 ## Watch out for
 
 - There is no Android version.
-- It sends [crash reports](https://streaks.app/privacy/) to its maker.
+- It sends [crash reports](https://streaks.app/privacy/) to its maker, which can include details of a task, and you cannot turn them off.
 
 ## How it scored
 

@@ -28,12 +28,12 @@ Habitify runs on nearly everything: both kinds of phone, both kinds of watch, an
 ## Good for
 
 - The widest choice of devices here.
-- Good charts of your progress.
+- Exports your history [to a file](https://feedback.habitify.me/changelog/habitify-android-2900-data-importexport-multi-area-habits-and-consistency).
 
 ## Watch out for
 
 - Only [three habits are free](https://habitify.me/pricing).
-- Your habits are [kept on its servers](https://habitify.me/privacy-policy).
+- Your habits are [kept on its servers](https://habitify.me/privacy-policy), and it uses Meta's tools to measure its advertising.
 
 ## How it scored
 

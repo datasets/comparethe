@@ -13,7 +13,7 @@ A social media scheduling tool lets you write a post once and send it to several
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying more helps up to about $20, and then hardly at all. Metricool at $20 reaches every network but X, and scores 94. Adding X makes it $30 and 96. Hootsuite, the big name, scores 100 at $69.
+Metricool costs $30 a month for all five networks, or $20 without X, and scores 96 and 94. Paying more adds little: SocialBee at $41 and Hootsuite, the big name, at $69 both score 100. Prices are for a year paid at once.
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "600px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
@@ -43,7 +43,7 @@ The main networks are LinkedIn, Facebook, X, Instagram and YouTube. Shorts are Y
 ## Which one?
 
 - **For most people:** [Metricool](https://metricool.com/pricing/), $20 a month, or $30 [if you post to X](https://help.metricool.com/your-guide-to-the-x-twitter-add-on-wt5wy). It takes [full YouTube videos](https://help.metricool.com/schedule-and-publish-on-youtube-gof0k) and keeps your statistics for good, except on X. Paid monthly, it is $25 or $35.
-- **If you have only two or three accounts:** [Buffer](https://buffer.com/pricing), $5 a month for each, or free for three accounts with 10 posts waiting on each.
+- **If you have only two or three accounts:** [Buffer](https://buffer.com/pricing), free for three, with up to 10 posts waiting on each, or $5 a month each without that limit.
 - **If you have your own server:** [Postiz](https://postiz.com/) is open source and free to run yourself.
 - **To pay the least:** [Zoho Social](https://www.zoho.com/social/pricing.html), $10, reaches all five networks. You give up spreadsheet uploads, first comments and statistics older than 15 days.
 
@@ -51,9 +51,9 @@ The main networks are LinkedIn, Facebook, X, Instagram and YouTube. Shorts are Y
 
 We did not test the tools. The score counts what each maker says its plan does, for one person:
 
-- **Networks reached (50 points):** six for each of the five main ones, ten for full YouTube videos, and ten shared between TikTok, Threads, Pinterest and Bluesky. A plan for three accounts counts three main ones. The ten points for other networks count what you can choose from, even if the plan's account limit is full.
+- **Networks reached (50 points):** six for each of the five main ones, ten for full YouTube videos, and ten shared between TikTok, Threads, Pinterest and Bluesky. A plan for three accounts counts three main ones.
 - **How long statistics are kept (25):** a year or more earns all 25, three months 13, a month or less, or not stated, 6. It is less where a main network has shorter statistics or none, as with X on Metricool.
-- **Time savers (25):** ten for loading posts from a spreadsheet (CSV), and five each for a scheduled first comment, an image editor or Canva, and captions written by AI.
+- **Time savers (25):** ten for loading posts from a spreadsheet (CSV), and five each for a scheduled first comment (a place to put links or hashtags), an image editor or Canva, and captions written by AI.
 
 Gaps of two or three points are too small to matter. With equal weights, or 70 points for networks, Hootsuite, SocialBee's $41 plan and Metricool still lead.
 
@@ -94,7 +94,7 @@ Metricool does nearly everything on our list for $20 a month: full YouTube video
 
 [![Buffer's website, January 2027](assets/screens/buffer.jpg)](buffer.md)
 
-Buffer is known for being simple. You pay for each account, so one or two cost very little. **Watch out:** On YouTube it posts Shorts only.
+With Buffer you pay for each account, so one or two cost very little. **Watch out:** On YouTube it posts Shorts only.
 
 [More on Buffer: prices, networks and score](buffer.md)
 

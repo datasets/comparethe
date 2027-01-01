@@ -6,7 +6,7 @@ app: "Habitica"
 category: "habit-tracking-apps"
 website: https://habitica.com/
 price: "Free"
-our_score: 60.0
+our_score: 45.0
 open_source: true
 score_source: https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv
 screenshot: assets/screens/habitica.jpg
@@ -21,7 +21,7 @@ Habitica turns habits into a role-playing game: tick things off and your charact
 | **Price** | Free; an optional subscription is $5 a month |
 | **Open source** | Yes |
 | **Runs on** | iPhone, Android, web |
-| **Our score** | 60 out of 100 |
+| **Our score** | 45 out of 100 |
 
 [Website](https://habitica.com/)
 
@@ -33,11 +33,12 @@ Habitica turns habits into a role-playing game: tick things off and your charact
 
 ## Watch out for
 
-- It [has ads](https://play.google.com/store/apps/details?id=com.habitrpg.android.habitica&hl=en_US&gl=US) and needs an account.
+- The Android app [has ads](https://play.google.com/store/apps/details?id=com.habitrpg.android.habitica&hl=en_US&gl=US), and you need an account.
+- You can repeat a habit on set days, but not set an amount or a time.
 - Too much going on if you only want a tick list.
 
 ## How it scored
 
-60 out of 100: 0 of 40 for keeping your data to yourself, 30 of 30 for exporting it, 30 of 30 for flexible goals. [How the score works](https://datahub.io/compare/habit-tracking-apps#about-the-scores).
+45 out of 100: 0 of 40 for keeping your data to yourself, 30 of 30 for exporting it, 15 of 30 for flexible goals. [How the score works](https://datahub.io/compare/habit-tracking-apps#about-the-scores).
 
 Compare it with the others: [habit tracker apps compared](https://datahub.io/compare/habit-tracking-apps). Prices are in US dollars, before tax, read on 1 January 2027; Streaks' was seen in Apple's US store on 26 December 2026.

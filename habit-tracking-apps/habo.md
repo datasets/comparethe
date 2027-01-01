@@ -33,7 +33,7 @@ Habo is a small, free, open source tracker for iPhone and Android. You tick, ski
 ## Watch out for
 
 - We found no way to set a habit for three times a week.
-- Syncing between phones [costs $1.99 a month](https://habo.space/sync).
+- Syncing between phones [costs $1.99 a month or $9.99 a year](https://habo.space/sync), or is free on a server of your own.
 
 ## How it scored
 

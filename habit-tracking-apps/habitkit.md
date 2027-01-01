@@ -5,20 +5,20 @@ date: 2027-01-01
 app: "HabitKit"
 category: "habit-tracking-apps"
 website: https://habitkit.app/
-price: "Free up to 4"
+price: "4 free, then up to $38"
 our_score: 86.8
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv
 screenshot: assets/screens/habitkit.jpg
 ---
 
-HabitKit shows each habit as a wall of coloured tiles, one for each day. It is the prettiest way to see a year at a glance.
+HabitKit shows each habit as a wall of coloured tiles, one for each day, so a year fits on one screen.
 
 ![HabitKit's website, January 2027](assets/screens/habitkit.jpg)
 
 | | HabitKit |
 |---|---|
-| **Price** | Free for four habits; more by the month, the year or once, at a price its site does not give |
+| **Price** | Free for four habits; more by the month, the year or once. Google Play shows in-app prices up to $38 |
 | **Free habits** | 4 |
 | **Runs on** | iPhone, Android |
 | **Our score** | 87 out of 100 |
@@ -28,11 +28,11 @@ HabitKit shows each habit as a wall of coloured tiles, one for each day. It is t
 ## Good for
 
 - No account needed, and it works offline.
-- Exporting your history [is free](https://habitkit.app/help/data-backup-and-sync/export-and-import-your-data).
+- Exporting your history [is free](https://habitkit.app/help/data-backup-and-sync/export-and-import-your-data), as a JSON file, not a spreadsheet.
 
 ## Watch out for
 
-- The free version [stops at four habits](https://habitkit.app/help/billing-and-premium/what-habitkit-pro-unlocks), and its site does not say what more cost.
+- The free version [stops at four habits](https://habitkit.app/help/billing-and-premium/what-habitkit-pro-unlocks), and its site does not say what more costs.
 - It records [how the app is used](https://habitkit.app/privacy), without your name.
 
 ## How it scored

@@ -5,7 +5,7 @@ date: 2027-01-01
 app: "HabitNow"
 category: "habit-tracking-apps"
 website: https://habitnow.app/
-price: "Not stated"
+price: "Up to $12, once"
 our_score: 86.8
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv
@@ -15,7 +15,7 @@ HabitNow puts habits and a to-do list on one daily page, on Android.
 
 | | HabitNow |
 |---|---|
-| **Price** | Free to start; a [one-time upgrade](https://habitnow.app/), price not stated |
+| **Price** | Free to start; a [one-time upgrade](https://habitnow.app/). [Google Play](https://play.google.com/store/apps/details?id=com.habitnow&hl=en_US&gl=US) shows in-app prices from $0.99 to $12 |
 | **Runs on** | Android |
 | **Our score** | 87 out of 100 |
 

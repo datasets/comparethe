@@ -14,7 +14,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/social-media-post
 screenshot: assets/screens/buffer.jpg
 ---
 
-Buffer is known for being simple. You pay for each account, so one or two cost very little.
+With Buffer you pay for each account, so one or two cost very little.
 
 ![Buffer's website, January 2027](assets/screens/buffer.jpg)
 

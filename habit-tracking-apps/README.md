@@ -13,50 +13,49 @@ A habit tracker is a list of things you mean to do, with a tick for each day you
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "470px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying buys nothing in this score. The free, open source apps lead because they keep your data on your phone. What money buys is polish, an Apple Watch app, or your habits on every device you own.
+This is mostly a privacy score, and paying buys no extra privacy, export or flexibility. Loop and Table Habit lead because they collect nothing at all. What money buys is an Apple Watch app, or your habits on every device you own.
 
 <div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
-| App | Price for five habits | Our score | Runs on | Your data, by the maker's word | Can you export it? | Goals like three times a week? |
+| App | Price for five habits | Our score | Runs on | Your data, by the maker's word | Can you export it? | Goals like three times a week, or 20 minutes? |
 |---|---|---|---|---|---|---|
 | **<span style={{ whiteSpace: "nowrap" }}>[Loop Habit Tracker](loop.md)</span>** | **Free** | **100** | Android | Nothing collected, no account | Yes | Yes |
 | **<span style={{ whiteSpace: "nowrap" }}>[Table Habit](table-habit.md)</span>** | **Free** | **100** | iPhone, Android, computer | Nothing collected, no account | Yes | Yes |
-| <span style={{ whiteSpace: "nowrap" }}>[HabitKit](habitkit.md)</span> | Free up to 4 | 87 | iPhone, Android | Use or crash reports, no account | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[Streaks](streaks.md)</span> | $6, once | 87 | iPhone, Apple Watch, Mac | Use or crash reports, no account | Yes | Yes |
-| <span style={{ whiteSpace: "nowrap" }}>[HabitNow](habitnow.md)</span> | Not stated | 87 | Android | Use or crash reports, no account | Yes | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[HabitNow](habitnow.md)</span> | Up to $12, once | 87 | Android | Use or crash reports, no account | Yes | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[HabitKit](habitkit.md)</span> | 4 free, then up to $38 | 87 | iPhone, Android | Use or crash reports, no account | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[Habo](habo.md)</span> | Free | 85 | iPhone, Android | Nothing collected, no account | Yes | Daily only, as far as we found |
 | <span style={{ whiteSpace: "nowrap" }}>[Habitify](habitify.md)</span> | $2.49 a month | 73 | iPhone, Android, computer, watches | Kept on its servers | Yes | Yes |
-| <span style={{ whiteSpace: "nowrap" }}>[Habitica](habitica.md)</span> | Free | 60 | iPhone, Android, web | Has ads | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[TickTick](ticktick.md)</span> | Free up to 5 | 58 | iPhone, Android, computer, watches | Kept on its servers | As a backup | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[Habitica](habitica.md)</span> | Free | 45 | iPhone, Android, web | Ads on Android; kept on its servers | Yes | Yes, but no amounts |
 
 </div>
 
 ## Which one?
 
 - **On Android:** [Loop](https://loophabits.org/). Free, private, and used for years by a lot of people: its site counts over five million downloads.
-- **On an iPhone, free:** [Table Habit](https://github.com/FriesI23/mhabit). It does what Loop does. It is much less known, so save a copy of your history now and then.
-- **On an iPhone with an Apple Watch:** [Streaks](https://streaks.app/), about $6 once. The best-finished one, in our opinion.
+- **On an iPhone, free:** [Table Habit](https://github.com/FriesI23/mhabit). It keeps your data on your phone and takes the same kinds of goal. It is much less known, with about 5,000 downloads on Google Play, so save a copy of your history now and then.
+- **On an iPhone with an Apple Watch:** [Streaks](https://streaks.app/), about $6 once. It works from your wrist, and ticks off walks and workouts by itself from Apple's Health app.
 - **If you have four habits or fewer and like to see them in colour:** [HabitKit](https://habitkit.app/), free on both phones.
 - **If you want your habits on every device:** [Habitify](https://habitify.me/pricing), $2.49 a month paid yearly.
-- **If games keep you going:** [Habitica](https://habitica.com/), free with ads.
+- **If games keep you going:** [Habitica](https://habitica.com/), free, with ads on Android.
 
 ## About the scores
 
 The score is for someone keeping about five habits on one phone. We did not test the apps, and found no recent independent test of them. It counts three things, by each maker's own pages:
 
-- **Keeps your data to yourself (40 points):** all 40 if there is no account and nothing is collected, 27 if it only collects reports on use or crashes, 13 if your habits are kept on its servers, and none if it has ads.
+- **Keeps your data to yourself (40 points):** all 40 if there is no account and nothing is collected, 27 if it only collects reports on use or crashes, 13 if your habits are kept on its servers, and none if any version has ads.
 - **You can export your history (30):** to a file you can open or move. A backup whose format is not stated earns half.
-- **Goals can be flexible (30):** half for schedules like three times a week, half for goals you count or time.
+- **Goals can be flexible (30):** half for schedules like three times a week, half for goals with an amount or a time.
 
-Gaps of two or three points are too small to matter. With equal weights, or 60 points for privacy, Loop and Table Habit still lead. If you don't mind who keeps your data, the choice is about looks and devices, which are not scored.
+Gaps of two or three points are too small to matter. With nearly equal weights, or 60 points for privacy, Loop and Table Habit still lead. If you don't mind who keeps your data, the choice is about looks and devices, which are not scored.
 
-Left out: [Way of Life](https://wayoflifeapp.com/), [Productive](https://productiveapp.io/) and [Atoms](https://atoms.jamesclear.com/), whose sites do not say enough to score them.
+Well known but not scored: [Finch](https://finchcare.com/), [Daylio](https://daylio.net/), [Way of Life](https://wayoflifeapp.com/), [Productive](https://productiveapp.io/) and [Atoms](https://atoms.jamesclear.com/).
 
-Prices are in US dollars before tax, from the makers' pages on 1 January 2027. Streaks' price is from Apple's US store on 26 December 2026. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv).
+Prices are in US dollars before tax, from the makers' pages on 1 January 2027. Streaks' price is from Apple's US store on 26 December 2026. HabitKit and HabitNow give no price on their sites, so theirs is the highest in-app price on Google Play. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv).
 
 ## The apps, one by one
 
-Best score first.
 
 ### Loop Habit Tracker
 
@@ -68,33 +67,33 @@ Loop Habit Tracker is the best-known free one on Android, open source since 2014
 
 ### Table Habit
 
-[![Table Habit's website, January 2027](assets/screens/table-habit.jpg)](table-habit.md)
+[![Table Habit on a phone and a computer, from its maker](assets/screens/table-habit.jpg)](table-habit.md)
 
 Table Habit is free and open source, and the only app here that scores full marks and runs on an iPhone. It shows your habits as a grid of days. **Watch out:** It is little known, and made mostly by one person.
 
 [More on Table Habit: price, privacy and score](table-habit.md)
 
-### HabitKit
-
-[![HabitKit's website, January 2027](assets/screens/habitkit.jpg)](habitkit.md)
-
-HabitKit shows each habit as a wall of coloured tiles, one for each day. It is the prettiest way to see a year at a glance. **Watch out:** The free version stops at four habits.
-
-[More on HabitKit: price, privacy and score](habitkit.md)
-
 ### Streaks
 
 [![Streaks's website, January 2027](assets/screens/streaks.jpg)](streaks.md)
 
-Streaks is a polished app for iPhone and Apple Watch, paid for once. It can tick off a habit by itself from Apple's Health app, such as a daily walk. **Watch out:** There is no Android version and no free trial that we found.
+Streaks is an Apple Design Award winner for iPhone and Apple Watch, paid for once. It can tick off a habit by itself from Apple's Health app, such as a daily walk. **Watch out:** There is no Android version and no free trial that we found.
 
 [More on Streaks: price, privacy and score](streaks.md)
 
 ### HabitNow
 
-HabitNow puts habits and a to-do list on one daily page, on Android. **Watch out:** Its site does not say what it costs or how many habits are free.
+HabitNow puts habits and a to-do list on one daily page, on Android. **Watch out:** Its site does not say what it costs. Google Play shows prices up to $12.
 
 [More on HabitNow: price, privacy and score](habitnow.md)
+
+### HabitKit
+
+[![HabitKit's website, January 2027](assets/screens/habitkit.jpg)](habitkit.md)
+
+HabitKit shows each habit as a wall of coloured tiles, one for each day, so a year fits on one screen. **Watch out:** The free version stops at four habits.
+
+[More on HabitKit: price, privacy and score](habitkit.md)
 
 ### Habo
 
@@ -112,14 +111,6 @@ Habitify runs on nearly everything: both kinds of phone, both kinds of watch, an
 
 [More on Habitify: price, privacy and score](habitify.md)
 
-### Habitica
-
-[![Habitica's website, January 2027](assets/screens/habitica.jpg)](habitica.md)
-
-Habitica turns habits into a role-playing game: tick things off and your character grows, skip them and it gets hurt. **Watch out:** It has ads and needs an account.
-
-[More on Habitica: price, privacy and score](habitica.md)
-
 ### TickTick
 
 [![TickTick's website, January 2027](assets/screens/ticktick.jpg)](ticktick.md)
@@ -127,3 +118,11 @@ Habitica turns habits into a role-playing game: tick things off and your charact
 TickTick is a to-do list that also tracks habits. It makes sense if you want both in one app. **Watch out:** A sixth habit means the $50-a-year plan.
 
 [More on TickTick: price, privacy and score](ticktick.md)
+
+### Habitica
+
+[![Habitica's website, January 2027](assets/screens/habitica.jpg)](habitica.md)
+
+Habitica turns habits into a role-playing game: tick things off and your character grows, skip them and it gets hurt. **Watch out:** It needs an account, and the Android app has ads.
+
+[More on Habitica: price, privacy and score](habitica.md)
