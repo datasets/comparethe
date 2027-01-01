@@ -13,7 +13,7 @@ Object storage keeps files for websites, apps and backups, and bills for what yo
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying more buys almost nothing here. Ten of the eleven score between 80 and 90, and ten points is one missing tool, while the bill runs from $7 to $230. The difference is the download fee. The catch is that OVHcloud and B2 keep each file at one site.
+Paying more buys almost nothing here. Ten of the eleven score between 80 and 90, and ten points is one missing tool, while the bill runs from $7 to $230. The difference is the download fee. The catch: in most regions, OVHcloud and B2 keep each file at one site.
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "530px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
@@ -22,13 +22,13 @@ Paying more buys almost nothing here. Ten of the eleven score between 80 and 90,
 | Service | Month's bill | Our score | Downloads | Protection and S3 tools | Sites holding each file |
 |---|---|---|---|---|---|
 | **<span style={{ whiteSpace: "nowrap" }}>[IDrive e2](idrive-e2.md)</span>** | **$7** | **90** | Free up to 3 times what you store | All four | Not stated |
-| **<span style={{ whiteSpace: "nowrap" }}>[OVHcloud](ovhcloud.md)</span>** | **$8** | **90** | Free | All four | [One](https://us.ovhcloud.com/public-cloud/object-storage/) |
+| **<span style={{ whiteSpace: "nowrap" }}>[OVHcloud](ovhcloud.md)</span>** | **$8** | **90** | Free | All four | [One; three in Paris and Milan](https://us.ovhcloud.com/public-cloud/regions-availability/) |
 | <span style={{ whiteSpace: "nowrap" }}>[Tigris](tigris.md)</span> | $19 | 90 | Free | All four | [Depends on bucket type](https://www.tigrisdata.com/docs/buckets/locations/) |
 | <span style={{ whiteSpace: "nowrap" }}>[Amazon S3](amazon-s3.md)</span> | $192 | 90 | $0.09 a GB after the first 100 GB | All four | [Three or more](https://aws.amazon.com/s3/storage-classes/) |
 | <span style={{ whiteSpace: "nowrap" }}>[Google Cloud Storage](google-cloud-storage.md)</span> | $230 | 90 | $0.12 a GiB after the first 100 GB | All four | [Two or more](https://docs.cloud.google.com/storage/docs/availability-durability) |
-| **<span style={{ whiteSpace: "nowrap" }}>[Backblaze B2](backblaze-b2.md)</span>** | **$7** | **86** | Free up to 3 times what you store | All four | [One](https://www.backblaze.com/blog/data-center-design/) |
+| **<span style={{ whiteSpace: "nowrap" }}>[Backblaze B2](backblaze-b2.md)</span>** | **$7** | **86** | Free up to 3 times what you store | All four | [One in most regions](https://www.backblaze.com/docs/cloud-storage-data-regions) |
 | <span style={{ whiteSpace: "nowrap" }}>[Cloudflare R2](cloudflare-r2.md)</span> | $18 | 80 | Free | No versioning | [Several](https://developers.cloudflare.com/r2/reference/durability/) |
-| <span style={{ whiteSpace: "nowrap" }}>[Storj](storj.md)</span> | $21 | 80 | $7 a TB | No lifecycle rules | [Many](https://www.storj.io/cloud-object-storage/) |
+| <span style={{ whiteSpace: "nowrap" }}>[Storj](storj.md)</span> | $21 | 80 | $7 a TB | No lifecycle rules | [Many](https://www.storj.io/pricing/) |
 | <span style={{ whiteSpace: "nowrap" }}>[DigitalOcean Spaces](digitalocean-spaces.md)</span> | $27 | 80 | 1 TiB included, then $0.01 a GiB | No object lock listed | Not stated |
 | <span style={{ whiteSpace: "nowrap" }}>[Azure Blob Storage](azure-blob.md)</span> | $185 | 80 | $0.087 a GB after the first 100 GB | No S3 API | [One, as priced](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy) |
 | <span style={{ whiteSpace: "nowrap" }}>[Hetzner](hetzner.md)</span> | $9 | 48 | 1 TB included, then $1.20 a TB | All four | [One](https://docs.hetzner.com/storage/object-storage/faq/general/) |

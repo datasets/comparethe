@@ -16,7 +16,7 @@ const CONFIG = {
   xTitle: "Price a month, US$ (each step about doubles)", yTitle: "Our score, out of 100",
   xMin: 5, xMax: 300, ticks: [5, 10, 20, 50, 100, 200], yUnit: "", yMin: 40, yMax: 100, xStep: 5, yStep: 20,
   money: v => v ? "$" + Math.round(v) : "Free", score: v => Math.round(v) + " out of 100",
-  groups: { b: "These downloads are free", a: "Downloads cost extra" },
+  groups: {"b": "Free", "a": "Paid"},
   source: "Price for 1 TB stored, 2 TB downloaded. Our score: uptime promise (40), data protection and S3 tools (40), regions (20). Makers' pages, 1 January 2027.",
   line: false,
   points: [

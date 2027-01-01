@@ -25,7 +25,7 @@ OVHcloud charges for storage only: there is no download fee. It ticks everything
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | All four |
 | **Regions** | the US, Europe and Asia-Pacific |
-| **Sites holding each file** | [One](https://us.ovhcloud.com/public-cloud/object-storage/) |
+| **Sites holding each file** | [One; three in Paris and Milan](https://us.ovhcloud.com/public-cloud/regions-availability/) |
 
 [Website](https://us.ovhcloud.com/public-cloud/object-storage/) · [Prices](https://us.ovhcloud.com/public-cloud/prices/)
 
