@@ -45,7 +45,7 @@
           {
             "name": "goals_points_of_30",
             "type": "number",
-            "description": "Half for schedules such as three times a week, half for goals with an amount or a time"
+            "description": "Half for a schedule you set, such as three times a week or on chosen days, half for goals with an amount or a time"
           },
           {
             "name": "runs_on",

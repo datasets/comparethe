@@ -5,7 +5,7 @@ date: 2027-01-01
 app: "Habitify"
 category: "habit-tracking-apps"
 website: https://habitify.me/
-price: "$2.49 a month"
+price: "$2.49 a month, paid yearly"
 our_score: 73.2
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv
