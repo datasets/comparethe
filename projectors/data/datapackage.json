@@ -1,0 +1,99 @@
+{
+  "name": "projectors",
+  "title": "4K projectors under $1,500 compared: price, brightness and our score",
+  "description": "Prices and specifications read from the makers' own pages on 1 January 2027, and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/projectors",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "projector",
+            "type": "string"
+          },
+          {
+            "name": "price_usd",
+            "type": "number",
+            "description": "One projector from the maker's own US dollar store, before tax. Nebula's is with the coupon on its page, which ends on 3 January 2027"
+          },
+          {
+            "name": "struck_through_price_usd",
+            "type": "number",
+            "description": "The higher price the maker shows crossed out, if any"
+          },
+          {
+            "name": "our_score",
+            "type": "number"
+          },
+          {
+            "name": "brightness_points_of_50",
+            "type": "number",
+            "description": "The maker's lumens divided by 3,000, times 50, and never more than 50. ISO and ANSI lumens are treated alike"
+          },
+          {
+            "name": "netflix_points_of_30",
+            "type": "number"
+          },
+          {
+            "name": "no_lamp_points_of_20",
+            "type": "number"
+          },
+          {
+            "name": "brightness_lumens_by_maker",
+            "type": "number"
+          },
+          {
+            "name": "lumen_unit",
+            "type": "string",
+            "description": "As the maker writes it. JMGO and Dangbei do not name the standard behind their ISO lumens"
+          },
+          {
+            "name": "netflix_built_in",
+            "type": "string"
+          },
+          {
+            "name": "light_source",
+            "type": "string"
+          },
+          {
+            "name": "speakers",
+            "type": "string"
+          },
+          {
+            "name": "warranty",
+            "type": "string"
+          },
+          {
+            "name": "score_if_34_33_33",
+            "type": "number"
+          },
+          {
+            "name": "score_if_70_20_10",
+            "type": "number"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "projector"
+      }
+    }
+  ]
+}
