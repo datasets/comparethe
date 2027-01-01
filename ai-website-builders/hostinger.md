@@ -5,7 +5,7 @@ date: 2027-01-01
 app: "Hostinger"
 category: "ai-website-builders"
 website: https://www.hostinger.com/ai-website-builder
-price_plan: "Hostinger Premium"
+price_plan: "Hostinger Premium, Agentic mode"
 price_usd_month_paid_yearly: 1.99
 our_score: 62.3
 open_source: false
@@ -33,6 +33,7 @@ Hostinger is the cheapest to start, and lets you download the code of what its A
 - $96 covers four years.
 - The code [can be downloaded](https://www.hostinger.com/ai-website-builder).
 - Changing text or a picture by hand uses no credits.
+- A second mode adds drag-and-drop editing, but then only the [content can leave](https://www.hostinger.com/support/6572573-hostinger-ai-builder-manual-mode-how-to-export-content-to-wordpress/).
 
 ## Watch out for
 

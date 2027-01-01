@@ -13,7 +13,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/ai-website-builde
 screenshot: assets/screens/wix.jpg
 ---
 
-Wix's sites are the fastest here for real visitors. You chat with its assistant to build the site, then drag things around yourself.
+Wix's sites are the fastest here for real visitors. Its AI makes a first version, then you drag things around yourself.
 
 ![Wix's website, January 2027](assets/screens/wix.jpg)
 
@@ -29,7 +29,7 @@ Wix's sites are the fastest here for real visitors. You chat with its assistant 
 ## Good for
 
 - 82% of its sites pass the speed test, more than any other here.
-- Chatting with its assistant [uses no credits](https://support.wix.com/en/article/about-ai-credits).
+- Chatting with its assistant in the dashboard [uses no credits](https://support.wix.com/en/article/about-ai-credits); other AI tools do.
 - You can publish on the free plan before you pay.
 
 ## Watch out for

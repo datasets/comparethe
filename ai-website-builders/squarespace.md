@@ -13,7 +13,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/ai-website-builde
 screenshot: assets/screens/squarespace.jpg
 ---
 
-Squarespace asks a few questions and arranges one of its templates for you. The AI is a starting point more than a helper you keep talking to.
+Squarespace's AI makes a polished first version from a few questions, and you can [ask it for changes](https://www.squarespace.com/websites/ai-website-builder) afterwards.
 
 ![Squarespace's website, January 2027](assets/screens/squarespace.jpg)
 

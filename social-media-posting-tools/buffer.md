@@ -14,7 +14,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/social-media-post
 screenshot: assets/screens/buffer.jpg
 ---
 
-Buffer is known for being simple. You pay for each account, so it is cheapest when you have two or three.
+Buffer is known for being simple. You pay for each account, so one or two cost very little.
 
 ![Buffer's website, January 2027](assets/screens/buffer.jpg)
 
@@ -41,6 +41,6 @@ Buffer is known for being simple. You pay for each account, so it is cheapest wh
 
 ## How it scored
 
-Essentials scores 90 out of 100: 40 of 50 for networks, because full YouTube videos are missing, and full marks for the rest. The free plan scores 44. [How the score works](https://datahub.io/compare/social-media-posting-tools#about-the-scores).
+Essentials scores 90 out of 100: 40 of 50 for networks, because full YouTube videos are missing, and full marks for the rest. The free plan scores 54. [How the score works](https://datahub.io/compare/social-media-posting-tools#about-the-scores).
 
 Compare it with the others: [social media schedulers compared](https://datahub.io/compare/social-media-posting-tools). Prices are in US dollars, before tax, read on 1 January 2027.

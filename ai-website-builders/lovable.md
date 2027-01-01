@@ -7,7 +7,7 @@ category: "ai-website-builders"
 website: https://lovable.dev/
 price_plan: "Lovable Pro"
 price_usd_month_paid_yearly: 21
-our_score: 52.1
+our_score: 62.1
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/ai-website-builders/data/scores.csv
 ---
@@ -17,12 +17,12 @@ Lovable writes real code, so it can build more than a website: a booking tool, s
 | | Lovable |
 |---|---|
 | **Price a month, Pro** | $21 paid yearly, $25 paid monthly |
-| **Free plan** | Yes, but only people you invite can open the site |
-| **AI** | 100 credits a month |
-| **Our score** | 52 out of 100 |
+| **Free plan** | Yes, and [anyone can open](https://docs.lovable.dev/features/website-access.md) what you publish |
+| **AI** | 100 credits a month, and 5 a day |
+| **Our score** | 62 out of 100 |
 | **Sites that pass the speed test** | 20% |
 
-[Website](https://lovable.dev/) · [Prices](https://docs.lovable.dev/introduction/subscription-plans.md)
+[Website](https://lovable.dev/) · [Prices](https://docs.lovable.dev/features/website-access.md)
 
 ## Good for
 
@@ -36,6 +36,6 @@ Lovable writes real code, so it can build more than a website: a booking tool, s
 
 ## How it scored
 
-52 out of 100: 7 of 35 for speed, 25 of 25 for taking the site away, 10 of 20 for editing by hand, 10 of 20 for a live site before you pay. [How the score works](https://datahub.io/compare/ai-website-builders#about-the-scores).
+62 out of 100: 7 of 35 for speed, 25 of 25 for taking the site away, 10 of 20 for editing by hand, 20 of 20 for a live site before you pay. [How the score works](https://datahub.io/compare/ai-website-builders#about-the-scores).
 
 Compare it with the others: [AI website builders compared](https://datahub.io/compare/ai-website-builders). Prices are in US dollars, before tax, read on 1 January 2027.

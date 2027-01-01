@@ -21,7 +21,8 @@ Webflow's AI gives you a first draft, and a full design tool to finish it with. 
 |---|---|
 | **Price a month, Basic** | $15 paid yearly, $25 paid monthly |
 | **With a blog, Premium** | $25 paid yearly, $39 paid monthly |
-| **Free plan** | Yes, on a Webflow address |
+| **Free plan** | Yes, two pages on a Webflow address |
+| **AI** | 200 credits a month |
 | **Our score** | 79 out of 100 |
 | **Sites that pass the speed test** | 75% |
 
@@ -35,7 +36,7 @@ Webflow's AI gives you a first draft, and a full design tool to finish it with. 
 ## Watch out for
 
 - The $15 plan has no blog; with one, it is $25.
-- Taking the code away needs [another paid plan](https://webflow.com/pricing).
+- Taking the code away needs [another paid plan](https://webflow.com/pricing), $19 a month, and leaves out blog posts.
 - It takes more learning than the others.
 
 ## How it scored

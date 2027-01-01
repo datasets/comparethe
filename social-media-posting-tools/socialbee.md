@@ -21,6 +21,7 @@ SocialBee sorts posts into categories and can post the good ones again.
 | | SocialBee |
 |---|---|
 | **Price a month, Bootstrap, five accounts** | $24 paid yearly, $29 paid monthly |
+| **Ten accounts, Accelerate** | $41 paid yearly, $49 paid monthly; scores 100 |
 | **Free plan** | No, a trial |
 | **Our score** | 78 out of 100 |
 | **Statistics kept** | 3 months |
@@ -34,8 +35,8 @@ SocialBee sorts posts into categories and can post the good ones again.
 
 ## Watch out for
 
-- Statistics go back [three months](https://socialbee.com/pricing/) only.
-- Loading posts from a spreadsheet takes the $49 plan.
+- Statistics go back [three months](https://socialbee.com/pricing/) on the $24 plan, two years on the $41 one.
+- Loading posts from a spreadsheet takes the $41 plan.
 
 ## How it scored
 

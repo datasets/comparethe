@@ -36,7 +36,7 @@ Framer builds good-looking small sites from a description, and keeps everything 
 
 ## Watch out for
 
-- You can take your [content](https://www.framer.com/help/articles/porting-your-data-from-framer/) away, but [not the site itself](https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/).
+- Its help pages disagree on leaving: [one](https://www.framer.com/help/articles/porting-your-data-from-framer/) says you can download the whole site, [another](https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/) that you can't.
 - A second editor costs $20 a month.
 
 ## How it scored
