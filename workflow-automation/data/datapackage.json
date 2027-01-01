@@ -1,0 +1,152 @@
+{
+  "name": "workflow-automation",
+  "title": "Workflow automation compared: price, connected apps, seats and failure handling",
+  "description": "Plans, prices and features read from the makers' own pages on 1 January 2027, and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/workflow-automation",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plan",
+            "type": "string"
+          },
+          {
+            "name": "price_usd_month_five_people_paid_yearly",
+            "type": "number",
+            "description": "The yearly charge divided by 12, before tax, for a team of five (Zapier Professional is for one person). n8n is EUR 20 at the European Central Bank rate of 31 December 2026, 1.0585. Make: its own pages disagree, $9 and $11"
+          },
+          {
+            "name": "price_confirmed",
+            "type": "string"
+          },
+          {
+            "name": "our_score",
+            "type": "number"
+          },
+          {
+            "name": "everyday_apps_points_of_30",
+            "type": "number"
+          },
+          {
+            "name": "app_list_points_of_30",
+            "type": "number",
+            "description": "5,000 apps or more 30; 2,000 or more 22.5; 1,000 or more 15; fewer 7.5"
+          },
+          {
+            "name": "five_people_points_of_20",
+            "type": "number"
+          },
+          {
+            "name": "failures_points_of_20",
+            "type": "number"
+          },
+          {
+            "name": "everyday_apps_of_25",
+            "type": "number",
+            "description": "How many of the 25 apps in apps.csv have a ready-made connector"
+          },
+          {
+            "name": "apps_listed_by_maker",
+            "type": "number",
+            "description": "The maker's own 'more than' figure"
+          },
+          {
+            "name": "five_people_can_build",
+            "type": "string"
+          },
+          {
+            "name": "retries_failed_steps",
+            "type": "string"
+          },
+          {
+            "name": "emails_on_failure",
+            "type": "string"
+          },
+          {
+            "name": "use_included_a_month",
+            "type": "string"
+          },
+          {
+            "name": "score_if_equal_weights",
+            "type": "number"
+          },
+          {
+            "name": "score_if_40_20_20_20",
+            "type": "number"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "plan"
+      }
+    },
+    {
+      "name": "apps",
+      "path": "apps.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Which of 25 common small-team apps has a ready-made connector in each maker's own directory, 1 January 2027. 'no' means not found there. Zoho Flow's Airtable, Pipedrive, Stripe, Xero and Calendly connectors need its Professional plan.",
+      "schema": {
+        "fields": [
+          {
+            "name": "app",
+            "type": "string"
+          },
+          {
+            "name": "Activepieces",
+            "type": "string"
+          },
+          {
+            "name": "Make",
+            "type": "string"
+          },
+          {
+            "name": "Power Automate",
+            "type": "string"
+          },
+          {
+            "name": "n8n",
+            "type": "string"
+          },
+          {
+            "name": "Zapier",
+            "type": "string"
+          },
+          {
+            "name": "Zoho Flow",
+            "type": "string"
+          },
+          {
+            "name": "Pabbly Connect",
+            "type": "string"
+          },
+          {
+            "name": "Integrately",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "app"
+      }
+    }
+  ]
+}

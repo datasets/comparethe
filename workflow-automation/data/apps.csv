@@ -1,0 +1,26 @@
+app,Activepieces,Make,Power Automate,n8n,Zapier,Zoho Flow,Pabbly Connect,Integrately
+Gmail,yes,yes,yes,yes,yes,yes,yes,yes
+Google Sheets,yes,yes,yes,yes,yes,yes,yes,yes
+Google Drive,yes,yes,yes,yes,yes,yes,yes,yes
+Google Calendar,yes,yes,yes,yes,yes,yes,yes,yes
+Google Forms,yes,yes,no,no,yes,no,yes,yes
+Slack,yes,yes,yes,yes,yes,yes,yes,yes
+Microsoft Teams,yes,yes,yes,yes,yes,yes,yes,yes
+Microsoft Outlook,yes,yes,yes,yes,yes,yes,yes,yes
+Microsoft Excel,yes,yes,yes,yes,yes,yes,yes,yes
+HubSpot,yes,yes,yes,yes,yes,yes,yes,yes
+Salesforce,yes,yes,yes,yes,yes,no,yes,yes
+Pipedrive,yes,yes,yes,yes,yes,yes,yes,yes
+Mailchimp,yes,yes,yes,yes,yes,yes,yes,yes
+Notion,yes,yes,yes,yes,yes,yes,yes,yes
+Airtable,yes,yes,no,yes,yes,yes,yes,yes
+Trello,yes,yes,yes,yes,yes,yes,yes,yes
+Asana,yes,yes,yes,yes,yes,yes,yes,yes
+Stripe,yes,yes,yes,yes,yes,yes,yes,yes
+QuickBooks,yes,yes,no,yes,yes,yes,yes,yes
+Xero,yes,yes,yes,yes,yes,yes,yes,yes
+Shopify,yes,yes,yes,yes,yes,yes,yes,yes
+WordPress,yes,yes,yes,yes,yes,yes,yes,yes
+Typeform,yes,yes,yes,yes,yes,yes,yes,yes
+Calendly,yes,yes,yes,yes,yes,yes,yes,yes
+Zoom,yes,yes,yes,yes,yes,no,yes,yes
