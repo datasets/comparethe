@@ -41,7 +41,7 @@ Screenity records and edits in your browser, and shares by link, for $10 a month
 
 ## Watch out for
 
-- The free extension only saves files to your computer. Sharing by link needs Pro.
+- Without Pro, the extension only saves files to your computer.
 - Recordings stop at 2 hours, and there is a [storage limit](https://screenity.io/help/web-library/storage-limits) whose size it does not give.
 - No phone apps, and it is a small, independent product.
 

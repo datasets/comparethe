@@ -16,7 +16,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/screen-recorder/d
 screenshot: assets/screens/loom.jpg
 ---
 
-Loom is the best-known name for sending a video in place of a meeting. It does the job on every device, for about twice what ScreenPal charges a team.
+Loom is the best-known name for sending a video in place of a meeting. It does the job on every device.
 
 ![Loom's website, January 2027](assets/screens/loom.jpg)
 
