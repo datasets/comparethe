@@ -1,49 +1,43 @@
 ---
-title: Customer.io
-date: 2026-04-18
+title: "Customer.io: price, limits and score"
+description: "Customer.io for lifecycle and onboarding email: what it costs for 5,000 contacts, what it does, our score and what to watch out for."
+date: 2027-01-01
+app: "Customer.io"
+category: "lifecycle-email-platforms"
 website: https://customer.io/
-category: lifecycle-email
-quality: 5.0
-free_tier: yes
-entry_price_usd_month: null
-best_for: product teams with serious event-driven messaging
-broadcasts: strong
-event_based_automation: excellent
-transactional_overlap: moderate
+price_plan: "Customer.io Flex"
+price_usd_month_paid_yearly: 138.75
+our_score: 100.0
+open_source: false
+score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
+screenshot: assets/screens/customer-io.jpg
 ---
 
-![Customer.io homepage screenshot](https://screenshotit.app/customer.io)
+Customer.io goes deepest: it can test whole paths through a sequence against a goal. You pay for what you use.
 
-## Snapshot
+![Customer.io's website, January 2027](assets/screens/customer-io.jpg)
 
-- `Best for`: Product teams that treat messaging as part of core product operations.
-- `Positioning`: Customer engagement platform centered on journeys, data, segmentation, and orchestration.
-- `Why it stands out`: Deep event-driven automation and the most headroom in this comparison.
+| | Customer.io |
+|---|---|
+| **Price a month, 5,000 contacts** | $139 at most, for 25,000 emails |
+| **How it is made up** | $0.55 for 1,000 emails, $0.02 for each active person over 250, $30 to store 5,000 |
+| **Next plan up** | From $1,000 a month |
+| **Free plan** | Free to start with 250 people; emails are paid for |
+| **Our score** | 100 out of 100 |
 
-## Assessment
+[Website](https://customer.io/) · [Prices](https://customer.io/pricing)
 
-Customer.io is the strongest pure lifecycle / customer engagement option in the set. It is built for teams that want to use behavioral data seriously: events, traits, cohorts, branches, delays, channel logic, and richer segmentation.
+## Good for
 
-That power comes with more setup and more cost. It is not the lightest tool for a solo founder who just wants a welcome sequence and a few nudges. But if lifecycle messaging is strategically important, Customer.io is the benchmark.
+- Every feature on our list is [in the pay-as-you-go plan](https://customer.io/pricing).
+- People who do nothing that month [are not counted as active](https://docs.customer.io/accounts/billing/flex-plan/).
 
-## Trade-offs
+## Watch out for
 
-- Strongest automation depth here.
-- Better for event-driven product messaging than Mailchimp, Kit, or Brevo.
-- More complex and likely more expensive than Loops or Userlist.
-- Best when you have enough product data and team capacity to use it well.
+- The bill is hard to predict.
 
-## Pricing
+## How it scored
 
-- `Free tier`: Free to start on the Flex plan (250 profiles; push, in-app and Slack free; email is paid per send). Checked 26 December 2026.
-- `Typical paid starting point`: pay as you go on Flex, $0.55 per 1,000 emails plus $0.02 per active profile over 250 and stored-profile packs from $30 per 5,000; Premium starts at $1,000 a month billed yearly. Checked 26 December 2026.
-- `Interpretation`: not ideal for very small projects, but credible for teams where messaging quality materially affects activation or retention.
+100 out of 100: 40 of 40 for reacting to what people do, 30 of 30 for handling all your email, 30 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
 
-## Verdict
-
-Choose Customer.io when lifecycle messaging is not just “send a few emails,” but a serious growth and retention system.
-
-## Sources
-
-- [Pricing](https://customer.io/pricing)
-- [Journeys](https://customer.io/platform/journeys)
+Compare it with the others: [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms). Prices are before tax, read on 1 January 2027.

@@ -1,49 +1,43 @@
 ---
-title: Userlist
-date: 2026-04-18
+title: "Userlist: price, limits and score"
+description: "Userlist for lifecycle and onboarding email: what it costs for 5,000 contacts, what it does, our score and what to watch out for."
+date: 2027-01-01
+app: "Userlist"
+category: "lifecycle-email-platforms"
 website: https://userlist.com/
-category: lifecycle-email
-quality: 4.0
-free_tier: no
-entry_price_usd_month: 149
-best_for: SaaS onboarding and lifecycle email
-broadcasts: moderate
-event_based_automation: strong
-transactional_overlap: low
+price_plan: "Userlist Professional"
+price_usd_month_paid_yearly: 279
+our_score: 100.0
+open_source: false
+score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
+screenshot: assets/screens/userlist.jpg
 ---
 
-![Userlist homepage screenshot](https://screenshotit.app/userlist.com)
+Userlist is made for software companies whose customers are themselves companies, with several people in each account.
 
-## Snapshot
+![Userlist's website, January 2027](assets/screens/userlist.jpg)
 
-- `Best for`: SaaS companies that want lifecycle email without a giant marketing suite.
-- `Positioning`: Purpose-built lifecycle email and messaging for SaaS.
-- `Why it stands out`: Focused product and clear SaaS orientation.
+| | Userlist |
+|---|---|
+| **Basic, a month** | $119 paid yearly, $149 paid monthly; scores 70 |
+| **Professional, a month** | $279 paid yearly, $349 paid monthly; scores 100 |
+| **Contacts** | 10,000 on both |
+| **Free plan** | No; a 14-day trial that asks for a card |
 
-## Assessment
+[Website](https://userlist.com/) · [Prices](https://userlist.com/pricing/)
 
-Userlist is unusually opinionated around the exact use case this page targets. It is not trying to be a broad all-in-one marketing cloud. It is closer to a SaaS-native lifecycle tool with a simpler mental model than Customer.io.
+## Good for
 
-That focus is appealing, but the price point is harder to justify for very small teams. It looks strongest for companies that specifically want lifecycle email for SaaS users and care less about broad newsletter or creator tooling.
+- Groups people by the company they work for.
+- New companies that have raised little money can ask for [half price](https://userlist.com/pricing/) for a year.
 
-## Trade-offs
+## Watch out for
 
-- Strong category fit for product onboarding and lifecycle messaging.
-- Narrower and more focused than Brevo or Mailchimp.
-- Simpler than Customer.io, but also less extensible.
-- Entry price is high relative to Loops or Kit.
+- You pay for 10,000 contacts even with 5,000.
+- [A/B tests and goals](https://userlist.com/pricing/) are on the dearer plan only.
 
-## Pricing
+## How it scored
 
-- `Free tier`: No (14-day trial, card required). Checked 26 December 2026.
-- `Typical paid starting point`: `$149/mo` (Basic, 10,000 users, billed monthly). Checked 26 December 2026.
-- `Interpretation`: best for teams that already know lifecycle email is important enough to pay for a dedicated tool.
+100 out of 100: 40 of 40 for reacting to what people do, 30 of 30 for handling all your email, 30 of 30 for showing what works. The Basic plan scores 70: it has no A/B tests or goals. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
 
-## Verdict
-
-Userlist is a credible specialist choice, but the pricing makes it harder to recommend as the default first tool.
-
-## Sources
-
-- [Pricing](https://userlist.com/pricing/)
-- [Homepage](https://userlist.com/)
+Compare it with the others: [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms). Prices are before tax, read on 1 January 2027.

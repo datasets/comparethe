@@ -1,0 +1,94 @@
+{
+  "name": "lifecycle-email-platforms",
+  "title": "Lifecycle email platforms compared: price and our score",
+  "description": "Prices and features read from the makers' own pages on 1 January 2027, and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/lifecycle-email-platforms",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "tool_and_plan",
+            "type": "string"
+          },
+          {
+            "name": "price_usd_month_paid_yearly",
+            "type": "number",
+            "description": "Before tax, for 5,000 contacts and 25,000 emails a month, app emails included where the maker sells them separately. Makers with no yearly price: the monthly one. Empty where no US dollar price was found. ActiveCampaign's is from a February 2026 page plus Postmark's $15"
+          },
+          {
+            "name": "price_usd_month_paid_monthly",
+            "type": "number"
+          },
+          {
+            "name": "price_note",
+            "type": "string"
+          },
+          {
+            "name": "our_score",
+            "type": "number"
+          },
+          {
+            "name": "event_starts_sequence",
+            "type": "string",
+            "description": "20 points. An event sent by your app starts a sequence"
+          },
+          {
+            "name": "branches",
+            "type": "string",
+            "description": "20 points. A sequence can split on a person's details or behaviour"
+          },
+          {
+            "name": "newsletters",
+            "type": "string",
+            "description": "15 points"
+          },
+          {
+            "name": "app_emails",
+            "type": "string",
+            "description": "15 points. Receipts, password resets"
+          },
+          {
+            "name": "ab_tests",
+            "type": "string",
+            "description": "15 points. Any test of two versions of an email"
+          },
+          {
+            "name": "goals",
+            "type": "string",
+            "description": "15 points. Measures an outcome, not only opens and clicks. 'no' includes tools whose pages list none"
+          },
+          {
+            "name": "score_if_34_33_33",
+            "type": "number"
+          },
+          {
+            "name": "score_if_60_20_20",
+            "type": "number"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "tool_and_plan"
+      }
+    }
+  ]
+}
