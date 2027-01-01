@@ -21,12 +21,12 @@ Paying more buys almost nothing here. Ten of the eleven score between 80 and 90,
 
 | Service | Month's bill | Our score | Downloads | Uptime promise | Protection and S3 tools |
 |---|---|---|---|---|---|
-| <span style={{ whiteSpace: "nowrap" }}>[IDrive e2](idrive-e2.md)</span> | $7 | 90 | Free up to 3 times what you store | 99.9% | All four |
+| **<span style={{ whiteSpace: "nowrap" }}>[IDrive e2](idrive-e2.md)</span>** | **$7** | **90** | Free up to 3 times what you store | 99.9% | All four |
 | **<span style={{ whiteSpace: "nowrap" }}>[OVHcloud](ovhcloud.md)</span>** | **$8** | **90** | Free | 99.9% | All four |
 | <span style={{ whiteSpace: "nowrap" }}>[Tigris](tigris.md)</span> | $19 | 90 | Free | 99.9% | All four |
 | <span style={{ whiteSpace: "nowrap" }}>[Amazon S3](amazon-s3.md)</span> | $192 | 90 | $0.09 a GB after the first 100 GB | 99.9% | All four |
 | <span style={{ whiteSpace: "nowrap" }}>[Google Cloud Storage](google-cloud-storage.md)</span> | $230 | 90 | $0.12 a GiB after the first 100 GB | 99.9% | All four |
-| <span style={{ whiteSpace: "nowrap" }}>[Backblaze B2](backblaze-b2.md)</span> | $7 | 86 | Free up to 3 times what you store | 99.9% | All four |
+| **<span style={{ whiteSpace: "nowrap" }}>[Backblaze B2](backblaze-b2.md)</span>** | **$7** | **86** | Free up to 3 times what you store | 99.9% | All four |
 | <span style={{ whiteSpace: "nowrap" }}>[Cloudflare R2](cloudflare-r2.md)</span> | $18 | 80 | Free | 99.9% | No versioning |
 | <span style={{ whiteSpace: "nowrap" }}>[Storj](storj.md)</span> | $21 | 80 | $7 a TB | 99.9% | No lifecycle rules |
 | <span style={{ whiteSpace: "nowrap" }}>[DigitalOcean Spaces](digitalocean-spaces.md)</span> | $27 | 80 | 1 TiB included, then $0.01 a GiB | 99.9% | No object lock listed |
@@ -39,8 +39,10 @@ Object lock stops a file being changed or deleted for a set time. Lifecycle rule
 
 ## Which one?
 
-- **For most small teams:** [OVHcloud](https://us.ovhcloud.com/public-cloud/prices/), $8. It has everything on our list, and downloads are free however many there are.
-- **If you would rather use a storage specialist:** [Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) or [IDrive e2](https://www.idrive.com/s3-storage-e2/pricing), both $7. Downloads are free up to three times what you store, then $0.01 a GB. B2 suits less than 1 TB, because IDrive bills for a whole one. IDrive has [sites in Asia](https://www.idrive.com/s3-storage-e2/faq); B2 [does not](https://www.backblaze.com/docs/cloud-storage-data-regions).
+- **For most small teams:** any of three, all $7 or $8. Choose by what might change:
+  - [IDrive e2](https://www.idrive.com/s3-storage-e2/pricing) is the cheapest with everything on our list, if you store 1 TB or more. It bills for a whole one even if you keep less.
+  - [Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) is the one for less than 1 TB: you pay for what you keep, and the first 10 GB is free. It has [no site in Asia](https://www.backblaze.com/docs/cloud-storage-data-regions).
+  - [OVHcloud](https://us.ovhcloud.com/public-cloud/object-storage/) is the one if downloads may grow. The other two charge $0.01 a GB past three times what you store; OVHcloud has no download fee, though [its terms](https://us.ovhcloud.com/legal/service-specific-terms) let it limit very heavy use.
 - **If your site runs on Cloudflare:** [R2](https://developers.cloudflare.com/r2/pricing/), $18, with free downloads. B2 is cheaper and its downloads through Cloudflare [are free too](https://www.backblaze.com/cloud-storage/pricing).
 - **If your files must stay in Europe:** OVHcloud, B2 and IDrive all have sites there. [Hetzner](https://www.hetzner.com/storage/object-storage/), $9, is a German company and stores only in Germany and Finland.
 - **If you already run on Amazon, Google or Azure:** stay for files used inside that cloud. For files you send out to the public, moving them can cut a $190 bill to $8.
@@ -55,7 +57,7 @@ We found no independent speed test that covers these services, and we did not te
 
 Not counted: speed, support, and how many sites hold each file. Amazon S3 keeps files [in at least three](https://aws.amazon.com/s3/storage-classes/); some here use one. With more weight on uptime or on the tools, the same services lead and Hetzner stays last.
 
-The bill is for the standard class, in US dollars before tax, from the makers' pages on 1 January 2027. We count 1 TB as 1,000 GB, which is 931 of the larger GiB some makers bill in, and leave out charges for requests, which depend on how many files you have. Amazon is priced in N. Virginia, Google in Iowa, Azure in East US.
+The bill is for the standard class, in US dollars before tax, from the makers' pages on 1 January 2027. We count 1 TB as 1,000 GB, which is 931 of the larger GiB some makers bill in, and leave out charges for requests, which depend on how many files you have. Amazon is priced in N. Virginia, Google in Iowa, Azure in East US. Downloads are counted in plain GB; if Amazon and Azure count them in GiB, their bills are $180 and $173.
 
 Left out: [Wasabi](https://wasabi.com/pricing), $7.99 a TB, which [may suspend you](https://wasabi.com/pricing/faq) if downloads regularly pass what you store. We did not look at Oracle, IBM, Alibaba, Vultr, Linode or Scaleway. To run your own, look at [Garage](https://garagehq.deuxfleurs.fr/) or [SeaweedFS](https://github.com/seaweedfs/seaweedfs), both open source.
 
@@ -77,7 +79,7 @@ IDrive e2 is the cheapest way here to get everything on our list, by about 60 ce
 
 [![OVHcloud Object Storage's website, January 2027](assets/screens/ovhcloud.jpg)](ovhcloud.md)
 
-OVHcloud charges for storage only: downloads are free, with no limit that we found. It ticks everything on our list and has sites on four continents. **Watch out:** Prices on its US site are marked as approximate, and come from a rate per hour.
+OVHcloud charges for storage only: there is no download fee. It ticks everything on our list and has sites on four continents. **Watch out:** Its terms let it limit very heavy use.
 
 [More on OVHcloud Object Storage: price, features and score](ovhcloud.md)
 

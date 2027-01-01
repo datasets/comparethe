@@ -11,7 +11,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pri
 screenshot: assets/screens/ovhcloud.jpg
 ---
 
-OVHcloud charges for storage only: downloads are free, with no limit that we found. It ticks everything on our list and has sites on four continents.
+OVHcloud charges for storage only: there is no download fee. It ticks everything on our list and has sites on four continents.
 
 ![OVHcloud Object Storage's website, January 2027](assets/screens/ovhcloud.jpg)
 
@@ -36,6 +36,7 @@ OVHcloud charges for storage only: downloads are free, with no limit that we fou
 
 ## Watch out for
 
+- Its [terms](https://us.ovhcloud.com/legal/service-specific-terms) let it limit use that strains the shared network.
 - Its US price list marks prices as approximate.
 - Object storage is one small part of a large hosting company's menu, so there is more to find your way around.
 
