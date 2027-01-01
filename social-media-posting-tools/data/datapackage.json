@@ -1,0 +1,113 @@
+{
+  "name": "social-media-posting-tools",
+  "title": "Social media schedulers compared: price, networks, statistics and time savers",
+  "description": "Plans, prices and features read from the makers' own pages on 1 January 2027, and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/social-media-posting-tools",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plan",
+            "type": "string"
+          },
+          {
+            "name": "price_usd_month_paid_yearly",
+            "type": "number",
+            "description": "The yearly charge divided by 12, before tax, for five accounts (four for Metricool Starter without X)"
+          },
+          {
+            "name": "price_usd_month_paid_monthly",
+            "type": "number",
+            "description": "Empty where the maker's page does not show it"
+          },
+          {
+            "name": "our_score",
+            "type": "number"
+          },
+          {
+            "name": "reach_points_of_50",
+            "type": "number"
+          },
+          {
+            "name": "history_points_of_25",
+            "type": "number",
+            "description": "Scaled down where a main network has shorter or no statistics: Metricool + X, Pallyy, Postiz, Later"
+          },
+          {
+            "name": "time_savers_points_of_25",
+            "type": "number"
+          },
+          {
+            "name": "main_networks_of_5",
+            "type": "number",
+            "description": "LinkedIn, Facebook, X, Instagram and YouTube, up to the number of accounts the plan allows"
+          },
+          {
+            "name": "full_youtube_videos",
+            "type": "string"
+          },
+          {
+            "name": "other_networks_of_4",
+            "type": "number",
+            "description": "TikTok, Threads, Pinterest and Bluesky"
+          },
+          {
+            "name": "posts_included",
+            "type": "string"
+          },
+          {
+            "name": "statistics_kept",
+            "type": "string"
+          },
+          {
+            "name": "spreadsheet_upload",
+            "type": "string",
+            "description": "'no' means not offered on this plan, or not found in the maker's pages"
+          },
+          {
+            "name": "first_comment",
+            "type": "string"
+          },
+          {
+            "name": "image_editor_or_canva",
+            "type": "string"
+          },
+          {
+            "name": "ai_captions",
+            "type": "string"
+          },
+          {
+            "name": "score_if_equal_weights",
+            "type": "number"
+          },
+          {
+            "name": "score_if_70_15_15",
+            "type": "number"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "plan"
+      }
+    }
+  ]
+}
