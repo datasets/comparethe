@@ -26,6 +26,7 @@ Google Cloud Storage has everything on our list, and the highest bill for our mo
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | All four |
 | **Regions** | the US, Europe and Asia-Pacific |
+| **Sites holding each file** | [Two or more](https://docs.cloud.google.com/storage/docs/availability-durability) |
 
 [Website](https://cloud.google.com/storage) · [Prices](https://cloud.google.com/storage/pricing)
 

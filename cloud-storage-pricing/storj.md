@@ -26,6 +26,7 @@ Storj splits each file into pieces and spreads them over many computers around t
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | No lifecycle rules |
 | **Regions** | the US, Europe and Asia-Pacific |
+| **Sites holding each file** | [Many](https://www.storj.io/cloud-object-storage/) |
 
 [Website](https://www.storj.io/) · [Prices](https://www.storj.io/pricing/)
 

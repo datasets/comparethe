@@ -11,7 +11,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/cloud-storage-pri
 screenshot: assets/screens/idrive-e2.jpg
 ---
 
-IDrive e2 is the cheapest way here to get everything on our list, by about 60 cents. Downloads are free up to three times what you store.
+IDrive e2 has everything on our list, for $7. Downloads are free up to three times what you store.
 
 ![IDrive e2's website, January 2027](assets/screens/idrive-e2.jpg)
 
@@ -26,6 +26,7 @@ IDrive e2 is the cheapest way here to get everything on our list, by about 60 ce
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | All four |
 | **Regions** | the US, Europe and Asia-Pacific |
+| **Sites holding each file** | Not stated |
 
 [Website](https://www.idrive.com/s3-storage-e2/) · [Prices](https://www.idrive.com/s3-storage-e2/pricing)
 

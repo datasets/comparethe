@@ -13,53 +13,53 @@ Object storage keeps files for websites, apps and backups, and bills for what yo
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying more buys almost nothing here. Ten of the eleven score between 80 and 90, and a gap of ten points is one missing tool, while the bill runs from $7 to $230. The difference is the download fee.
+Paying more buys almost nothing here. Ten of the eleven score between 80 and 90, and ten points is one missing tool, while the bill runs from $7 to $230. The difference is the download fee. The catch is that OVHcloud and B2 keep each file at one site.
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "530px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 <div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
-| Service | Month's bill | Our score | Downloads | Uptime promise | Protection and S3 tools |
+| Service | Month's bill | Our score | Downloads | Protection and S3 tools | Sites holding each file |
 |---|---|---|---|---|---|
-| **<span style={{ whiteSpace: "nowrap" }}>[IDrive e2](idrive-e2.md)</span>** | **$7** | **90** | Free up to 3 times what you store | 99.9% | All four |
-| **<span style={{ whiteSpace: "nowrap" }}>[OVHcloud](ovhcloud.md)</span>** | **$8** | **90** | Free | 99.9% | All four |
-| <span style={{ whiteSpace: "nowrap" }}>[Tigris](tigris.md)</span> | $19 | 90 | Free | 99.9% | All four |
-| <span style={{ whiteSpace: "nowrap" }}>[Amazon S3](amazon-s3.md)</span> | $192 | 90 | $0.09 a GB after the first 100 GB | 99.9% | All four |
-| <span style={{ whiteSpace: "nowrap" }}>[Google Cloud Storage](google-cloud-storage.md)</span> | $230 | 90 | $0.12 a GiB after the first 100 GB | 99.9% | All four |
-| **<span style={{ whiteSpace: "nowrap" }}>[Backblaze B2](backblaze-b2.md)</span>** | **$7** | **86** | Free up to 3 times what you store | 99.9% | All four |
-| <span style={{ whiteSpace: "nowrap" }}>[Cloudflare R2](cloudflare-r2.md)</span> | $18 | 80 | Free | 99.9% | No versioning |
-| <span style={{ whiteSpace: "nowrap" }}>[Storj](storj.md)</span> | $21 | 80 | $7 a TB | 99.9% | No lifecycle rules |
-| <span style={{ whiteSpace: "nowrap" }}>[DigitalOcean Spaces](digitalocean-spaces.md)</span> | $27 | 80 | 1 TiB included, then $0.01 a GiB | 99.9% | No object lock listed |
-| <span style={{ whiteSpace: "nowrap" }}>[Azure Blob Storage](azure-blob.md)</span> | $185 | 80 | $0.087 a GB after the first 100 GB | 99.9% | No S3 API |
-| <span style={{ whiteSpace: "nowrap" }}>[Hetzner](hetzner.md)</span> | $9 | 48 | 1 TB included, then $1.20 a TB | None found | All four |
+| **<span style={{ whiteSpace: "nowrap" }}>[IDrive e2](idrive-e2.md)</span>** | **$7** | **90** | Free up to 3 times what you store | All four | Not stated |
+| **<span style={{ whiteSpace: "nowrap" }}>[OVHcloud](ovhcloud.md)</span>** | **$8** | **90** | Free | All four | [One](https://us.ovhcloud.com/public-cloud/object-storage/) |
+| <span style={{ whiteSpace: "nowrap" }}>[Tigris](tigris.md)</span> | $19 | 90 | Free | All four | [Depends on bucket type](https://www.tigrisdata.com/docs/buckets/locations/) |
+| <span style={{ whiteSpace: "nowrap" }}>[Amazon S3](amazon-s3.md)</span> | $192 | 90 | $0.09 a GB after the first 100 GB | All four | [Three or more](https://aws.amazon.com/s3/storage-classes/) |
+| <span style={{ whiteSpace: "nowrap" }}>[Google Cloud Storage](google-cloud-storage.md)</span> | $230 | 90 | $0.12 a GiB after the first 100 GB | All four | [Two or more](https://docs.cloud.google.com/storage/docs/availability-durability) |
+| **<span style={{ whiteSpace: "nowrap" }}>[Backblaze B2](backblaze-b2.md)</span>** | **$7** | **86** | Free up to 3 times what you store | All four | [One](https://www.backblaze.com/blog/data-center-design/) |
+| <span style={{ whiteSpace: "nowrap" }}>[Cloudflare R2](cloudflare-r2.md)</span> | $18 | 80 | Free | No versioning | [Several](https://developers.cloudflare.com/r2/reference/durability/) |
+| <span style={{ whiteSpace: "nowrap" }}>[Storj](storj.md)</span> | $21 | 80 | $7 a TB | No lifecycle rules | [Many](https://www.storj.io/cloud-object-storage/) |
+| <span style={{ whiteSpace: "nowrap" }}>[DigitalOcean Spaces](digitalocean-spaces.md)</span> | $27 | 80 | 1 TiB included, then $0.01 a GiB | No object lock listed | Not stated |
+| <span style={{ whiteSpace: "nowrap" }}>[Azure Blob Storage](azure-blob.md)</span> | $185 | 80 | $0.087 a GB after the first 100 GB | No S3 API | [One, as priced](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy) |
+| <span style={{ whiteSpace: "nowrap" }}>[Hetzner](hetzner.md)</span> | $9 | 48 | 1 TB included, then $1.20 a TB | All four | [One](https://docs.hetzner.com/storage/object-storage/faq/general/) |
 
 </div>
 
-Object lock stops a file being changed or deleted for a set time. Lifecycle rules delete or move old files for you. The S3 API lets tools made for Amazon S3 work with the service.
+Object lock stops a file being changed or deleted for a set time. Lifecycle rules delete or move old files for you. Versioning keeps the old copy when a file is replaced. The S3 API lets tools made for Amazon S3 work with the service.
 
 ## Which one?
 
 - **For most small teams:** any of three, all $7 or $8. Choose by what might change:
-  - [IDrive e2](https://www.idrive.com/s3-storage-e2/pricing) is the cheapest with everything on our list, if you store 1 TB or more. It bills for a whole one even if you keep less.
-  - [Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) is the one for less than 1 TB: you pay for what you keep, and the first 10 GB is free. It has [no site in Asia](https://www.backblaze.com/docs/cloud-storage-data-regions).
+  - [IDrive e2](https://www.idrive.com/s3-storage-e2/pricing) has everything on our list, Asia included, if you store 1 TB or more.
+  - [Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) if you store less: you pay only for what you keep. It has [no site in Asia](https://www.backblaze.com/docs/cloud-storage-data-regions).
   - [OVHcloud](https://us.ovhcloud.com/public-cloud/object-storage/) is the one if downloads may grow. The other two charge $0.01 a GB past three times what you store; OVHcloud has no download fee, though [its terms](https://us.ovhcloud.com/legal/service-specific-terms) let it limit very heavy use.
-- **If your site runs on Cloudflare:** [R2](https://developers.cloudflare.com/r2/pricing/), $18, with free downloads. B2 is cheaper and its downloads through Cloudflare [are free too](https://www.backblaze.com/cloud-storage/pricing).
+- **If these are your only copies:** keep them at two of the three above, about $14 a month, or use [Cloudflare R2](https://developers.cloudflare.com/r2/pricing/), $18, which spreads each file over several data centres.
 - **If your files must stay in Europe:** OVHcloud, B2 and IDrive all have sites there. [Hetzner](https://www.hetzner.com/storage/object-storage/), $9, is a German company and stores only in Germany and Finland.
-- **If you already run on Amazon, Google or Azure:** stay for files used inside that cloud. For files you send out to the public, moving them can cut a $190 bill to $8.
+- **If you already run on Amazon, Google or Azure:** stay for files used inside that cloud. For files you send out to the public, moving them can cut a $190 bill to $8, after a one-off fee to take them out.
 
 ## About the scores
 
-We found no independent speed test that covers these services, and we did not test them. The score counts what each maker promises and offers on its own pages:
+We did not test the services, and found no independent speed test that covers them. The score counts what each maker promises on its own pages:
 
-- **Uptime promise (40 points):** the share of each month the maker commits to being up. On our scale 99.9%, which ten of them promise, earns 30 and no promise earns none.
+- **Uptime promise (40 points):** the share of each month the maker commits to being up. 99.99% would earn all 40, the 99.9% that ten of them promise earns 30, and no promise earns none.
 - **Protection and S3 tools (40):** ten each for versioning, object lock, lifecycle rules and the S3 API.
 - **Regions (20):** eight each for the US and Europe, four for Asia-Pacific.
 
-Not counted: speed, support, and how many sites hold each file. Amazon S3 keeps files [in at least three](https://aws.amazon.com/s3/storage-classes/); some here use one. With more weight on uptime or on the tools, the same services lead and Hetzner stays last.
+Not counted: speed, support, and how many sites hold each file, because some makers don't say.
 
-The bill is for the standard class, in US dollars before tax, from the makers' pages on 1 January 2027. We count 1 TB as 1,000 GB, which is 931 of the larger GiB some makers bill in, and leave out charges for requests, which depend on how many files you have. Amazon is priced in N. Virginia, Google in Iowa, Azure in East US. Downloads are counted in plain GB; if Amazon and Azure count them in GiB, their bills are $180 and $173.
+The bill is for the standard class, in US dollars before tax, from the makers' pages on 1 January 2027. We count 1 TB as 1,000 GB, which is 931 of the larger GiB some makers bill in, and leave out charges for requests. Amazon is priced in N. Virginia, Google in Iowa, Azure in East US.
 
-Left out: [Wasabi](https://wasabi.com/pricing), $7.99 a TB, which [may suspend you](https://wasabi.com/pricing/faq) if downloads regularly pass what you store. We did not look at Oracle, IBM, Alibaba, Vultr, Linode or Scaleway. To run your own, look at [Garage](https://garagehq.deuxfleurs.fr/) or [SeaweedFS](https://github.com/seaweedfs/seaweedfs), both open source.
+Left out: [Wasabi](https://wasabi.com/pricing), $7.99 a TB, which [may suspend you](https://wasabi.com/pricing/faq) if downloads regularly pass what you store. We did not look at Oracle, IBM, Vultr, Linode or Scaleway. To run your own, try [Garage](https://garagehq.deuxfleurs.fr/) or [SeaweedFS](https://github.com/seaweedfs/seaweedfs), both open source.
 
 Download the [prices, scores and sources](https://github.com/datasets/comparethe/blob/main/cloud-storage-pricing/data/cloud-storage-pricing.csv).
 
@@ -71,7 +71,7 @@ Best score first.
 
 [![IDrive e2's website, January 2027](assets/screens/idrive-e2.jpg)](idrive-e2.md)
 
-IDrive e2 is the cheapest way here to get everything on our list, by about 60 cents. Downloads are free up to three times what you store. **Watch out:** It bills for at least 1 TB, $6.95, however little you keep.
+IDrive e2 has everything on our list, for $7. Downloads are free up to three times what you store. **Watch out:** It bills for at least 1 TB, $6.95, however little you keep.
 
 [More on IDrive e2: price, features and score](idrive-e2.md)
 

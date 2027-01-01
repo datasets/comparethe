@@ -25,6 +25,7 @@ Backblaze B2 charges only for what you store, with no minimum, and the first 10 
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | All four |
 | **Regions** | the US and Europe |
+| **Sites holding each file** | [One](https://www.backblaze.com/blog/data-center-design/) |
 
 [Website](https://www.backblaze.com/cloud-storage) · [Prices](https://www.backblaze.com/cloud-storage/pricing)
 

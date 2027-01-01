@@ -26,6 +26,7 @@ Azure Blob Storage is Microsoft's service, and the usual choice for companies al
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | No S3 API |
 | **Regions** | the US, Europe and Asia-Pacific |
+| **Sites holding each file** | [One, as priced](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy) |
 
 [Website](https://azure.microsoft.com/en-us/products/storage/blobs) · [Prices](https://azure.microsoft.com/en-us/pricing/details/storage/blobs/)
 

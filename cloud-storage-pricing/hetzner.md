@@ -25,6 +25,7 @@ Hetzner keeps your files in Germany or Finland, for about $9 a month. The base p
 | **Uptime promise** | None found for this service |
 | **Versioning, object lock, lifecycle rules, S3 API** | All four |
 | **Regions** | Europe |
+| **Sites holding each file** | [One](https://docs.hetzner.com/storage/object-storage/faq/general/) |
 
 [Website](https://www.hetzner.com/storage/object-storage/) · [Prices](https://www.hetzner.com/storage/object-storage/)
 

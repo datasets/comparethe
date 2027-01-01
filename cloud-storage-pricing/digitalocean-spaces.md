@@ -25,6 +25,7 @@ DigitalOcean Spaces starts at $5 a month with 250 GiB of storage and 1 TiB of do
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | No object lock listed |
 | **Regions** | the US, Europe and Asia-Pacific |
+| **Sites holding each file** | Not stated |
 
 [Website](https://www.digitalocean.com/products/spaces) · [Prices](https://www.digitalocean.com/pricing/spaces-object-storage)
 

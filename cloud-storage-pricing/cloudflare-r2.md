@@ -26,6 +26,7 @@ Cloudflare R2 never charges for downloads, however many there are. The natural c
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | No versioning |
 | **Regions** | the US, Europe and Asia-Pacific |
+| **Sites holding each file** | [Several](https://developers.cloudflare.com/r2/reference/durability/) |
 
 [Website](https://www.cloudflare.com/developer-platform/products/r2/) · [Prices](https://developers.cloudflare.com/r2/pricing/)
 

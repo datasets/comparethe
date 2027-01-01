@@ -25,6 +25,7 @@ Tigris never charges for downloads and keeps copies near the people using them. 
 | **Uptime promise** | 99.9% |
 | **Versioning, object lock, lifecycle rules, S3 API** | All four |
 | **Regions** | the US, Europe and Asia-Pacific |
+| **Sites holding each file** | [Depends on bucket type](https://www.tigrisdata.com/docs/buckets/locations/) |
 
 [Website](https://www.tigrisdata.com/) · [Prices](https://www.tigrisdata.com/pricing/)
 
