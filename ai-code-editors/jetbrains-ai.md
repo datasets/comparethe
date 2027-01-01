@@ -29,6 +29,7 @@ JetBrains AI works inside IntelliJ IDEA, PyCharm and the other JetBrains editors
 | **Labs** | Anthropic, OpenAI, Google |
 | **Use included** | $10 of credits every 30 days |
 | **Your own API key** | Yes |
+| **Trains its AI on your code** | [No, unless you agree](https://www.jetbrains.com/legal/docs/terms/jetbrains-ai-platform/) |
 | **Runs on** | Mac, Windows, Linux |
 
 [Website](https://www.jetbrains.com/air/ides/) · [Prices](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html)
@@ -42,12 +43,12 @@ JetBrains AI works inside IntelliJ IDEA, PyCharm and the other JetBrains editors
 ## Watch out for
 
 - AI Assistant is supported only [until 8 January 2027](https://www.jetbrains.com/air/ides/), and Air is [still a preview](https://plugins.jetbrains.com/plugin/33314-air).
-- Some JetBrains editors cost extra, and the free AI plan [does not work in the free versions](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html) of IntelliJ IDEA and PyCharm.
+- Some JetBrains editors cost extra, and the free AI plan [does not work in free PyCharm](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html) or the old Community Editions.
 - $10 of credits, against Copilot's $15 for the same price.
 - [Not available in China](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html) since July 2026, except with your own key or a local model.
 
 ## How it scored
 
-85 out of 100: 65 of 70 for its best model, 20 of 30 for choice. Claude and GPT are strong here; its Google models are older ones that solved under a fifth of the test. We used JetBrains' published [list of models](https://www.jetbrains.com/help/ai-assistant/supported-llms.html) for the subscription. The test is [Terminal-Bench 4.1](https://www.tbench.ai/?version=4.1), 66 hard tasks. Models were run in their own labs' tools, not in this editor. [How the score works](https://datahub.io/compare/ai-code-editors#about-the-scores).
+85 out of 100: 65 of 70 for its best model, 20 of 30 for choice. Claude and GPT are strong here; its Google models are older ones that solved under a fifth of the test. The models are from [AI Assistant's list](https://www.jetbrains.com/help/ai-assistant/supported-llms.html), dated October 2026; we found none for Air. The test is [Terminal-Bench 4.1](https://www.tbench.ai/?version=4.1), 66 hard tasks. Models were run in their own labs' tools, not in this editor. [How the score works](https://datahub.io/compare/ai-code-editors#about-the-scores).
 
 Compare it with the others: [AI code editors compared](https://datahub.io/compare/ai-code-editors). Prices are for one developer, billed by the month, before tax, read on 1 January 2027.

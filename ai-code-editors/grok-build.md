@@ -8,9 +8,6 @@ website: https://cursor.com/
 price_plan: "Plus"
 price_usd_month: 8
 free_plan: "Limited agent and chat"
-our_score:
-best_model_test_pct: 38.79
-score_source: https://github.com/datasets/comparethe/blob/main/ai-code-editors/data/scores.csv
 runs_on: "Mac, Windows, Linux"
 screenshot: assets/screens/grok-build.jpg
 ---
@@ -25,7 +22,7 @@ screenshot: assets/screens/grok-build.jpg
 | **Dearer plans** | Premium $30, Super $100, Ultra $200 |
 | **Free plan** | Limited agent and chat |
 | **Our score** | None: see below |
-| **Best model included, and its test result** | Grok 4.7, 39% |
+| **Best model included, and its test result** | Grok 4.7, not tested as sold |
 | **Labs** | Its own only; others are billed on top from $30 a month |
 | **Use included** | Weekly pool, amount not stated |
 | **Your own API key** | Not on Plus |

@@ -15,7 +15,7 @@ runs_on: "Mac, Windows, Linux"
 screenshot: assets/screens/antigravity.jpg
 ---
 
-Antigravity is Google's tool for building software with agents. Its free plan is the only free one on our chart, and its model is as strong as the best on Trae's $20 plan.
+Antigravity is Google's tool for building software with agents. Its free plan is the only free one on our chart, and it includes a strong model, Gemini Helium.
 
 ![Google Antigravity's website, January 2027](assets/screens/antigravity.jpg)
 

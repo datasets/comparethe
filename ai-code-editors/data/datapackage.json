@@ -66,11 +66,13 @@
           },
           {
             "name": "score_if_85_15",
-            "type": "number"
+            "type": "number",
+            "description": "The score if the best model counted for 85 and choice for 15"
           },
           {
             "name": "score_if_50_50",
-            "type": "number"
+            "type": "number",
+            "description": "The score if the two parts counted equally"
           },
           {
             "name": "price_and_plan_sources",
