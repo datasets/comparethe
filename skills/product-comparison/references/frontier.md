@@ -31,6 +31,16 @@ Worked example, invented figures, with weights of 60 for accuracy, 25 for ease o
 | Tool A | 85 | 70 | 0 | 51 + 17.5 + 0 = **69** |
 | Tool B | 75 | 60 | 100 | 45 + 15 + 15 = **75** |
 
+Rules learned from scoring ten pages, each of which a checker caught us breaking:
+
+- **Silence is not a no.** Where a maker does not say, look in its help pages and changelog first; then use the lowest step above zero or leave the product out, and write "not stated".
+- **One definition for every product,** and read at the level of the plan that was scored: limits on paid add-ons, on single networks or on one phone system often undo a full mark.
+- **How much use you get** (credits, posts, number of devices) is a column in the table, not a part of the score.
+- **Include every plan one person can buy.** A dearer plan from a maker already on the page may beat the big name for less.
+- **Where makers use two units that nearly match** (ISO and ANSI lumens), score in wide bands that no product would leave if the units differ by a fifth.
+- **The pick must win its own test:** if something cheaper scores the same, that is the pick. Beside the pick, name its nearest cheaper rival and say what the extra money buys.
+- **Say beside the chart what the score leaves out** when a reader would assume it is in there (an AI builder's designs, a projector's picture).
+
 A product missing a part is left off the chart and named below it, not guessed. A bonus, not needed: the open data lets readers put in their own weights. Do not build controls for that on the page.
 
 ## Both charts, frontier first
@@ -39,7 +49,7 @@ The page opens with the frontier and, one sentence later, the ranked bars. They 
 
 - **Frontier:** [../assets/frontier.html](../assets/frontier.html). Plot the points and draw no line: readers see which are high and to the left. Turn the line on (`line: true`) only when it climbs in three or more clear steps and a reader would get it without help. A flat picture is still a finding, "paying more buys little"; say so in the sentence under it. Colour by free or paid, the same colours as the bars.
 - **Ranked bars:** [../assets/ranked.html](../assets/ranked.html). Score as length, price in its own column, free ones in the highlight colour. Readers click a heading to sort by name, score or price; a Markdown table cannot do that.
-- **Bars only** if every option costs the same.
+- **Bars only** if every option costs the same, or most are free and the rest give no clear price (habit trackers).
 
 **Prices by the month for anything sold as a subscription:** the yearly plan divided by 12, labelled "a month, paid yearly", with the by-the-month price in the text or on the product's page. Months are how people think about these prices.
 
@@ -64,7 +74,7 @@ A product is often two or three offers: free, first paid plan, top plan. AI mode
 
 ## Draw it
 
-Copy both assets into the page's folder (`price-vs-quality.html` for the frontier, `scores-and-prices.html` for the bars) and change only the `CONFIG` block. They sort the bars and work out the frontier from the exact figures and show them rounded. The frontier draws itself at whatever width it is given.
+Easiest: build the charts, table and data together with [../scripts/pagelib.py](../scripts/pagelib.py), so a corrected fact changes everywhere at once. By hand: copy both assets into the page's folder (`price-vs-quality.html` for the frontier, `scores-and-prices.html` for the bars) and change only the `CONFIG` block. They sort the bars and work out the frontier from the exact figures and show them rounded. The frontier draws itself at whatever width it is given.
 
 **The charts go at the top, straight after the opening two or three sentences, and the table straight under them.** All are always in view: no switch, because readers miss it.
 
