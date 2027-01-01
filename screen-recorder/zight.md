@@ -9,6 +9,8 @@ price_usd_month_paid_yearly: 12
 price_usd_month_paid_monthly: 15
 free_plan: "One person, 5 minutes a recording"
 our_score: 87.5
+runs_on: "Mac, Windows, Chrome, iPhone, Android"
+open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/screen-recorder/data/scores.csv
 screenshot: assets/screens/zight.jpg
 ---

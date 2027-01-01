@@ -26,7 +26,7 @@
           {
             "name": "price_usd_month_paid_yearly",
             "type": "number",
-            "description": "One person; the yearly charge divided by 12, before tax. ScreenPal's team plan needs three people"
+            "description": "One person; the yearly charge divided by 12, before tax. ScreenPal's team plan needs three people; its Solo Max price is the regular one, $7.50 in a sale on the day"
           },
           {
             "name": "price_usd_month_paid_monthly",
@@ -61,7 +61,7 @@
             "description": "'no or not listed' means the maker's pages we read do not list it on this plan"
           },
           {
-            "name": "link_password",
+            "name": "password_or_private_link",
             "type": "string"
           },
           {
@@ -85,7 +85,7 @@
             "type": "string"
           },
           {
-            "name": "adds_zooms",
+            "name": "automatic_zooms",
             "type": "string"
           },
           {

@@ -9,6 +9,8 @@ price_usd_month_paid_yearly: 15
 price_usd_month_paid_monthly: 18
 free_plan: "25 recordings of up to 5 minutes"
 our_score: 93.8
+runs_on: "Mac, Windows, Chrome, iPhone, Android"
+open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/screen-recorder/data/scores.csv
 screenshot: assets/screens/loom.jpg
 ---
@@ -23,7 +25,7 @@ Loom is the best-known name for sending a video in place of a meeting. It does t
 | **Price a month, paid monthly** | $18 a person |
 | **Business + AI** | $20 paid yearly, $24 paid monthly |
 | **Free plan** | 25 recordings of up to 5 minutes, up to 10 people |
-| **Our score** | 88 out of 100; Business + AI 94; free plan 44 |
+| **Our score** | 88 out of 100; Business + AI 94; free plan 53 |
 | **Sharing** | Link, password, view counts, comments |
 | **Editing** | Trim, captions; silence removal on Business + AI |
 | **Runs on** | Mac, Windows, Chrome, iPhone, Android |
@@ -32,14 +34,14 @@ Loom is the best-known name for sending a video in place of a meeting. It does t
 
 ## Good for
 
-- Records on computers and phones, with [no limit on length or number](https://www.atlassian.com/software/loom/pricing) once you pay.
+- Records on computers and phones, with [no limit on the number of videos](https://www.atlassian.com/software/loom/pricing) once you pay.
 - Fits with Jira and Confluence: the same company, Atlassian, makes all three.
 - Captions and transcripts in more than 50 languages.
 
 ## Watch out for
 
 - Cutting silences and filler words needs the dearer Business + AI plan, $20.
-- The free plan stops at 25 recordings of 5 minutes.
+- The free plan stops at 25 recordings of 5 minutes. On paid plans, its pages say both "unlimited" and ["up to 6 hours"](https://support.atlassian.com/loom/docs/business-plan-faq/) a recording.
 - About twice what ScreenPal or Cap charges, for the same kind of link.
 
 ## How it scored

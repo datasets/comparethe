@@ -8,7 +8,9 @@ website: https://screen.studio/
 price_usd_month_paid_yearly: 9
 price_usd_month_paid_monthly: 29
 free_plan: "None"
-our_score: 71.2
+our_score: 80.0
+runs_on: "Mac"
+open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/screen-recorder/data/scores.csv
 screenshot: assets/screens/screen-studio.jpg
 ---
@@ -22,8 +24,8 @@ Screen Studio makes polished demos on a Mac, zooming in on your clicks as it goe
 | **Price a month, paid yearly** | $9 |
 | **Price a month, paid monthly** | $29 |
 | **Free plan** | None |
-| **Our score** | 71 out of 100 |
-| **Sharing** | Link, view counts, comments; no password listed |
+| **Our score** | 80 out of 100 |
+| **Sharing** | [Private links](https://screen.studio/), view counts, comments |
 | **Editing** | Trim, captions, silence removal, zooms |
 | **Runs on** | Mac |
 
@@ -43,6 +45,6 @@ Screen Studio makes polished demos on a Mac, zooming in on your clicks as it goe
 
 ## How it scored
 
-71 out of 100: 26 of 35 for sharing, 25 of 25 for editing, 15 of 20 for limits, 5 of 20 for devices, because it runs only on a Mac. [How the score works](https://datahub.io/compare/screen-recorder#about-the-scores).
+80 out of 100: 35 of 35 for sharing, 25 of 25 for editing, 15 of 20 for limits, 5 of 20 for devices, because it runs only on a Mac. [How the score works](https://datahub.io/compare/screen-recorder#about-the-scores).
 
 Compare it with the others: [screen recorders compared](https://datahub.io/compare/screen-recorder). Prices are for one person, before tax, read on 1 January 2027. A yearly price is the year's charge divided by 12.

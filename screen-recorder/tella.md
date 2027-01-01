@@ -9,6 +9,8 @@ price_usd_month_paid_yearly: 16
 price_usd_month_paid_monthly: 29
 free_plan: "None; 7-day trial"
 our_score: 90.0
+runs_on: "Mac, Windows, Chrome"
+open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/screen-recorder/data/scores.csv
 screenshot: assets/screens/tella.jpg
 ---

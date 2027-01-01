@@ -8,12 +8,14 @@ website: https://cap.so/
 price_usd_month_paid_yearly: 8.16
 price_usd_month_paid_monthly: 12
 free_plan: "Personal use only; 25 links a month"
-our_score: 83.8
+our_score: 90.0
+runs_on: "Mac, Windows, Linux"
+open_source: true
 score_source: https://github.com/datasets/comparethe/blob/main/screen-recorder/data/scores.csv
 screenshot: assets/screens/cap.jpg
 ---
 
-Cap is the open-source answer to Loom, at about half the price. You can run the sharing service on your own server if you ever want to leave.
+Cap is the open-source answer to Loom, at about half the price. It cuts silences and adds zooms for you, which Loom's $15 plan does not. You can run the sharing service on your own server if you ever want to leave.
 
 ![Cap's website, January 2027](assets/screens/cap.jpg)
 
@@ -22,9 +24,9 @@ Cap is the open-source answer to Loom, at about half the price. You can run the 
 | **Price a month, Pro, paid yearly** | About $8 a person |
 | **Price a month, paid monthly** | $12 a person |
 | **Free plan** | Personal use only; 25 links a month, 5 minutes each |
-| **Our score** | 84 out of 100 |
+| **Our score** | 90 out of 100 |
 | **Sharing** | Link, password, view counts, comments |
-| **Editing** | Trim, captions, zooms |
+| **Editing** | Trim, captions, silence removal, zooms |
 | **Runs on** | Mac, Windows, Linux |
 | **Open source** | Yes |
 
@@ -40,10 +42,10 @@ Cap is the open-source answer to Loom, at about half the price. You can run the 
 
 - The free plan is for personal use, so work needs Pro.
 - No iPhone or Android app yet: an iPhone one has been [announced](https://cap.so/changelog/mobile).
-- No silence or filler-word removal listed.
+- Cutting silences and filler words is [new, from November 2026](https://cap.so/changelog).
 
 ## How it scored
 
-84 out of 100: 35 of 35 for sharing, 19 of 25 for editing, 20 of 20 for limits, 10 of 20 for devices. Our score gives nothing for being open source. [How the score works](https://datahub.io/compare/screen-recorder#about-the-scores).
+90 out of 100: 35 of 35 for sharing, 25 of 25 for editing, 20 of 20 for limits, 10 of 20 for devices. Our score gives nothing for being open source. [How the score works](https://datahub.io/compare/screen-recorder#about-the-scores).
 
 Compare it with the others: [screen recorders compared](https://datahub.io/compare/screen-recorder). Prices are for one person, before tax, read on 1 January 2027. A yearly price is the year's charge divided by 12.

@@ -7,29 +7,30 @@
      line:true joins the points that nothing cheaper, or at the same price, beats, and bolds their names. Off by default.
      nudge = pixels sideways, only to part two points that would hide each other.
      phone = another side for the label under 480px wide, or [right, down, "start|middle|end"] in pixels.
+     ticks:[5,10,20,50] with xMin above 0 = a price axis in multiples, for prices that run from a few dollars to hundreds. No free options then.
      sure:false = a figure the page marks as unconfirmed: drawn hollow and left out of the frontier. -->
 <script>
 const CONFIG = {
   heading: "Screen recorders: price and score",
   sub: "Higher is better, further left is cheaper.",
   xTitle: "Price a month for one person, US$, paid yearly", yTitle: "Our score, out of 100",
-  xMax: 22, yUnit: "", yMin: 20, yMax: 110, xStep: 5, yStep: 20,
+  xMax: 22, yUnit: "", yMin: 40, yMax: 100, xStep: 5, yStep: 10,
   money: v => v ? "$" + Math.round(v) : "Free", score: v => Math.round(v) + " out of 100",
   groups: { b: "Free", a: "Paid" },
   source: "Our score: sharing (35), editing (25), limits (20), devices (20), from makers' pages, 1 January 2027. It counts features; it does not judge quality.",
   line: false,
   points: [
-    {"name": "ScreenPal Team", "x": 8, "y": 100.0, "group": "a", "side": "above", "phone": "above", "note": "$12 a month if paid monthly. No limits.", "sure": true},
-    {"name": "Loom + AI", "x": 20, "y": 93.8, "group": "a", "side": "above", "phone": [8, -13, "end"], "note": "$24 a month if paid monthly. No limits.", "sure": true},
+    {"name": "ScreenPal Team", "x": 8, "y": 93.8, "group": "a", "side": "above-left", "phone": "above-left", "note": "$12 a month if paid monthly. No limits.", "sure": true},
+    {"name": "Loom + AI", "x": 20, "y": 93.8, "group": "a", "side": "above", "phone": [16, -13, "end"], "note": "$24 a month if paid monthly. No limits.", "sure": true},
+    {"name": "Solo Max", "x": 10, "y": 93.8, "group": "a", "side": "above-right", "phone": "above-right", "note": "No limits.", "sure": true},
     {"name": "Tella", "x": 16, "y": 90.0, "group": "a", "side": "right", "note": "$29 a month if paid monthly. 6 hours a clip.", "sure": true},
-    {"name": "Screenity", "x": 10, "y": 90.0, "group": "a", "side": "above", "note": "2 hours each.", "sure": true},
-    {"name": "Loom", "x": 15, "y": 87.5, "group": "a", "side": "below", "note": "$18 a month if paid monthly. No limits.", "sure": true},
-    {"name": "Zight", "x": 12, "y": 87.5, "group": "a", "side": "below", "note": "$15 a month if paid monthly. No limits.", "sure": true},
-    {"name": "Cap", "x": 8.16, "y": 83.8, "group": "a", "side": "left", "note": "$12 a month if paid monthly. No limits.", "sure": true},
-    {"name": "Screen Studio", "x": 9, "y": 71.2, "group": "a", "side": "right", "note": "$29 a month if paid monthly. Links up to 30 minutes.", "sure": true},
-    {"name": "ScreenPal free", "x": 0, "y": 63.8, "group": "b", "side": "right", "note": "15 minutes each, 10 hosted.", "sure": true},
-    {"name": "Loom free", "x": 0, "y": 43.8, "group": "b", "side": "right", "note": "5 minutes each, 25 in all.", "sure": true},
-    {"name": "OBS Studio", "x": 0, "y": 30.0, "group": "b", "side": "right", "note": "No limits, but no links.", "sure": true}
+    {"name": "Screenity", "x": 10, "y": 90.0, "group": "a", "side": "below", "phone": [4, 21, "end"], "note": "2 hours each.", "sure": true},
+    {"name": "Loom", "x": 15, "y": 87.5, "group": "a", "side": "below", "phone": [2, 22, "start"], "note": "$18 a month if paid monthly. No limits.", "sure": true},
+    {"name": "Zight", "x": 12, "y": 87.5, "group": "a", "side": "right", "phone": [0, 22, "middle"], "note": "$15 a month if paid monthly. No limits.", "sure": true},
+    {"name": "Cap", "x": 8.16, "y": 90.0, "group": "a", "side": "left", "note": "$12 a month if paid monthly. No limits.", "sure": true},
+    {"name": "Screen Studio", "x": 9, "y": 80.0, "group": "a", "side": "right", "note": "$29 a month if paid monthly. Links up to 30 minutes.", "sure": true},
+    {"name": "ScreenPal free", "x": 0, "y": 57.5, "group": "b", "side": "right", "note": "15 minutes each, 10 hosted.", "sure": true},
+    {"name": "Loom free", "x": 0, "y": 52.5, "group": "b", "side": "right", "note": "5 minutes each, 25 in all.", "sure": true}
   ]
 };
 </script>
@@ -54,7 +55,7 @@ const CONFIG = {
 </main>
 <script>
 const C = CONFIG, $ = id => document.getElementById(id), H = 410, L = 56, R = 14, T = 28, B = 44; let W = 640;
-const X = v => L + v / C.xMax * (W - L - R), PX = p => X(p.x) + (p.nudge || 0), Y = v => H - B - (v - C.yMin) / (C.yMax - C.yMin) * (H - T - B);
+const X = v => L + (C.ticks ? Math.log(v / C.xMin) / Math.log(C.xMax / C.xMin) : v / C.xMax) * (W - L - R), PX = p => X(p.x) + (p.nudge || 0), Y = v => H - B - (v - C.yMin) / (C.yMax - C.yMin) * (H - T - B);
 const front = []; let best = -Infinity;
 if (C.line) for (const p of C.points.filter(p => p.sure).sort((p, q) => p.x - q.x || q.y - p.y)) if (p.y > best) { best = p.y; front.push(p); }
 const mark = (g, x, y, hollow) => { const s = `fill="${hollow ? "var(--surface)" : `var(--${g})`}" stroke="${hollow ? `var(--${g})` : "var(--surface)"}" stroke-width="2"`;
@@ -67,7 +68,7 @@ function draw() {
 W = Math.max(300, $("chart").clientWidth);
 let s = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="group" aria-label="${C.heading}.">`;
 for (let v = C.yMin; v <= C.yMax; v += C.yStep) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="tick" x="${L - 18}" y="${Y(v) + 4}" text-anchor="end">${v}${C.yUnit}</text>`;
-for (let v = 0; v <= C.xMax; v += C.xStep) s += `<text class="tick" x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${C.money(v)}</text>`;
+for (const v of C.ticks || Array.from({ length: Math.floor(C.xMax / C.xStep) + 1 }, (_, i) => i * C.xStep)) s += `<text class="tick" x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${C.money(v)}</text>`;
 s += `<text x="0" y="14">${C.yTitle}</text><text x="${W - R}" y="${H - 8}" text-anchor="end">${C.xTitle}</text>`;
 if (front.length > 1) s += `<path class="line" d="M${front.map(p => `${PX(p)} ${Y(p.y)}`).join("L")}"/>`;
 const at = { right: [12, 4, "start"], left: [-12, 4, "end"], above: [0, -13, "middle"], below: [0, 22, "middle"], "above-right": [3, -12, "start"], "below-right": [9, 20, "start"], "above-left": [-3, -12, "end"] };
