@@ -9,13 +9,13 @@ hero_image_alt: "A woman standing on a wooden crate tacks a large 'Save Wheat' p
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Tacking_up_U.S._Food_Administration_posters_at_Mobile,_Alabama.,_ca._1918_-_NARA_-_533644.tif"
 ---
 
-A social media scheduling tool lets you write a post once and send it to several networks at a time you choose. For one person on five networks, that costs from $10 to $69 a month. Free plans cover three.
+A social media scheduling tool lets you write a post once and send it to several networks at a time you choose. For one person on five networks, that costs from $10 to $69 a month. The two free plans on our chart cover three.
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 Paying more helps up to about $20, and then hardly at all. Metricool at $20 reaches every network but X, and scores 94. Adding X makes it $30 and 96. Hootsuite, the big name, scores 100 at $69.
 
-<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "560px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "600px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
 <div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
@@ -33,8 +33,8 @@ Paying more helps up to about $20, and then hardly at all. Metricool at $20 reac
 | <span style={{ whiteSpace: "nowrap" }}>[Metricool Free](metricool.md)</span> | Free | 69 | No LinkedIn or X | Yes | 20 a month | 30 days |
 | <span style={{ whiteSpace: "nowrap" }}>[Zoho Social Standard](zoho-social.md)</span> | $10 | 66 | All five | Yes | Unlimited | 15 days |
 | <span style={{ whiteSpace: "nowrap" }}>[Mixpost Spark](mixpost.md)</span> | $21 | 66 | All five | Yes | 100 waiting at once | Not stated |
-| <span style={{ whiteSpace: "nowrap" }}>[Later Starter](later.md)</span> | $19 | 59 | All but X | Shorts only | 30 a month on each network | 3 months |
 | <span style={{ whiteSpace: "nowrap" }}>[Buffer Free](buffer.md)</span> | Free | 54 | Any three | Shorts only | 10 waiting on each network | 30 days |
+| <span style={{ whiteSpace: "nowrap" }}>[Later Starter](later.md)</span> | $19 | 53 | All but X | Shorts only | 30 a month on each network | 3 months, on two main networks |
 
 </div>
 
@@ -51,7 +51,7 @@ The main networks are LinkedIn, Facebook, X, Instagram and YouTube. Shorts are Y
 
 We did not test the tools. The score counts what each maker says its plan does, for one person:
 
-- **Networks reached (50 points):** six for each of the five main ones, ten for full YouTube videos, and ten shared between TikTok, Threads, Pinterest and Bluesky. A plan for three accounts counts three main ones.
+- **Networks reached (50 points):** six for each of the five main ones, ten for full YouTube videos, and ten shared between TikTok, Threads, Pinterest and Bluesky. A plan for three accounts counts three main ones. The ten points for other networks count what you can choose from, even if the plan's account limit is full.
 - **How long statistics are kept (25):** a year or more earns all 25, three months 13, a month or less, or not stated, 6. It is less where a main network has shorter statistics or none, as with X on Metricool.
 - **Time savers (25):** ten for loading posts from a spreadsheet (CSV), and five each for a scheduled first comment, an image editor or Canva, and captions written by AI.
 
@@ -65,7 +65,6 @@ Prices are in US dollars before tax, from the makers' pages on 1 January 2027: t
 
 ## The tools, one by one
 
-Best score first.
 
 ### SocialBee
 
@@ -79,7 +78,7 @@ SocialBee sorts posts into categories and can post the good ones again. **Watch 
 
 [![Hootsuite's website, January 2027](assets/screens/hootsuite.jpg)](hootsuite.md)
 
-Hootsuite is the big name, built for companies. Its cheapest plan does everything on our list, at more than three times Metricool's price. **Watch out:** It costs $69 a month, and the year is billed at once.
+Hootsuite is the big name, built for companies. Its cheapest plan does everything on our list, at more than twice the price of Metricool with X. **Watch out:** It costs $69 a month, and the year is billed at once.
 
 [More on Hootsuite: prices, networks and score](hootsuite.md)
 

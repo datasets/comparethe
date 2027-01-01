@@ -38,6 +38,7 @@ Buffer is known for being simple. You pay for each account, so one or two cost v
 
 - On YouTube it posts [Shorts only](https://buffer.com/youtube).
 - The price climbs with every account you add.
+- Spreadsheet upload does not cover YouTube.
 
 ## How it scored
 

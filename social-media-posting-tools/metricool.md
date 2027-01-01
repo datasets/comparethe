@@ -24,7 +24,7 @@ Metricool does nearly everything on our list for $20 a month: full YouTube video
 | **X (Twitter)** | $10 a month more for each account |
 | **Free plan** | One brand, 20 posts a month, no LinkedIn or X |
 | **Our score** | 94 out of 100, or 96 with X |
-| **Statistics kept** | For good |
+| **Statistics kept** | For good; X 30 days |
 
 [Website](https://metricool.com/) · [Prices](https://metricool.com/pricing/)
 

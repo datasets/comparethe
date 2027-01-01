@@ -14,7 +14,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/social-media-post
 screenshot: assets/screens/hootsuite.jpg
 ---
 
-Hootsuite is the big name, built for companies. Its cheapest plan does everything on our list, at more than three times Metricool's price.
+Hootsuite is the big name, built for companies. Its cheapest plan does everything on our list, at more than twice the price of Metricool with X.
 
 ![Hootsuite's website, January 2027](assets/screens/hootsuite.jpg)
 

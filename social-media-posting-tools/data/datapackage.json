@@ -44,7 +44,7 @@
           {
             "name": "history_points_of_25",
             "type": "number",
-            "description": "Scaled down where a main network has shorter or no statistics: Metricool + X, Pallyy, Postiz"
+            "description": "Scaled down where a main network has shorter or no statistics: Metricool + X, Pallyy, Postiz, Later"
           },
           {
             "name": "time_savers_points_of_25",
