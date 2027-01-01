@@ -22,7 +22,7 @@ Weebly belongs to Square, the payments company. It is the slowest of the eight f
 | **Price a month, Professional** | $15 paid yearly, $20 paid monthly |
 | **With Square's ads, Personal** | $13 |
 | **Free plan** | Yes, on a Weebly address |
-| **Our score** | 41 out of 100 |
+| **Our score** | 40 out of 100 |
 | **Sites that pass the speed test** | 41% |
 
 [Website](https://www.weebly.com/) · [Prices](https://www.weebly.com/pricing)
@@ -34,10 +34,10 @@ Weebly belongs to Square, the payments company. It is the slowest of the eight f
 ## Watch out for
 
 - Only 41% of its sites pass the speed test.
-- Its site download [leaves out blog posts](https://community.weebly.com/t5/Site-Editor/Downloading-Weebly-Blog-Posts-Partial-Success/td-p/70075).
+- Its downloads [leave out the text of blog posts](https://community.squareup.com/payments-4/possible-to-archive-export-backup-a-blog-site-111917), by its community forum.
 
 ## How it scored
 
-41 out of 100: 20 of 50 for speed, 0 of 30 for exporting blog posts, 20 of 20 for a second editor. [How the score works](https://datahub.io/compare/website-builders#about-the-scores).
+40 out of 100: 20 of 50 for speed, 0 of 30 for exporting blog posts, 20 of 20 for a second editor. [How the score works](https://datahub.io/compare/website-builders#about-the-scores).
 
 Compare it with the others: [website builders compared](https://datahub.io/compare/website-builders). Prices are in US dollars, before tax, read on 1 January 2027.

@@ -38,7 +38,8 @@ WordPress.com runs the open source WordPress software for you, so you can move y
 
 - 73% of its sites pass the speed test, behind Wix at 82%.
 - 6 GB of storage.
-- Paid monthly it is $9, and the domain is not included.
+- Paid monthly it is $9.
+- The domain is free for the first year only, and only if you pay yearly.
 
 ## How it scored
 

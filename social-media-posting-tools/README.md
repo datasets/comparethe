@@ -1,90 +1,148 @@
 ---
-title: "Social media schedulers compared: Buffer, Metricool, Postiz and more"
-description: "Our pick for one person posting to five networks, full YouTube videos included: Postiz or Mixpost, $29 a month. Cheapest: Zoho Social, $10 billed yearly. Pallyy, Buffer and Metricool compared. Checked 26 December 2026."
-date: 2026-12-26
+title: "Social media scheduling tools compared: Buffer alternatives by price"
+description: "Buffer, Metricool, Hootsuite, Later, Pallyy, Postiz and more on one chart, by price and our score, for one person posting to five networks. January 2027."
+date: 2027-01-01
+created: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/social-media-posting-tools
 hero_image: assets/hero.jpg
 hero_image_alt: "A woman standing on a wooden crate tacks a large 'Save Wheat' poster to the side of a horse-drawn wagon while a boy and a man look on, around 1918"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Tacking_up_U.S._Food_Administration_posters_at_Mobile,_Alabama.,_ca._1918_-_NARA_-_533644.tif"
 ---
 
-A social media scheduling tool lets you write a post once and send it to several networks on a date you set. This page is for one person posting to five networks: LinkedIn, Facebook, X (Twitter), Instagram and YouTube. Makers count in channels: a channel is one account on one network.
+A social media scheduling tool lets you write a post once and send it to several networks at a time you choose. For one person on five networks, it costs from nothing to $69 a month.
 
-## Our pick
+<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-**[Postiz](https://postiz.com) or [Mixpost](https://mixpost.app)**, $29 a month each, billed monthly. They are the two here confirmed to post to all five networks with full-length YouTube videos, and they differ in what else you get. Take Postiz for unlimited posts, a picture editor and the whole product as open source. Take Mixpost if you also post to other networks: it allows 11 channels, one account per network, though with at most 100 posts in the queue; it is $27 cheaper paid by the year ($249 against $276), and sells a $299 licence to run it yourself, with one year of updates. Neither has a free plan: each gives a 7-day trial.
+Paying more helps up to about $30, and then stops. Metricool does as much at $30 as Hootsuite at $69. Leave out X, and Metricool is $20.
 
-- **If Shorts are all you post to YouTube and you will pay a year ahead:** [Zoho Social](https://www.zoho.com/social/), Standard plan, $10 a month billed yearly ($120 paid at once; Zoho's US dollar price, and Zoho says prices vary by region). It is the cheapest here by half and posts to all five networks. Zoho says it schedules YouTube videos, but its plan comparison names only Shorts for Standard. It has no stated month-by-month price (Zoho's pages say only that yearly billing saves 33%), one user, one page or profile of each kind and no bulk scheduling, and we did not read its refund terms.
-- **If you want it free, or have three channels or fewer:** [Buffer](https://buffer.com). Its free plan covers three channels with ten posts queued on each; paid channels are $6 each a month. On YouTube it schedules Shorts only.
-- **If you post only Shorts to YouTube and will not pay a year ahead:** [Pallyy](https://pallyy.com), Pro plan, $25 a month for up to 11 accounts, the lowest stated monthly-billed price here.
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "560px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-What would change the pick: Zoho confirming longer YouTube videos on Standard would make it the pick: $10 a month billed yearly, against $23 for Postiz and about $21 for Mixpost billed yearly.
+<div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
-## What we compared on
+| Tool and plan | Price a month | Our score | Main networks | Full YouTube videos? | Posts | Statistics kept |
+|---|---|---|---|---|---|---|
+| **<span style={{ whiteSpace: "nowrap" }}>[Metricool Starter + X](metricool.md)</span>** | **$30** | **100** | All five | Yes | Unlimited, fair use | Unlimited |
+| <span style={{ whiteSpace: "nowrap" }}>[Hootsuite Essentials](hootsuite.md)</span> | $69 | 100 | All five | Yes | Unlimited | Up to 25 months |
+| **<span style={{ whiteSpace: "nowrap" }}>[Metricool Starter](metricool.md)</span>** | **$20** | **94** | All but X | Yes | Unlimited, fair use | Unlimited |
+| <span style={{ whiteSpace: "nowrap" }}>[Buffer Essentials](buffer.md)</span> | $25 | 90 | All five | Shorts only | Unlimited, fair use | 2 years |
+| <span style={{ whiteSpace: "nowrap" }}>[Mixpost Spark](mixpost.md)</span> | $21 | 85 | All five | Yes | 100 waiting at once | Up to a year |
+| <span style={{ whiteSpace: "nowrap" }}>[Pallyy Pro](pallyy.md)</span> | $20 | 80 | All five | Shorts only | Unlimited | 5 years |
+| <span style={{ whiteSpace: "nowrap" }}>[Postiz Standard](postiz.md)</span> | $23 | 78 | All five | Yes | Unlimited | 90 days |
+| <span style={{ whiteSpace: "nowrap" }}>[SocialBee Bootstrap](socialbee.md)</span> | $24 | 78 | All five | Yes | 1,000 in each category | 3 months |
+| <span style={{ whiteSpace: "nowrap" }}>[Loomly Starter](loomly.md)</span> | $49 | 73 | All but X | Yes | Unlimited | Not stated |
+| <span style={{ whiteSpace: "nowrap" }}>[Zoho Social Standard](zoho-social.md)</span> | $10 | 66 | All five | Yes | Unlimited | 15 days |
+| <span style={{ whiteSpace: "nowrap" }}>[Metricool Free](metricool.md)</span> | Free | 64 | No LinkedIn or X | Yes | 20 a month | 30 days |
+| <span style={{ whiteSpace: "nowrap" }}>[Later Starter](later.md)</span> | $19 | 59 | All but X | Shorts only | 30 a month on each network | 3 months |
+| <span style={{ whiteSpace: "nowrap" }}>[Buffer Free](buffer.md)</span> | Free | 44 | Any three | Shorts only | 10 waiting on each network | 30 days |
 
-1. **Price** for one person with five channels.
-2. **Posts to all five networks** (the key one): LinkedIn, Facebook, X, Instagram and YouTube on the plan we priced, with ordinary YouTube videos and not only Shorts.
-3. **A free plan** that schedules posts, to start on.
-4. **Design and analytics in the same place.**
-5. **Open source:** whether you can run it on your own server.
+</div>
 
-## Postiz vs Mixpost
+The main networks are LinkedIn, Facebook, X, Instagram and YouTube. Shorts are YouTube's short upright videos.
 
-| | Postiz Standard | Mixpost Cloud Spark |
-|---|---|---|
-| **Billed monthly** | $29 a month | $29 a month |
-| **Billed yearly** | $23 a month ($276 a year) | $249 a year (about $21 a month) |
-| **Channels** | 5 | 11, one account per network |
-| **Posts** | Unlimited | 100 in the queue |
-| **Run it yourself** | Free, the whole product, AGPL-3.0 | Free edition reaches 2 of the five networks; full licence $299 once, with one year of updates |
+## Which one?
 
-**Deciding factor: channels against posts.** Both post full-length YouTube videos to all five networks at the same monthly price. Postiz stops at five channels and does not cap posts; Mixpost gives eleven channels, one per network, and caps the queue. Both prices are before tax.
+- **For most people:** [Metricool](https://metricool.com/pricing/), $20 a month, or $30 if you post to X. It takes full YouTube videos and keeps your statistics for good.
+- **If you have only two or three accounts:** [Buffer](https://buffer.com/pricing), $5 a month for each, or free for three accounts with 10 posts waiting on each.
+- **If you need X and $30 is too much:** [Pallyy](https://pallyy.com/pricing), $20, if YouTube Shorts are enough. [Mixpost](https://mixpost.app/pricing), $21, if you post full videos.
+- **If you have your own server:** [Postiz](https://postiz.com/) is open source and free to run yourself.
+- **To pay the least:** [Zoho Social](https://www.zoho.com/social/pricing.html), $10, reaches all five networks. You give up spreadsheet uploads, first comments and statistics older than 15 days.
 
-## Zoho Social vs Buffer
+## About the scores
 
-| | Zoho Social | Buffer |
-|---|---|---|
-| **Five channels, billed yearly** | $10 a month, Standard | $25 a month, Essentials (5 × $5) |
-| **Five channels, billed monthly** | Not stated | $30 a month, Essentials (5 × $6) |
-| **The five networks** | All five, one account on each; YouTube Shorts, longer videos not confirmed on Standard | All five, but on YouTube "only supports scheduling for YouTube Shorts" |
-| **Free plan** | 6 channels, but no scheduling and no YouTube | 3 channels, 10 queued posts each |
+We did not test the tools. The score counts what each maker says its plan does, for one person:
 
-**Deciding factor: how many channels, and YouTube.** At five channels paid by the year, Zoho Social costs $10 a month to Buffer's $25. On YouTube, Buffer's [YouTube page](https://buffer.com/youtube) says it schedules Shorts only; Zoho lists Shorts for Standard and does not say which plan schedules longer videos. Buffer is the better deal at three channels or fewer, where it is free and still schedules.
+- **Networks reached (50 points):** six for each of the five main ones, ten for full YouTube videos, and ten shared between TikTok, Threads, Pinterest and Bluesky.
+- **How long statistics are kept (25):** a year or more earns all 25, three months 13, a month or less, or not stated, 6.
+- **Time savers (25):** ten for loading posts from a spreadsheet, and five each for a scheduled first comment, an image editor or Canva, and captions written by AI.
 
-## All options
+Gaps of two or three points are too small to matter. With other sensible weights Metricool and Hootsuite still share first place, and Buffer stays close behind.
 
-✅ meets this reader's need · 🟡 meets it with the limit named · ❌ does not · ❓ the maker does not say. The price column is figures and carries no marks. Prices are for one person with five channels, in US dollars, before tax: billed monthly first, then billed yearly.
+Not counted: how easy each one is, and whether posts go out on time. We found no independent test of either.
 
-| Tool | Price, five channels | All five networks | Free plan | Design and analytics | Open source |
-|---|---|---|---|---|---|
-| [Zoho Social](https://www.zoho.com/social/pricing.html) | Monthly not stated; $10/mo billed yearly, Standard | 🟡 All five, one account each; YouTube Shorts, longer videos ❓ on this plan | ❌ 6 channels, but no scheduling or YouTube | 🟡 Image editor; summary reports only | ❌ Hosted only |
-| **[Postiz](https://postiz.com/pricing)** | $29/mo, Standard; $23/mo billed yearly | ✅ All five; full YouTube videos and Shorts | ❌ 7-day trial only | ✅ Picture editor; analytics | ✅ AGPL-3.0, self-host free |
-| **[Mixpost](https://mixpost.app/pricing)** | $29/mo, Cloud Spark; $249 a year | ✅ All five; full YouTube videos and Shorts | ❌ 7-day trial only | 🟡 Analytics; image resizing and a media library | 🟡 Free edition reaches 2 of the five networks; full licence $299 once, with one year of updates |
-| [Pallyy](https://pallyy.com/pricing) | $25/mo, Pro; $20/mo billed yearly | 🟡 All five, but YouTube Shorts only | 🟡 15 posts a month, images only | 🟡 Analytics; image cropper and Unsplash import | ❌ Hosted only |
-| [Buffer](https://buffer.com/pricing) | $30/mo, Essentials (5 × $6); $25/mo billed yearly | 🟡 All five, but YouTube Shorts only | 🟡 3 channels, 10 queued posts each | ✅ Canva import; analytics, 2-year history | ❌ Hosted only |
-| [Metricool](https://metricool.com/pricing/) | $35/mo: Starter $25 plus X add-on $10 | 🟡 X is a paid add-on | 🟡 20 posts a month, no LinkedIn or X | ✅ Canva link; analytics, unlimited history | ❌ Hosted only |
+Left out: [Publer](https://publer.com/plans), because its price for five accounts only shows in a calculator; and [Sprout Social](https://sproutsocial.com/pricing/) and [Vista Social](https://vistasocial.com/pricing/), from about $80, which are made for teams.
 
-Left out: **Publer**, which lists all five networks but whose price for five accounts we could not confirm; **Hootsuite**, at $99 a month; **Loomly** and **Later**, which list no X. **Canva**, **SocialBee**, **Sprout Social**, **Planoly** and **Sendible** were not looked at.
+Prices are in US dollars before tax, from the makers' pages on 1 January 2027: the yearly plan divided by 12. Paid monthly, most cost about a quarter more. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/social-media-posting-tools/data/scores.csv).
 
-### Fine print
+## The tools, one by one
 
-- **Zoho Social:** the price is from Zoho's own [comparison with Vista Social](https://www.zoho.com/social/vistasoical-alternative.html), whose summary reads "Zoho Social's Standard plan is $10/month billed annually". The pricing page says "Yearly - Save 33%" and gives no monthly-billed figure in its text; our reading of that is about $15 a month ❓, and the pick does not rest on it. Standard is one user and one channel of each kind, with "Image Editor" and "Summary Reports"; "Bulk scheduling", a posting queue, the Canva link and a media library start at Professional. The [plan comparison](https://www.zoho.com/social/plan-comparison.html) lists "Custom Scheduling" from Standard up, not on Free. The [YouTube page](https://www.zoho.com/social/youtube.html) says you can "schedule your videos" and "create a brief teaser for a longer YouTube video and add it as a Short".
-- **Postiz:** its [YouTube page](https://postiz.com/channels/youtube) says "Upload long-form videos and Shorts". Standard is 5 channels, unlimited posts and one user. The [code](https://github.com/gitroomhq/postiz-app) is under AGPL-3.0. Postiz calls self-hosting "a secondary option" and says getting your own apps approved by each network "can take weeks".
-- **Mixpost:** Cloud Spark is "For one brand, with a channel on every platform"; prices exclude VAT. The free [self-hosted](https://mixpost.app/self-hosted) Lite edition ([code](https://github.com/inovector/mixpost)) covers, of these five networks, only Facebook Pages and X. Mixpost's [YouTube page](https://mixpost.app/youtube) says you can set a video "as a standard upload or a Short".
-- **Pallyy:** prices and the free plan's limits are from Pallyy's [plain-text pricing reference](https://pallyy.com/pricing.md), last updated 28 October 2026. Its [YouTube page](https://pallyy.com/integrations/youtube) says what you can schedule is "YouTube Shorts".
-- **Buffer:** the pricing page gives Essentials as "$5 /month" for one channel, "$60 billed yearly"; the monthly-billed $6 is from Buffer's own [comparison with Metricool](https://buffer.com/resources/buffer-vs-metricool/), dated December 2026.
-- **Metricool:** the pricing page has an annual and a monthly tab; we read the higher set, "Up to 5 brands for $25/month", as the monthly one.
+Best score first.
 
-## What we did not check
+### Metricool
 
-- How well any of them work: we did not sign up, post or self-host anything.
-- Zoho Social's price billed monthly, and Publer's price for five accounts.
-- Which Zoho Social plan each YouTube feature needs, and what Metricool can post to YouTube.
-- Whether any free plan may be used for work: the pricing pages do not say.
-- Metricool's yearly-billed price with X, and Zoho's refund terms on a yearly plan.
+[![Metricool's website, January 2027](assets/screens/metricool.jpg)](metricool.md)
 
-See also: [web analytics tools compared](https://datahub.io/compare/web-analytics).
+Metricool does everything on our list for the lowest price: every network, full YouTube videos and statistics that never run out. **Watch out:** X costs $10 a month more.
 
-## Checked 26 Dec 2026
+[More on Metricool: prices, networks and score](metricool.md)
 
-Every figure comes from the makers' own pages linked on this page, read on this date.
+### Hootsuite
+
+[![Hootsuite's website, January 2027](assets/screens/hootsuite.jpg)](hootsuite.md)
+
+Hootsuite is the big name, built for companies. Its cheapest plan matches Metricool's score at more than twice the price. **Watch out:** It costs $69 a month, and the year is billed at once.
+
+[More on Hootsuite: prices, networks and score](hootsuite.md)
+
+### Buffer
+
+[![Buffer's website, January 2027](assets/screens/buffer.jpg)](buffer.md)
+
+Buffer is known for being simple. You pay for each account, so it is cheapest when you have two or three. **Watch out:** On YouTube it posts Shorts only.
+
+[More on Buffer: prices, networks and score](buffer.md)
+
+### Mixpost
+
+[![Mixpost's website, January 2027](assets/screens/mixpost.jpg)](mixpost.md)
+
+Mixpost is open source. You can pay $21 a month for the hosted version or run your own. **Watch out:** The free version you host yourself leaves out LinkedIn, Instagram and YouTube.
+
+[More on Mixpost: prices, networks and score](mixpost.md)
+
+### Pallyy
+
+[![Pallyy's website, January 2027](assets/screens/pallyy.jpg)](pallyy.md)
+
+Pallyy covers every network here for $20 a month, X included, and keeps five years of statistics. **Watch out:** On YouTube it posts Shorts only.
+
+[More on Pallyy: prices, networks and score](pallyy.md)
+
+### Postiz
+
+[![Postiz's website, January 2027](assets/screens/postiz.jpg)](postiz.md)
+
+Postiz is open source, and its free version posts to the same networks as the paid one if you run it on your own server. **Watch out:** It shows statistics for the last 90 days only.
+
+[More on Postiz: prices, networks and score](postiz.md)
+
+### SocialBee
+
+[![SocialBee's website, January 2027](assets/screens/socialbee.jpg)](socialbee.md)
+
+SocialBee sorts posts into categories and can post the good ones again. **Watch out:** Statistics go back three months only.
+
+[More on SocialBee: prices, networks and score](socialbee.md)
+
+### Loomly
+
+[![Loomly's website, January 2027](assets/screens/loomly.jpg)](loomly.md)
+
+Loomly is made for teams that approve each other's posts, which one person won't need. **Watch out:** It does not post to X.
+
+[More on Loomly: prices, networks and score](loomly.md)
+
+### Zoho Social
+
+[![Zoho Social's website, January 2027](assets/screens/zoho-social.jpg)](zoho-social.md)
+
+Zoho Social is the cheapest paid plan here, and reaches every network on the list. **Watch out:** Statistics cover the last 15 days only.
+
+[More on Zoho Social: prices, networks and score](zoho-social.md)
+
+### Later
+
+[![Later's website, January 2027](assets/screens/later.jpg)](later.md)
+
+Later grew up around Instagram, with a calendar that shows how your page will look. **Watch out:** It does not post to X, and stops at 30 posts a month on each network.
+
+[More on Later: prices, networks and score](later.md)

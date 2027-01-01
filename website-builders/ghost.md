@@ -23,6 +23,7 @@ Ghost is built for writing: a blog, a newsletter and paid members in one. It is 
 | **Free plan** | No; the software is free on your own server |
 | **Members** | Up to 1,000 |
 | **Editors** | One |
+| **With three editors, Publisher** | $29 paid yearly, and a score of 87 |
 | **Our score** | 67 out of 100 |
 | **Sites that pass the speed test** | 74% |
 

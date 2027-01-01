@@ -14,20 +14,21 @@ const CONFIG = {
   heading: "Website builders: price and score",
   sub: "Higher is better, further left is cheaper.",
   xTitle: "Price a month, US$, paid yearly", yTitle: "Our score, out of 100",
-  xMax: 28, yUnit: "", yMin: 30, yMax: 100, xStep: 5, yStep: 10,
+  xMax: 32, yUnit: "", yMin: 30, yMax: 100, xStep: 5, yStep: 10,
   money: v => "$" + Math.round(v), score: v => Math.round(v) + " out of 100",
   groups: {"a": "Paid"},
-  source: "Our score: sites that pass Google's speed test (50), blog posts can be exported (30), second editor included (20). HTTP Archive, November 2026, and makers' pages, 1 January 2027.",
+  source: "Our score: speed for real visitors (50), blog export (30), second editor (20). HTTP Archive and Chrome UX Report, November 2026, and makers' pages, 1 January 2027.",
   line: false,
   points: [
-    {"name": "WordPress.com", "x": 4, "y": 86.5, "group": "a", "side": "right", "note": "73% of sites pass. Blog export: yes. Second editor: yes.", "sure": true},
-    {"name": "Squarespace", "x": 19, "y": 86.4, "group": "a", "side": "right", "phone": "above", "note": "73% of sites pass. Blog export: yes. Second editor: yes.", "sure": true},
-    {"name": "Webflow", "x": 25, "y": 67.4, "group": "a", "side": "above", "phone": [8, -13, "end"], "note": "75% of sites pass. Blog export: yes. Second editor: costs extra.", "sure": true},
-    {"name": "Ghost", "x": 15, "y": 67.2, "group": "a", "side": "above", "note": "74% of sites pass. Blog export: yes. Second editor: costs extra.", "sure": true},
-    {"name": "Framer", "x": 10, "y": 66.4, "group": "a", "side": "below", "phone": "below", "note": "73% of sites pass. Blog export: yes. Second editor: costs extra.", "sure": true},
-    {"name": "Wix", "x": 17, "y": 61.1, "group": "a", "side": "right", "note": "82% of sites pass. Blog export: no. Second editor: yes.", "sure": true},
-    {"name": "Hostinger", "x": 1.99, "y": 44.7, "group": "a", "side": "right", "note": "49% of sites pass. Blog export: no. Second editor: yes.", "sure": true},
-    {"name": "Weebly", "x": 15, "y": 40.5, "group": "a", "side": "right", "note": "41% of sites pass. Blog export: no. Second editor: yes.", "sure": true}
+    {"name": "WordPress.com", "x": 4, "y": 86.53, "group": "a", "side": "right", "note": "73% of sites pass. Blog export: yes. Second editor: yes.", "sure": true},
+    {"name": "Squarespace", "x": 19, "y": 86.38, "group": "a", "side": "right", "phone": "below", "note": "73% of sites pass. Blog export: yes. Second editor: yes.", "sure": true},
+    {"name": "Webflow", "x": 25, "y": 67.39, "group": "a", "side": "above", "phone": [8, -13, "end"], "note": "75% of sites pass. Blog export: yes. Second editor: costs extra.", "sure": true},
+    {"name": "Ghost", "x": 15, "y": 67.25, "group": "a", "side": "above", "note": "74% of sites pass. Blog export: yes. Second editor: costs extra.", "sure": true},
+    {"name": "Ghost Publisher", "x": 29, "y": 87.25, "group": "a", "side": "above", "phone": [8, -13, "end"], "note": "74% of sites pass. Blog export: yes. Second editor: yes.", "sure": true},
+    {"name": "Framer", "x": 10, "y": 66.39, "group": "a", "side": "below", "phone": "below", "note": "73% of sites pass. Blog export: yes. Second editor: costs extra.", "sure": true},
+    {"name": "Wix", "x": 17, "y": 61.11, "group": "a", "side": "right", "note": "82% of sites pass. Blog export: no. Second editor: yes.", "sure": true},
+    {"name": "Hostinger", "x": 1.99, "y": 59.7, "group": "a", "side": "right", "note": "49% of sites pass. Blog export: partly. Second editor: yes.", "sure": true},
+    {"name": "Weebly", "x": 15, "y": 40.49, "group": "a", "side": "right", "note": "41% of sites pass. Blog export: no. Second editor: yes.", "sure": true}
   ]
 };
 </script>

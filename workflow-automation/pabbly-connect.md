@@ -20,7 +20,7 @@ Pabbly Connect is the cheapest way here to a list of 2,000 apps with a confirmed
 | | Pabbly Connect |
 |---|---|
 | **Price a month, Standard, paid yearly** | $16 for 10,000 steps |
-| **Paid once** | $349 or more, offered as a [limited-time deal](https://www.pabbly.com/connect-onetime/) |
+| **Paid once** | $349 for 3,000 steps a month, offered as a [limited-time deal](https://www.pabbly.com/connect-onetime/) |
 | **Paid monthly** | $19, for one person |
 | **Free plan** | 100 steps a month |
 | **Our score** | 93 out of 100 |

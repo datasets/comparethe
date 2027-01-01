@@ -31,7 +31,7 @@ Squarespace is the one people choose for its templates. It scores level with Wor
 ## Good for
 
 - Two people can edit on the cheapest plan.
-- Exports [one blog page with all its posts](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content), in a file made for WordPress.
+- Exports [one blog with all its published posts](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content), in a file made for WordPress.
 
 ## Watch out for
 

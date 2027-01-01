@@ -35,7 +35,7 @@ Power Automate is Microsoft's tool, at home with Outlook, Excel and Teams. A Mic
 
 ## Watch out for
 
-- Without Premium, a Microsoft 365 licence covers only standard connectors.
+- Premium costs $15 a person, so $75 for five.
 - No QuickBooks or Google Forms connector, and no current Airtable one, found in [its list](https://learn.microsoft.com/en-us/connectors/connector-reference/).
 
 ## How it scored

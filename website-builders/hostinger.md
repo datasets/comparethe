@@ -7,7 +7,7 @@ category: "website-builders"
 website: https://www.hostinger.com/website-builder
 price_plan: "Hostinger Premium"
 price_usd_month_paid_yearly: 1.99
-our_score: 44.7
+our_score: 59.7
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv
 screenshot: assets/screens/hostinger.jpg
@@ -23,7 +23,7 @@ Hostinger is the cheapest to start, at $2 a month, if you pay for four years at 
 | **After that** | $10.99 |
 | **Free plan** | No |
 | **Storage** | 20 GB |
-| **Our score** | 45 out of 100 |
+| **Our score** | 60 out of 100 |
 | **Sites that pass the speed test** | 49% |
 
 [Website](https://www.hostinger.com/website-builder) · [Prices](https://www.hostinger.com/website-builder)
@@ -36,11 +36,11 @@ Hostinger is the cheapest to start, at $2 a month, if you pay for four years at 
 ## Watch out for
 
 - After four years the price goes to $11 a month.
-- To leave, you [copy your text by hand](https://www.hostinger.com/support/11767392-hostinger-ai-builder-manual-mode-moving-your-content/).
+- Its [export to WordPress](https://www.hostinger.com/support/6572573-hostinger-ai-builder-manual-mode-how-to-export-content-to-wordpress/) takes pages, but may leave blog posts for you to copy by hand.
 - Only 49% of its sites pass the speed test on phones.
 
 ## How it scored
 
-45 out of 100: 25 of 50 for speed, 0 of 30 for exporting blog posts, 20 of 20 for a second editor. [How the score works](https://datahub.io/compare/website-builders#about-the-scores).
+60 out of 100: 25 of 50 for speed, 15 of 30 for exporting blog posts, 20 of 20 for a second editor. [How the score works](https://datahub.io/compare/website-builders#about-the-scores).
 
 Compare it with the others: [website builders compared](https://datahub.io/compare/website-builders). Prices are in US dollars, before tax, read on 1 January 2027.

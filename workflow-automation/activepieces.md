@@ -31,14 +31,14 @@ Activepieces is free for five people, with any number of workflows and 1,000 run
 
 ## Good for
 
-- Free for five people, where the others stop at one person, two steps or 100 steps.
+- Free for five people, with no limit on workflows.
 - Counts a whole run as one, however many steps.
 - All 25 of the everyday apps we checked.
 - You can run it on your own server.
 
 ## Watch out for
 
-- About 770 apps, far fewer than the rest: [check yours are there](https://www.activepieces.com/pieces).
+- About 770 apps, fewer than the rest: [check yours are there](https://www.activepieces.com/pieces).
 - Past 1,000 runs, the free plan makes the rest wait for next month.
 - A sixth person means the $166 plan.
 

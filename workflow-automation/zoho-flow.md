@@ -22,8 +22,8 @@ Zoho Flow is part of Zoho's family of business apps, and makes most sense if you
 | **Price a month, Standard, paid yearly** | $25 for 5,000 steps |
 | **Professional, paid yearly** | $41 for 10,000 steps |
 | **Free plan** | 100 steps a month, five workflows |
-| **Our score** | 81 out of 100 |
-| **Everyday apps covered** | 22 of the 25 we checked |
+| **Our score** | 81 for Professional, 65 for Standard |
+| **Everyday apps covered** | 22 of the 25 we checked, 17 on Standard |
 | **All apps** | 1,000+ |
 
 [Website](https://www.zoho.com/flow/) · [Prices](https://www.zoho.com/flow/pricing.html)

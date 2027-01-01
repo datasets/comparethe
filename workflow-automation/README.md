@@ -13,7 +13,7 @@ Workflow automation tools watch one app and act in others: a form comes in, a ro
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying more buys a longer list of apps, and the first $16 gets you most of it. Make belongs beside Pabbly Connect, but its own pages give two prices, so it is only in the list below.
+The first $16 lifts the score from 78 to 93. Only Zapier Team scores higher, for its longer list of apps. Make belongs beside Pabbly Connect, but its own pages give two prices, so it is only in the list below.
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "480px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
@@ -26,7 +26,7 @@ Paying more buys a longer list of apps, and the first $16 gets you most of it. M
 | **<span style={{ whiteSpace: "nowrap" }}>[Pabbly Connect Standard](pabbly-connect.md)</span>** | **$16** | **93** | 25 of 25 | 2,000+ | Yes | Retries and emails | 10,000 steps |
 | <span style={{ whiteSpace: "nowrap" }}>[Integrately Growth](integrately.md)</span> | $99 | 85 | 25 of 25 | 1,500+ | Yes | Retries and emails | 30,000 steps |
 | <span style={{ whiteSpace: "nowrap" }}>[Zoho Flow Professional](zoho-flow.md)</span> | $41 | 81 | 22 of 25 | 1,000+ | Yes | Retries and emails | 10,000 steps |
-| <span style={{ whiteSpace: "nowrap" }}>[Power Automate Premium](power-automate.md)</span> | $75 | 81 | 22 of 25 | 1,000+ | Yes | Retries and emails | Not stated as a number |
+| <span style={{ whiteSpace: "nowrap" }}>[Power Automate Premium](power-automate.md)</span> | $75 | 81 | 22 of 25 | 1,000+ | Yes | Retries and emails | 40,000 actions a day each |
 | <span style={{ whiteSpace: "nowrap" }}>[n8n Starter](n8n.md)</span> | $21 | 81 | 24 of 25 | 2,000+ | Yes | Retries; you build the email | 2,500 runs |
 | <span style={{ whiteSpace: "nowrap" }}>[Zapier Professional](zapier.md)</span> | $39 | 80 | 25 of 25 | 10,000+ | One person only | Retries and emails | 1,500 steps |
 | **<span style={{ whiteSpace: "nowrap" }}>[Activepieces Free](activepieces.md)</span>** | **$0** | **78** | 25 of 25 | 770+ | Yes | Retries and emails | 1,000 runs |
@@ -53,11 +53,11 @@ The score is for a team of up to five with no developer. It counts what each mak
 - **Everyday apps (30 points):** how many of [25 common apps](https://github.com/datasets/comparethe/blob/main/workflow-automation/data/apps.csv) have a ready-made connector.
 - **Length of the app list (30):** 5,000 apps or more earns all 30, 2,000 earns 23, 1,000 earns 15, fewer earns 8.
 - **Five people can build (20):** on the plan priced.
-- **When a run fails (20):** half if it can try again by itself, half if it can email you without your building anything. In Zapier, Make and n8n you switch retrying on.
+- **When a run fails (20):** half if it can try again by itself, half if it can email you without your building anything. Most make you switch retrying on.
 
 Gaps of two or three points are too small to matter. With other sensible weights the top three stay the same.
 
-[BenchTruth](https://benchtruth.com/reliability) ran Zapier and Make side by side in 2026. A typical delivery took 4 seconds on Zapier and 1 on Make. When the receiving site was down for half an hour, Make caught up by itself and Zapier, with retrying left off, did not.
+[BenchTruth](https://benchtruth.com/reliability) ran Zapier and Make side by side in 2026. A typical delivery took 4 seconds on Zapier and 1 on Make.
 
 Left out: IFTTT, whose handling of failures we could not confirm; [Relay.app](https://relay.app/), which shut down in September 2026; [Pipedream](https://pipedream.com/docs/workflows), which closed its workflows in December; and [Val Town](https://blog.val.town/winding-down), which closes this month.
 
@@ -85,7 +85,7 @@ Make draws each workflow as a map you can follow with your eye. It has over 3,00
 
 [![Pabbly Connect's website, January 2027](assets/screens/pabbly-connect.jpg)](pabbly-connect.md)
 
-Pabbly Connect is the cheapest way here to a list of 2,000 apps with a confirmed price, and covers far more than a small team needs: 10,000 steps a month. **Watch out:** Five people can build only if you pay for a year, $192.
+Pabbly Connect is the cheapest way here to a list of 2,000 apps with a confirmed price, and covers far more than a small team needs: 10,000 steps a month. **Watch out:** On the monthly plan only one person can build; the yearly one is $192 up front.
 
 [More on Pabbly Connect: prices, limits and score](pabbly-connect.md)
 
@@ -109,7 +109,7 @@ Zoho Flow is part of Zoho's family of business apps, and makes most sense if you
 
 [![Microsoft Power Automate's website, January 2027](assets/screens/power-automate.jpg)](power-automate.md)
 
-Power Automate is Microsoft's tool, at home with Outlook, Excel and Teams. A Microsoft 365 licence [already covers](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs) workflows that use only its standard connectors. **Watch out:** Without Premium, a Microsoft 365 licence covers only standard connectors.
+Power Automate is Microsoft's tool, at home with Outlook, Excel and Teams. A Microsoft 365 licence [already covers](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs) workflows that use only its standard connectors. **Watch out:** Premium costs $15 a person, so $75 for five.
 
 [More on Microsoft Power Automate: prices, limits and score](power-automate.md)
 
@@ -125,6 +125,6 @@ n8n is the one developers like: you can write code inside a workflow, and run th
 
 [![Activepieces's website, January 2027](assets/screens/activepieces.jpg)](activepieces.md)
 
-Activepieces is free for five people, with any number of workflows and 1,000 runs a month. It is open source at the core. **Watch out:** It connects about 770 apps, far fewer than the rest, so check yours are there.
+Activepieces is free for five people, with any number of workflows and 1,000 runs a month. It is open source at the core. **Watch out:** It connects about 770 apps, fewer than the rest, so check yours are there.
 
 [More on Activepieces: prices, limits and score](activepieces.md)
