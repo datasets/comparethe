@@ -13,7 +13,7 @@ A home projector throws a picture far bigger than a TV's onto a wall or screen. 
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Paying more buys a brighter picture, up to about $1,000. The JMGO N1S Ultra, on sale at $999, scores 97. The dearest one here, Epson's $1,500 model, scores 77, because it has a lamp you must replace. Gaps of three points or less are too small to matter.
+Paying more buys a higher score, up to about $1,000. The JMGO N1S Ultra, on sale at $999, scores 97. The dearest one here, Epson's $1,500 model, scores 77, because it has a lamp you must replace. Gaps of three points or less are too small to matter.
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "530px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
@@ -21,11 +21,11 @@ Paying more buys a brighter picture, up to about $1,000. The JMGO N1S Ultra, on 
 
 | Projector | Price | Our score | Brightness, lumens | Netflix built in? | Light | Speakers | Warranty |
 |---|---|---|---|---|---|---|---|
-| <span style={{ whiteSpace: "nowrap" }}>[Dangbei MP1 Max](dangbei.md)</span> | $1,139 (was $1,999) | 100 | 3,100 ISO | Yes | No lamp | 2 x 12 W | 1 year |
+| <span style={{ whiteSpace: "nowrap" }}>[Dangbei MP1 Max](dangbei.md)</span> | $1,139 (was $1,999) | 100 | 3,100 ISO | Yes | No lamp | 2 x 12 W | 1 year ❓ |
 | <span style={{ whiteSpace: "nowrap" }}>[JMGO N1S Ultimate](jmgo.md)</span> | $1,199 (was $2,799) | 100 | 3,300 ISO | Yes | No lamp | 20 W | 1 year |
 | **<span style={{ whiteSpace: "nowrap" }}>[JMGO N1S Ultra](jmgo.md)</span>** | **$999 (was $2,499)** | **97** | 2,800 ISO | Yes | No lamp | 20 W | 1 year |
-| <span style={{ whiteSpace: "nowrap" }}>[Dangbei DBOX02](dangbei.md)</span> | $919 (was $1,899) | 91 | 2,450 ISO | Yes | No lamp | 2 x 12 W | 1 year |
-| <span style={{ whiteSpace: "nowrap" }}>[Dangbei DBOX02 Pro](dangbei.md)</span> | $699 (was $1,599) | 83 | 2,000 ISO | Yes | No lamp | 2 x 12 W | 1 year |
+| <span style={{ whiteSpace: "nowrap" }}>[Dangbei DBOX02](dangbei.md)</span> | $919 (was $1,899) | 91 | 2,450 ISO | Yes | No lamp | 2 x 12 W | 1 year ❓ |
+| <span style={{ whiteSpace: "nowrap" }}>[Dangbei DBOX02 Pro](dangbei.md)</span> | $699 (was $1,599) | 83 | 2,000 ISO | Yes | No lamp | 2 x 12 W | 1 year ❓ |
 | <span style={{ whiteSpace: "nowrap" }}>[JMGO N3 4K](jmgo.md)</span> | $999 (was $1,399) | 80 | 1,800 ISO | Yes | No lamp | 2 x 10 W | 1 year |
 | <span style={{ whiteSpace: "nowrap" }}>[Nebula Cosmos 4K SE](nebula-cosmos-4k-se.md)</span> | $1,100 (was $1,300) | 80 | 1,800 ANSI | Yes | No lamp | 2 x 15 W | Not stated |
 | <span style={{ whiteSpace: "nowrap" }}>[JMGO N1S 4K](jmgo.md)</span> | $729 (was $999) | 78 | 1,700 ISO | Yes | No lamp | 10 W | 1 year |
@@ -36,17 +36,17 @@ Paying more buys a brighter picture, up to about $1,000. The JMGO N1S Ultra, on 
 
 </div>
 
-Brightness is each maker's own figure. Daylight washes out a projected picture, so it matters most if you watch by day.
+Brightness is each maker's own figure. Daylight washes out a projected picture, so it matters most if you watch by day. ❓ Dangbei's [service page](https://us.dangbei.com/pages/after-sales-service-policy) says one year; its [refund policy](https://us.dangbei.com/policies/refund-policy) says two.
 
 ## Which one?
 
-- **For most living rooms:** [JMGO N1S Ultra](https://global.jmgo.com/pages/product-comparison), $999. By the makers' figures it is as bright as Epson's $1,500 projector. Dangbei's DBOX02 is $80 less and about 12% dimmer.
+- **For most living rooms:** [JMGO N1S Ultra](https://global.jmgo.com/pages/product-comparison), $999. By the makers' figures it is as bright as Epson's $1,500 projector. If that sale price has gone, take [Dangbei's DBOX02](https://us.dangbei.com/), $919, about 12% dimmer. JMGO [won't take back](https://global.jmgo.com/pages/christmas-sale) a projector you have used.
 - **To pay the least, for evenings with the lights low:** [Dangbei DBOX02 Pro](https://us.dangbei.com/), $699.
 - **If its own speakers are all the sound you will have:** [Nebula Cosmos 4K SE](https://www.soundcore.com/products/d2342-cosmos-4k-se-projector), $1,100 until 3 January, then $1,300. It has two 15-watt speakers.
-- **If you want two years of warranty and a bright picture:** [Epson Home Cinema 2350](https://epson.com/For-Home/Projectors/Streaming-Entertainment/Home-Cinema-2350-4K-PRO-UHD-3-Chip-3LCD-Smart-Streaming-Projector/p/V11HA73020), $1,500.
+- **If you want Netflix built in, a bright picture and a warranty of at least two years:** [Epson Home Cinema 2350](https://epson.com/For-Home/Projectors/Streaming-Entertainment/Home-Cinema-2350-4K-PRO-UHD-3-Chip-3LCD-Smart-Streaming-Projector/p/V11HA73020), $1,500. Its lamp is covered for only 90 days.
 - **If you already own a streaming stick:** [ViewSonic PX701-4K](https://www.viewsonic.com/us/px701-4k-4k-uhd-projector-with-3200-lumens-240hz-4-2ms-for-home-theater-and-gaming.html), $980. It is the brightest here under $1,000.
 
-Check the price before you buy. JMGO's and Dangbei's are sale prices, and JMGO's [Christmas sale](https://global.jmgo.com/pages/christmas-sale) was due to end on 31 December. The Ultra's crossed-out price is $2,499; at that price, take one of the others.
+Check the price before you buy. JMGO's and Dangbei's are sale prices, and JMGO's [Christmas sale](https://global.jmgo.com/pages/christmas-sale) was due to end on 31 December. The Ultra's crossed-out price is $2,499.
 
 ## About the scores
 
@@ -56,9 +56,9 @@ We did not see or test any of these projectors, and the big test sites do not al
 - **Netflix built in (30):** so you need no extra box or stick.
 - **No lamp to replace (20):** lasers and LEDs are rated for far longer than lamps.
 
-With equal weights, or 70 points for brightness, the same three lead: MP1 Max, N1S Ultimate and N1S Ultra. The score says nothing about colour, contrast or fan noise. JMGO takes back only unused projectors, so see one running first if you can.
+With equal weights, or 70 points for brightness, the same three lead: MP1 Max, N1S Ultimate and N1S Ultra. The score says nothing about colour, contrast or fan noise. See one running first if you can.
 
-Left out: [XGIMI](https://us.xgimi.com/) and LG, whose shops did not open for us; Hisense and BenQ's [GP520](https://www.benq.com/en-us/projector/home-projectors/gp520.html), with no price on their pages; and ViewSonic's LX700-4K, out of stock.
+Left out: [XGIMI](https://us.xgimi.com/) and LG, prices not checked; Hisense and BenQ's [GP520](https://www.benq.com/en-us/projector/home-projectors/gp520.html), with no price on their pages; and ViewSonic's LX700-4K, out of stock.
 
 Prices are for one projector from the maker's own store, in US dollars before tax, on 1 January 2027. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/projectors/data/scores.csv).
 
@@ -76,7 +76,7 @@ Dangbei makes small laser projectors with Netflix built in. It has the cheapest 
 
 [![JMGO's website, January 2027](assets/screens/jmgo.jpg)](jmgo.md)
 
-JMGO makes small laser projectors on a stand that tilts, with Netflix built in. Four of its 4K models cost under $1,500 today, and the N1S Ultra is our pick. **Watch out:** These are sale prices, and its Christmas sale was due to end on 31 December. The Ultra's crossed-out price is $2,499.
+JMGO makes small laser projectors on a stand that tilts, with Netflix built in. Four of its 4K models cost under $1,500 today, and the N1S Ultra is our pick. **Watch out:** These are sale prices, and its Christmas sale was due to end on 31 December.
 
 [More on JMGO: price, brightness and score](jmgo.md)
 

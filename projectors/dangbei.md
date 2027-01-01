@@ -23,7 +23,7 @@ Dangbei makes small laser projectors with Netflix built in. It has the cheapest 
 | **Our score** | 83, 91 and 100 out of 100, in the same order |
 | **Light** | Laser; laser and LED in the MP1 Max |
 | **Speakers** | 2 x 12 W in each |
-| **Warranty** | 1 year |
+| **Warranty** | 1 year ❓ |
 
 [Maker's page](https://us.dangbei.com/)
 
@@ -32,13 +32,14 @@ Dangbei makes small laser projectors with Netflix built in. It has the cheapest 
 - The [DBOX02 Pro](https://us.dangbei.com/) is the cheapest 4K projector here, at $699.
 - Netflix is built in, with Google TV.
 - Two 12-watt speakers in each, and no lamp to replace.
-- You can return it [within 30 days](https://us.dangbei.com/).
+- You can return it [within 30 days](https://us.dangbei.com/policies/refund-policy) if it is undamaged. You pay the postage unless it is faulty.
 
 ## Watch out for
 
 - These are sale prices. The crossed-out prices are $1,599, $1,899 and $1,999, in the order above.
 - Dangbei writes "ISO lumens" but does not name the standard it follows.
-- The warranty is one year; Epson gives two.
+- It says 4K, but not whether that is made by shifting pixels.
+- Its [service page](https://us.dangbei.com/pages/after-sales-service-policy) says the warranty is one year, its [refund policy](https://us.dangbei.com/policies/refund-policy) two. Ask before you buy.
 
 ## How it scored
 
