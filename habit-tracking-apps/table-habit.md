@@ -33,7 +33,7 @@ Table Habit is free and open source, and the only app here that scores full mark
 
 ## Watch out for
 
-- It is little known: Google Play shows 5,000 downloads, against Loop's five million.
+- It is little known: Google Play shows 5,000+ downloads, against Loop's 5 million+.
 - Syncing between devices needs online storage of your own (WebDAV).
 - Home-screen widgets on iPhone are still in beta.
 

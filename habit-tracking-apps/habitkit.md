@@ -5,7 +5,7 @@ date: 2027-01-01
 app: "HabitKit"
 category: "habit-tracking-apps"
 website: https://habitkit.app/
-price: "4 free, then up to $38"
+price: "4 free; Pro up to $38, by plan"
 our_score: 86.8
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv
@@ -18,7 +18,7 @@ HabitKit shows each habit as a wall of coloured tiles, one for each day, so a ye
 
 | | HabitKit |
 |---|---|
-| **Price** | Free for four habits; more by the month, the year or once. Google Play shows in-app prices up to $38 |
+| **Price** | Free for four habits; more by the month, the year or once. [Google Play](https://play.google.com/store/apps/details?id=com.roehl.habitkit&hl=en_US&gl=US) shows in-app prices up to $38 |
 | **Free habits** | 4 |
 | **Runs on** | iPhone, Android |
 | **Our score** | 87 out of 100 |

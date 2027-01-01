@@ -5,7 +5,7 @@ date: 2027-01-01
 app: "HabitNow"
 category: "habit-tracking-apps"
 website: https://habitnow.app/
-price: "Up to $12, once"
+price: "Free to start; upgrade up to $12, once"
 our_score: 86.8
 open_source: false
 score_source: https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv

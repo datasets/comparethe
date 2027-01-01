@@ -13,7 +13,7 @@ A habit tracker is a list of things you mean to do, with a tick for each day you
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "470px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-This is mostly a privacy score, and paying buys no extra privacy, export or flexibility. Loop and Table Habit lead because they collect nothing at all. What money buys is an Apple Watch app, or your habits on every device you own.
+This is mostly a privacy score, and paying buys no extra privacy, export or flexibility. Loop and Table Habit lead because they collect nothing and take every kind of goal we score. What money buys is an Apple Watch app, or your habits on every device you own.
 
 <div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
@@ -22,19 +22,19 @@ This is mostly a privacy score, and paying buys no extra privacy, export or flex
 | **<span style={{ whiteSpace: "nowrap" }}>[Loop Habit Tracker](loop.md)</span>** | **Free** | **100** | Android | Nothing collected, no account | Yes | Yes |
 | **<span style={{ whiteSpace: "nowrap" }}>[Table Habit](table-habit.md)</span>** | **Free** | **100** | iPhone, Android, computer | Nothing collected, no account | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[Streaks](streaks.md)</span> | $6, once | 87 | iPhone, Apple Watch, Mac | Use or crash reports, no account | Yes | Yes |
-| <span style={{ whiteSpace: "nowrap" }}>[HabitNow](habitnow.md)</span> | Up to $12, once | 87 | Android | Use or crash reports, no account | Yes | Yes |
-| <span style={{ whiteSpace: "nowrap" }}>[HabitKit](habitkit.md)</span> | 4 free, then up to $38 | 87 | iPhone, Android | Use or crash reports, no account | Yes | Yes |
-| <span style={{ whiteSpace: "nowrap" }}>[Habo](habo.md)</span> | Free | 85 | iPhone, Android | Nothing collected, no account | Yes | Daily only, as far as we found |
+| <span style={{ whiteSpace: "nowrap" }}>[HabitNow](habitnow.md)</span> | Free to start; upgrade up to $12, once | 87 | Android | Use or crash reports, no account | Yes | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[HabitKit](habitkit.md)</span> | 4 free; Pro up to $38, by plan | 87 | iPhone, Android | Use or crash reports, no account | Yes | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[Habo](habo.md)</span> | Free | 85 | iPhone, Android | Nothing collected, no account | Yes | Daily amounts, but not times a week, as far as we found |
 | <span style={{ whiteSpace: "nowrap" }}>[Habitify](habitify.md)</span> | $2.49 a month | 73 | iPhone, Android, computer, watches | Kept on its servers | Yes | Yes |
 | <span style={{ whiteSpace: "nowrap" }}>[TickTick](ticktick.md)</span> | Free up to 5 | 58 | iPhone, Android, computer, watches | Kept on its servers | As a backup | Yes |
-| <span style={{ whiteSpace: "nowrap" }}>[Habitica](habitica.md)</span> | Free | 45 | iPhone, Android, web | Ads on Android; kept on its servers | Yes | Yes, but no amounts |
+| <span style={{ whiteSpace: "nowrap" }}>[Habitica](habitica.md)</span> | Free | 45 | iPhone, Android, web | Ads on Android; kept on its servers | Yes | Set days only, no amounts or times |
 
 </div>
 
 ## Which one?
 
 - **On Android:** [Loop](https://loophabits.org/). Free, private, and used for years by a lot of people: its site counts over five million downloads.
-- **On an iPhone, free:** [Table Habit](https://github.com/FriesI23/mhabit). It keeps your data on your phone and takes the same kinds of goal. It is much less known, with about 5,000 downloads on Google Play, so save a copy of your history now and then.
+- **On an iPhone, free:** [Table Habit](https://github.com/FriesI23/mhabit). It keeps your data on your phone and takes the same kinds of goal. It is much less known, with just over 5,000 downloads shown on Google Play, so save a copy of your history now and then.
 - **On an iPhone with an Apple Watch:** [Streaks](https://streaks.app/), about $6 once. It works from your wrist, and ticks off walks and workouts by itself from Apple's Health app.
 - **If you have four habits or fewer and like to see them in colour:** [HabitKit](https://habitkit.app/), free on both phones.
 - **If you want your habits on every device:** [Habitify](https://habitify.me/pricing), $2.49 a month paid yearly.
@@ -52,7 +52,7 @@ Gaps of two or three points are too small to matter. With nearly equal weights, 
 
 Well known but not scored: [Finch](https://finchcare.com/), [Daylio](https://daylio.net/), [Way of Life](https://wayoflifeapp.com/), [Productive](https://productiveapp.io/) and [Atoms](https://atoms.jamesclear.com/).
 
-Prices are in US dollars before tax, from the makers' pages on 1 January 2027. Streaks' price is from Apple's US store on 26 December 2026. HabitKit and HabitNow give no price on their sites, so theirs is the highest in-app price on Google Play. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv).
+Prices are in US dollars before tax, from the makers' pages on 1 January 2027. Streaks' price is from Apple's US store on 26 December 2026. HabitKit and HabitNow give no price on their sites, so theirs is the top of Google Play's range of in-app prices, which does not say what each price buys. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/habit-tracking-apps/data/scores.csv).
 
 ## The apps, one by one
 
@@ -75,7 +75,7 @@ Table Habit is free and open source, and the only app here that scores full mark
 
 ### Streaks
 
-[![Streaks's website, January 2027](assets/screens/streaks.jpg)](streaks.md)
+[![Streaks' website, January 2027](assets/screens/streaks.jpg)](streaks.md)
 
 Streaks is an Apple Design Award winner for iPhone and Apple Watch, paid for once. It can tick off a habit by itself from Apple's Health app, such as a daily walk. **Watch out:** There is no Android version and no free trial that we found.
 

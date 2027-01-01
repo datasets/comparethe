@@ -14,7 +14,7 @@ screenshot: assets/screens/streaks.jpg
 
 Streaks is an Apple Design Award winner for iPhone and Apple Watch, paid for once. It can tick off a habit by itself from Apple's Health app, such as a daily walk.
 
-![Streaks's website, January 2027](assets/screens/streaks.jpg)
+![Streaks' website, January 2027](assets/screens/streaks.jpg)
 
 | | Streaks |
 |---|---|
