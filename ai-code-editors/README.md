@@ -9,11 +9,11 @@ hero_image_alt: "Two programmers in 1946 standing at the ENIAC computer, setting
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg"
 ---
 
-AI code editors finish your lines and can change whole projects when asked. Paid plans start at about $10 a month. At that price, VS Code with Copilot Pro includes nearly everything the $39 plan does, except as much use.
+AI code editors finish your lines and can change whole projects when asked. Most charge $10 or $20 a month. On our score, which rates the AI models you get, the best $10 plan is level with the $39 one.
 
 <Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-Our score is for what a plan gives you, not how the editor feels to use. Gaps of a few points are too small to matter.
+Paying more buys little better AI here. It buys more use of it: Copilot's $39 plan comes with $70 of use, its $10 plan with $15. Gaps of three or four points are too small to matter.
 
 <Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "470px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
@@ -22,15 +22,15 @@ Our score is for what a plan gives you, not how the editor feels to use. Gaps of
 | Editor and plan | Price a month | Our score | Best model included, and its test result | Use included |
 |---|---|---|---|---|
 | <span style={{ whiteSpace: "nowrap" }}>[VS Code + Copilot Pro+](vs-code-copilot.md)</span> | $39 | 100 | Copilot Fusion, 71% | $70 of credits a month |
-| **<span style={{ whiteSpace: "nowrap" }}>[VS Code + Copilot Pro](vs-code-copilot.md)</span>** | **$10** | **99** | Claude Sonnet 5.6, 69% | $15 of credits a month |
-| <span style={{ whiteSpace: "nowrap" }}>[JetBrains AI Pro](jetbrains-ai.md)</span> | $10 | 96 | Claude Opus 5.5, 66% | $10 of credits every 30 days |
-| <span style={{ whiteSpace: "nowrap" }}>[Kiro Pro](kiro.md)</span> | $20 | 90 | Claude Sonnet 5.6, 69% | 1,000 Kiro credits a month |
-| <span style={{ whiteSpace: "nowrap" }}>[Trae Pro](trae.md)</span> | $20 | 84 | GPT-6.1 Sol, 61% | $20 of use a month |
-| <span style={{ whiteSpace: "nowrap" }}>[Zed Pro](zed.md)</span> | $10 | 84 | Claude Opus 5.5, 66% | $5 of use a month |
-| <span style={{ whiteSpace: "nowrap" }}>[Devin Desktop Pro](devin-desktop.md)</span> (was Windsurf) | $20 | 84 | Claude Opus 5.5, 66% | Not stated; its own model is free |
-| <span style={{ whiteSpace: "nowrap" }}>[Google Antigravity](antigravity.md)</span>, AI Pro | $20 | 63 | Claude Opus 5.5, 66% | Not stated |
-| **<span style={{ whiteSpace: "nowrap" }}>[Google Antigravity](antigravity.md)</span>, free** | **$0** | **51** | Gemini Helium, 61% | Not stated |
-| <span style={{ whiteSpace: "nowrap" }}>[Grok Build Plus](grok-build.md)</span> (was Cursor) | $8 | 27 | Grok 4.7, 39% | Not stated |
+| **<span style={{ whiteSpace: "nowrap" }}>[VS Code + Copilot Pro](vs-code-copilot.md)</span>** | **$10** | **98** | Claude Sonnet 5.6, 69% | $15 of credits a month |
+| <span style={{ whiteSpace: "nowrap" }}>[Zed Pro](zed.md)</span> | $10 | 95 | Claude Opus 5.5, 66% | $5 a month |
+| <span style={{ whiteSpace: "nowrap" }}>[Devin Desktop Pro](devin-desktop.md)</span> (was Windsurf) | $20 | 95 | Claude Opus 5.5, 66% | Not stated; its own model is free |
+| <span style={{ whiteSpace: "nowrap" }}>[JetBrains AI Pro](jetbrains-ai.md)</span> | $10 | 85 | Claude Opus 5.5, 66% | $10 of credits every 30 days |
+| <span style={{ whiteSpace: "nowrap" }}>[Google Antigravity](antigravity.md)</span>, AI Pro | $20 | 85 | Claude Opus 5.5, 66% | Not stated |
+| <span style={{ whiteSpace: "nowrap" }}>[Kiro Pro](kiro.md)</span> | $20 | 78 | Claude Sonnet 5.6 (experimental), 69% | 1,000 Kiro credits a month |
+| <span style={{ whiteSpace: "nowrap" }}>[Trae Pro](trae.md)</span> | $20 | 70 | GPT-6.1 Sol, 61% | $20 a month |
+| **<span style={{ whiteSpace: "nowrap" }}>[Google Antigravity](antigravity.md)</span>, free** | **$0** | **70** | Gemini Helium, 61% | Not stated |
+| <span style={{ whiteSpace: "nowrap" }}>[Grok Build Plus](grok-build.md)</span> (was Cursor) | $8 | None | Grok 4.7, not tested as sold | Not stated |
 
 </div>
 
@@ -38,29 +38,31 @@ All of them run on Mac, Windows and Linux.
 
 ## Which one?
 
-- **For most people:** VS Code with Copilot Pro, $10. It has models from all three leading labs and the biggest allowance at the price. The very top models (Claude Opus and Fable, GPT Astra and Sol, Gemini Neon and Carbon) [need Pro+ at $39](https://docs.github.com/en/copilot/reference/ai-models/supported-models).
-- **To pay nothing:** Google Antigravity. Its free plan includes [Gemini Helium](https://antigravity.google/docs/models), whose 61% is close to the paid plans' best. The catch is a weekly limit that Google does not put a number on.
-- **If you use Cursor:** it is [now called Grok Build](https://cursor.com/). Existing customers [keep their old plan](https://docs.grok.com/build/agents-window/models-and-pricing). New ones get only its own models for $8. At $30, Claude, GPT and Gemini are there, but each use is billed on top.
-- **If agents work for you most of the day:** no $10 allowance will last. Look at Devin Desktop Pro at $20: its own SWE-2.1 model is [free to use, with no end date](https://docs.devin.ai/desktop/models), though we found no independent test of it.
-- **If you live in IntelliJ or PyCharm:** JetBrains AI Pro. It works in the free versions of both.
+- **For most people:** VS Code with Copilot Pro, $10. It has strong models from all three big labs, and more use than any other $10 plan. Claude Opus and Fable, GPT Astra and Sol, and the top Gemini models [need Pro+ at $39](https://docs.github.com/en/copilot/reference/ai-models/supported-models).
+- **If you already pay for Claude or ChatGPT:** try Zed's free plan first. It can [use your subscription](https://zed.dev/docs/ai/use-an-existing-subscription). VS Code [takes a ChatGPT account](https://code.visualstudio.com/docs/agents/run/agent-harnesses) too.
+- **To pay nothing:** Google Antigravity. Its free model, [Gemini Helium](https://antigravity.google/docs/models), solved 61% of the test, level with Trae's $20 plan. The weekly limit has no number on it.
+- **If you use Cursor:** it is [now called Grok Build](https://cursor.com/). Keep your old plan if you have one: it [carries on](https://docs.grok.com/build/agents-window/models-and-pricing). New customers get only its own models for $8, and pay extra for others from $30.
+- **If agents work for you most of the day:** no $10 plan will last. Devin Desktop Pro, $20, lets you use its own SWE-2.1 model [free, with no end date](https://docs.devin.ai/desktop/models). We found no independent test of that model.
+- **If you live in IntelliJ or PyCharm:** JetBrains AI Pro, $10, used through [JetBrains Air](https://www.jetbrains.com/air/ides/). Air replaces the old AI Assistant, whose support ends on 8 January 2027.
+- **If your code is private:** Zed does not [train on it unless you opt in](https://zed.dev/terms). Copilot, Kiro, Trae and Antigravity do unless you switch it off, and Devin Desktop lets only paying users switch it off.
 
 ## About the scores
 
-The score is our judgement, from three things a plan gives you:
+The score is our judgement of the AI you get, from two things:
 
-- **The best model included (50 points).** Each plan's best model, by its result on [Terminal-Bench 4.1](https://www.tbench.ai/?version=4.1), an open test of 66 hard tasks. The top result, 71%, gets all 50.
-- **Choice of labs (25).** A third each for models from Anthropic, OpenAI and Google, because the lead keeps changing hands.
-- **Included use (25).** Full marks if the maker states an allowance worth at least the plan's price; half if it is worth less, or if only the maker's own model is free; none if no amount is stated.
+- **The best model included (70 points).** Each plan's best model, by its result on [Terminal-Bench 4.1](https://www.tbench.ai/?version=4.1), an open test of 66 hard tasks. The top result, 71%, gets all 70.
+- **Choice of strong models (30).** Ten points each for Anthropic, OpenAI and Google, if the plan has a model of theirs that solved at least half the test.
 
-With weights of 70, 15 and 15, or a third each, the top three stay the same.
+Weighted 85 and 15, or half and half, the top four stay the same.
 
-What the score leaves out:
+Not in the score:
 
-- **The editor itself.** We did not test these products. Nearly every model was run in its own lab's tool, at its highest setting, so the results show what the model can do, not how well each editor uses it. Grok Build Plus is [fixed at medium](https://docs.grok.com/build/agents-window/models-and-pricing).
-- **How far the allowance goes.** Claude Sonnet 5.6 used about $5 of model time per attempt on that test. So $15 covers about three long, hard jobs at full power, and Zed's $5 about one.
-- **Copilot Free** ($0) gives 2,000 code completions a month and [picks the model for you](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing), so it has no score.
+- **How much you can use it.** Some makers don't say, so it is in the table instead. Claude Sonnet 5.6 cost about $5 for each attempt at a test task, and Opus 5.5 about $14. So $15 covers about three long, hard jobs with Sonnet, and Zed's $5 less than half of one with Opus.
+- **The editor itself.** We did not test these products. Nearly every model was run in its own lab's tool, at its highest setting.
+- **Grok Build Plus.** It [runs its models at medium](https://docs.grok.com/build/agents-window/models-and-pricing), and we found no result for that. At a higher setting Grok 4.7 got 39%.
+- **Copilot Free.** It [picks the model for you](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing).
 
-Not here: [Cline](https://cline.bot) closed to new sign-ups in December 2026, and [Firebase Studio](https://firebase.studio/) closes on 22 March 2027. Claude Code and Codex are agents, not editors.
+Left out: [Cline](https://cline.bot), closed to new sign-ups, and [Firebase Studio](https://firebase.studio/), which closes on 22 March 2027. Claude Code and Codex are agents, not editors.
 
 Prices are for one developer, billed by the month, before tax, from the makers' own pages on 1 January 2027. Download the [scores, parts and sources](https://github.com/datasets/comparethe/blob/main/ai-code-editors/data/scores.csv).
 
@@ -78,7 +80,7 @@ Visual Studio Code is Microsoft's free editor, and GitHub Copilot is the AI insi
 
 [![JetBrains AI's website, January 2027](assets/screens/jetbrains-ai.jpg)](jetbrains-ai.md)
 
-JetBrains AI adds chat, completions and agents to IntelliJ IDEA, PyCharm and the other JetBrains editors. It is the natural choice if you already work in one. **Watch out:** Some JetBrains editors cost extra. IntelliJ IDEA and PyCharm have [free](https://www.jetbrains.com/idea/) [versions](https://www.jetbrains.com/pycharm/).
+JetBrains AI works inside IntelliJ IDEA, PyCharm and the other JetBrains editors, now through a plugin called JetBrains Air. It is the natural choice if you already work in one. **Watch out:** Air is [still a preview](https://plugins.jetbrains.com/plugin/33314-air), and AI Assistant, which it replaces, loses support [on 8 January 2027](https://www.jetbrains.com/air/ides/).
 
 [More on JetBrains AI: prices, models and score](jetbrains-ai.md)
 
@@ -102,7 +104,7 @@ Trae is an AI code editor from ByteDance, the company behind TikTok. The $20 pla
 
 [![Zed's website, January 2027](assets/screens/zed.jpg)](zed.md)
 
-Zed is an open-source editor written for speed. Its $10 plan includes the top models that Copilot keeps for its $39 plan, but very little use of them. **Watch out:** $5 of use a month goes fast with top models. After that you pay the lab's price [plus 10%](https://zed.dev/pricing).
+Zed is an open-source editor written for speed. Its $10 plan includes the top models that Copilot keeps for its $39 plan, but very little use of them. **Watch out:** $5 of use a month goes fast with top models. Zed charges the lab's price [plus 10%](https://zed.dev/pricing).
 
 [More on Zed: prices, models and score](zed.md)
 
@@ -118,7 +120,7 @@ Devin Desktop is [the new name for Windsurf](https://devin.ai/desktop). It is th
 
 [![Google Antigravity's website, January 2027](assets/screens/antigravity.jpg)](antigravity.md)
 
-Antigravity is Google's tool for building software with agents. Its free plan is the best free option on our chart. **Watch out:** Google does not say how much use any plan includes.
+Antigravity is Google's tool for building software with agents. Its free plan has a model as strong as the best on Trae's $20 plan. **Watch out:** Google does not say how much use any plan includes.
 
 [More on Google Antigravity: prices, models and score](antigravity.md)
 

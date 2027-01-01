@@ -8,11 +8,10 @@ website: https://cursor.com/
 price_plan: "Plus"
 price_usd_month: 8
 free_plan: "Limited agent and chat"
-our_score: 27.2
+our_score:
 best_model_test_pct: 38.79
 score_source: https://github.com/datasets/comparethe/blob/main/ai-code-editors/data/scores.csv
 runs_on: "Mac, Windows, Linux"
-open_source: 
 screenshot: assets/screens/grok-build.jpg
 ---
 
@@ -25,12 +24,12 @@ screenshot: assets/screens/grok-build.jpg
 | **Price a month, Plus** | $8 |
 | **Dearer plans** | Premium $30, Super $100, Ultra $200 |
 | **Free plan** | Limited agent and chat |
-| **Our score** | 27 out of 100 |
+| **Our score** | None: see below |
 | **Best model included, and its test result** | Grok 4.7, 39% |
 | **Labs** | Its own only; others are billed on top from $30 a month |
 | **Use included** | Weekly pool, amount not stated |
 | **Your own API key** | Not on Plus |
-| **Open source** | Not stated |
+| **Trains its AI on your code** | [Only with Privacy Mode off](https://cursor.com/data-use) |
 | **Runs on** | Mac, Windows, Linux |
 
 [Website](https://cursor.com/) · [Prices](https://docs.grok.com/x-subscription/pricing)
@@ -49,6 +48,6 @@ screenshot: assets/screens/grok-build.jpg
 
 ## How it scored
 
-27 out of 100: 27 of 50 for its best model, and nothing for choice of labs or included use. Premium at $30 scores the same, because other labs' models are not part of the price. The test is [Terminal-Bench 4.1](https://www.tbench.ai/?version=4.1), 66 hard tasks. Models were run in their own labs' tools, not in this editor. [How the score works](https://datahub.io/compare/ai-code-editors#about-the-scores).
+No score. Plus runs Grok 4.7 at a fixed medium setting, and the only published result, 39%, was at a higher one. That is still well below every plan on our chart. The test is [Terminal-Bench 4.1](https://www.tbench.ai/?version=4.1), 66 hard tasks. [How the score works](https://datahub.io/compare/ai-code-editors#about-the-scores).
 
 Compare it with the others: [AI code editors compared](https://datahub.io/compare/ai-code-editors). Prices are for one developer, billed by the month, before tax, read on 1 January 2027.

@@ -32,7 +32,7 @@
           {
             "name": "our_score",
             "type": "number",
-            "description": "Our score out of 100: model_points_of_50 + labs_points_of_25 + use_points_of_25"
+            "description": "Our score out of 100: model_points_of_70 + labs_points_of_30"
           },
           {
             "name": "best_model_on_plan",
@@ -45,44 +45,36 @@
             "description": "Share of Terminal-Bench 4.1 attempts solved by that model, in its maker's own agent at the highest setting listed, not in this editor (Copilot Fusion was run in GitHub's own Copilot command line)"
           },
           {
-            "name": "model_points_of_50",
+            "name": "model_points_of_70",
             "type": "number",
-            "description": "50 x result / 71.21, the best result on the leaderboard"
+            "description": "70 x result / 71.21, the best result on the leaderboard"
           },
           {
-            "name": "labs_included_of_3",
+            "name": "strong_labs_of_3",
             "type": "integer",
-            "description": "How many of Anthropic, OpenAI and Google have models included in the plan price"
+            "description": "How many of Anthropic, OpenAI and Google have a model on the plan that solved at least half the test"
           },
           {
-            "name": "labs_points_of_25",
+            "name": "labs_points_of_30",
             "type": "number",
-            "description": "25 x labs / 3"
+            "description": "10 for each such lab"
           },
           {
             "name": "included_use",
             "type": "string",
-            "description": "Agent and chat use the plan price covers"
+            "description": "Agent and chat use the plan price covers; not part of the score"
           },
           {
-            "name": "use_points_of_25",
-            "type": "number",
-            "description": "25 if the maker states an allowance worth at least the plan's price; 12.5 if it is worth less, or if only the maker's own model has stated terms; 0 if no amount is stated"
+            "name": "score_if_85_15",
+            "type": "number"
           },
           {
-            "name": "score_if_70_15_15",
-            "type": "number",
-            "description": "The score with weights 70, 15 and 15"
-          },
-          {
-            "name": "score_if_equal_thirds",
-            "type": "number",
-            "description": "The score with equal weights"
+            "name": "score_if_50_50",
+            "type": "number"
           },
           {
             "name": "price_and_plan_sources",
-            "type": "string",
-            "description": "Makers' pages, separated by spaces"
+            "type": "string"
           },
           {
             "name": "test_source",
