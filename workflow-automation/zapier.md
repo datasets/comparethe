@@ -37,7 +37,7 @@ Zapier connects to more apps than anything else here, over 10,000. You pay for i
 
 ## Watch out for
 
-- Every step counts as a task, so a three-step workflow run 400 times uses 1,200.
+- Every action counts as a task, so a workflow with three actions run 400 times uses 1,200.
 - The free plan and the Professional plan are for one person.
 - Costs four times what Pabbly Connect does for a team.
 

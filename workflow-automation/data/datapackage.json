@@ -105,7 +105,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "Which of 25 common small-team apps has a ready-made connector in each maker's own directory, 1 January 2027. 'no' means not found there.",
+      "description": "Which of 25 common small-team apps has a ready-made connector in each maker's own directory, 1 January 2027. 'no' means not found there. Zoho Flow's Airtable, Pipedrive, Stripe, Xero and Calendly connectors need its Professional plan.",
       "schema": {
         "fields": [
           {
@@ -130,10 +130,6 @@
           },
           {
             "name": "Zapier",
-            "type": "string"
-          },
-          {
-            "name": "IFTTT",
             "type": "string"
           },
           {

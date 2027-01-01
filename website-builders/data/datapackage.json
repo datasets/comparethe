@@ -1,0 +1,102 @@
+{
+  "name": "website-builders",
+  "title": "Website builders compared: price, real-visitor speed, export and second editor",
+  "description": "Plans and features read from the makers' own pages on 1 January 2027; speed from the HTTP Archive Technology Report for November 2026; and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/website-builders",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plan",
+            "type": "string"
+          },
+          {
+            "name": "price_usd_month_paid_yearly",
+            "type": "number",
+            "description": "The yearly charge divided by 12, before tax. Hostinger: $95.52 for 48 months, then $10.99 a month"
+          },
+          {
+            "name": "our_score",
+            "type": "number"
+          },
+          {
+            "name": "speed_points_of_50",
+            "type": "number"
+          },
+          {
+            "name": "export_points_of_30",
+            "type": "number"
+          },
+          {
+            "name": "second_editor_points_of_20",
+            "type": "number"
+          },
+          {
+            "name": "sites_passing_pct_mobile",
+            "type": "number",
+            "description": "Share of sites on this platform passing Google's Core Web Vitals for phone visitors, November 2026: HTTP Archive Technology Report, from the Chrome UX Report (CC BY 4.0, Google). Not covered by our CC0"
+          },
+          {
+            "name": "sites_passing_mobile",
+            "type": "number"
+          },
+          {
+            "name": "sites_tested_mobile",
+            "type": "number"
+          },
+          {
+            "name": "blog_posts_can_be_exported",
+            "type": "string"
+          },
+          {
+            "name": "second_editor_included",
+            "type": "string"
+          },
+          {
+            "name": "score_if_equal_weights",
+            "type": "number",
+            "description": "34, 33 and 33"
+          },
+          {
+            "name": "score_if_70_15_15",
+            "type": "number"
+          },
+          {
+            "name": "source_speed",
+            "type": "string"
+          },
+          {
+            "name": "source_export",
+            "type": "string"
+          },
+          {
+            "name": "source_second_editor",
+            "type": "string"
+          },
+          {
+            "name": "source_price",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "plan"
+      }
+    }
+  ]
+}

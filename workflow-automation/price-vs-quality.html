@@ -16,17 +16,18 @@ const CONFIG = {
   xTitle: "Price a month for the team, US$, paid yearly", yTitle: "Our score, out of 100",
   xMax: 105, yUnit: "", yMin: 60, yMax: 105, xStep: 20, yStep: 10,
   money: v => v ? "$" + Math.round(v) : "Free", score: v => Math.round(v) + " out of 100",
-  groups: { b: "Free", a: "Paid" },
+  groups: {"b": "Free", "a": "Paid"},
   source: "Our score: everyday apps covered (30), length of app list (30), five people can build (20), handling failures (20). Makers' pages, 1 January 2027.",
   line: false,
   points: [
     {"name": "Activepieces", "x": 0, "y": 77.5, "group": "b", "side": "right", "phone": [-8, 22, "start"], "note": "770+ apps. 1,000 runs a month.", "sure": true},
-    {"name": "Pabbly Connect", "x": 16, "y": 91.3, "group": "a", "side": "above-left", "phone": "above", "note": "2,000+ apps. 10,000 steps a month.", "sure": true},
-    {"name": "n8n", "x": 21.17, "y": 91.3, "group": "a", "side": "right", "note": "2,000+ apps. 2,500 runs a month.", "sure": true},
-    {"name": "Zoho Flow", "x": 25, "y": 71.4, "group": "a", "side": "right", "note": "1,000+ apps. 5,000 steps a month.", "sure": true},
-    {"name": "Zapier, 1 person", "x": 39, "y": 80.0, "group": "a", "side": "right", "phone": "above", "note": "10,000+ apps. 1,500 steps a month.", "sure": true},
+    {"name": "Pabbly Connect", "x": 16, "y": 92.5, "group": "a", "side": "above-left", "phone": "above", "note": "2,000+ apps. 10,000 steps a month.", "sure": true},
+    {"name": "n8n", "x": 21.17, "y": 81.3, "group": "a", "side": "above", "phone": "above", "note": "2,000+ apps. 2,500 runs a month.", "sure": true},
+    {"name": "Zoho Standard", "x": 25, "y": 65.4, "group": "a", "side": "right", "note": "1,000+ apps. 5,000 steps a month.", "sure": true},
+    {"name": "Zoho Pro", "x": 41, "y": 81.4, "group": "a", "side": "right", "phone": "above", "note": "1,000+ apps. 10,000 steps a month.", "sure": true},
+    {"name": "Zapier, 1 person", "x": 39, "y": 80.0, "group": "a", "side": "below", "phone": "below", "note": "10,000+ apps. 1,500 steps a month.", "sure": true},
     {"name": "Zapier Team", "x": 69, "y": 100.0, "group": "a", "side": "left", "note": "10,000+ apps. 2,000 steps a month.", "sure": true},
-    {"name": "Power Automate", "x": 75, "y": 80.2, "group": "a", "side": "below", "phone": "below", "note": "1,000+ apps. Priced per person.", "sure": true},
+    {"name": "Power Automate", "x": 75, "y": 81.4, "group": "a", "side": "below", "phone": "below", "note": "1,000+ apps. Priced per person.", "sure": true},
     {"name": "Integrately", "x": 99, "y": 85.0, "group": "a", "side": "above", "phone": [8, -13, "end"], "note": "1,500+ apps. 30,000 steps a month.", "sure": true}
   ]
 };
