@@ -52,7 +52,7 @@ We did not test these tools. The score is for a small company with an online pro
 
 - **Reacts to what people do (40 points):** 20 if an event in your app can start a sequence, 20 if the sequence can take different paths.
 - **One tool for all your email (30):** 15 for newsletters, 15 for app emails.
-- **Shows what works (30):** 15 for A/B tests, and 15 for measuring an outcome such as an upgrade. Half marks if it works on only some emails, or the maker does not say which plan has it.
+- **Shows what works (30):** 15 for A/B tests, and 15 for measuring an outcome such as an upgrade. Half marks if the maker limits it to newsletters or subject lines, or does not say which plan has it.
 
 We found no independent test of whether emails reach the inbox, so try that yourself.
 

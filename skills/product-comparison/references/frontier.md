@@ -35,6 +35,8 @@ Rules learned from scoring ten pages, each of which a checker caught us breaking
 
 - **Silence is not a no.** Where a maker does not say, look in its help pages and changelog first; then use the lowest step above zero or leave the product out, and write "not stated".
 - **One definition for every product,** and read at the level of the plan that was scored: limits on paid add-ons, on single networks or on one phone system often undo a full mark.
+- **Half marks for half a feature,** by one stated rule (only on newsletters, plan not stated). When many products tie at the top, look first for marks given too freely.
+- **Before naming the cheapest, search for a cheaper newcomer.** Research from a list of known names missed the tool that became the pick.
 - **How much use you get** (credits, posts, number of devices) is a column in the table, not a part of the score.
 - **Include every plan one person can buy.** A dearer plan from a maker already on the page may beat the big name for less.
 - **Score a figure on a straight line, not in bands.** With bands, whoever draws the edge picks the winner: a projector 50 lumens short lost 20 points. Where two units nearly match (ISO and ANSI lumens), say how far apart they are, what that is worth in points, and call smaller gaps level.
