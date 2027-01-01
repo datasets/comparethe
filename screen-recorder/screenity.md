@@ -8,6 +8,7 @@ website: https://screenity.io/
 price_usd_month_paid_yearly: 10
 price_usd_month_paid_monthly:
 free_plan: "Extension that saves files, no links"
+price_plan: "Pro"
 our_score: 90.0
 runs_on: "Any computer with Chrome"
 open_source: false
@@ -15,7 +16,7 @@ score_source: https://github.com/datasets/comparethe/blob/main/screen-recorder/d
 screenshot: assets/screens/screenity.jpg
 ---
 
-Screenity records and edits in your browser, with nothing to install. Its free extension saves recordings as files; links and editing cost $10 a month.
+Screenity records and edits in your browser, and shares by link, for $10 a month. Automatic zooms need its free Chrome extension.
 
 ![Screenity's website, January 2027](assets/screens/screenity.jpg)
 

@@ -8,6 +8,7 @@ website: https://zight.com/
 price_usd_month_paid_yearly: 12
 price_usd_month_paid_monthly: 15
 free_plan: "One person, 5 minutes a recording"
+price_plan: "Collaborate"
 our_score: 87.5
 runs_on: "Mac, Windows, Chrome, iPhone, Android"
 open_source: false

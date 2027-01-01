@@ -8,6 +8,7 @@ website: https://cap.so/
 price_usd_month_paid_yearly: 8.16
 price_usd_month_paid_monthly: 12
 free_plan: "Personal use only; 25 links a month"
+price_plan: "Pro"
 our_score: 90.0
 runs_on: "Mac, Windows, Linux"
 open_source: true

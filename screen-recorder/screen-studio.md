@@ -8,6 +8,7 @@ website: https://screen.studio/
 price_usd_month_paid_yearly: 9
 price_usd_month_paid_monthly: 29
 free_plan: "None"
+price_plan: "Personal"
 our_score: 80.0
 runs_on: "Mac"
 open_source: false

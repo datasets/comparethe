@@ -8,6 +8,7 @@ website: https://obsproject.com/
 price_usd_month_paid_yearly: 0
 price_usd_month_paid_monthly: 0
 free_plan: "All of it"
+price_plan: "Free"
 our_score:
 runs_on: "Mac, Windows, Linux"
 open_source: true

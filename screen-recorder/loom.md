@@ -5,9 +5,10 @@ date: 2027-01-01
 app: "Loom"
 category: "screen-recorders"
 website: https://www.atlassian.com/software/loom
-price_usd_month_paid_yearly: 15
-price_usd_month_paid_monthly: 18
+price_usd_month_paid_yearly: 20
+price_usd_month_paid_monthly: 24
 free_plan: "25 recordings of up to 5 minutes"
+price_plan: "Business + AI"
 our_score: 93.8
 runs_on: "Mac, Windows, Chrome, iPhone, Android"
 open_source: false
