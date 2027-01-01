@@ -1,49 +1,38 @@
 ---
-title: Kit
-date: 2026-04-18
+title: "Kit: price, limits and score"
+description: "Kit for lifecycle and onboarding email: what it costs for 5,000 contacts, what it does, our score and what to watch out for."
+date: 2027-01-01
+app: "Kit"
+category: "lifecycle-email-platforms"
 website: https://kit.com/
-category: creator-email
-quality: 4.0
-free_tier: yes
-entry_price_usd_month: 33
-best_for: creators, courses, memberships
-broadcasts: excellent
-event_based_automation: moderate
-transactional_overlap: low
+price_plan: "Kit Creator"
+price_usd_month_paid_yearly:
+our_score: 42.5
+open_source: false
+score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
 ---
 
-![Kit homepage screenshot](https://screenshotit.app/kit.com)
+Kit is for writers and course makers. It is good at newsletters and selling courses.
 
-## Snapshot
+| | Kit |
+|---|---|
+| **Price a month** | $33 paid yearly for 1,000 contacts; 5,000 costs more, and the price is only in its calculator |
+| **Free plan** | Up to 10,000 contacts, newsletters only |
+| **Our score** | 43 out of 100 |
 
-- `Best for`: Courses, memberships, creators, and audience businesses.
-- `Positioning`: Creator email platform with automations, forms, landing pages, and monetization support.
-- `Why it stands out`: Best fit when your “product” looks like a course or creator business rather than a software app.
+[Website](https://kit.com/) · [Prices](https://kit.com/pricing)
 
-## Assessment
+## Good for
 
-Kit is adjacent to the core category rather than perfectly centered in it. For SaaS onboarding, it is usually not the sharpest tool here. For courses, cohort programs, memberships, and education businesses, it becomes much more compelling.
+- A generous [free plan](https://kit.com/pricing) for newsletters: 10,000 contacts.
 
-It covers welcome series, nurture flows, broadcasts, and list segmentation well enough for many businesses. Its center of gravity is still audience building and publishing, not deep product-behavior orchestration.
+## Watch out for
 
-## Trade-offs
+- No [trigger for events](https://help.kit.com/en/articles/18929995-visual-automations-2-0-events) in your own app, though your app can add a tag.
+- No app emails listed.
 
-- Better than most lifecycle tools for course and creator workflows.
-- Strong broadcasts and list growth support.
-- Weaker than Customer.io or Loops for product-event-driven messaging.
-- Easier to justify when newsletters and launches matter as much as onboarding.
+## How it scored
 
-## Pricing
+43 out of 100: 20 of 40 for reacting to what people do, 15 of 30 for handling all your email, 8 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
 
-- `Free tier`: Yes (up to 10,000 subscribers, but no automations or sequences). Checked 26 December 2026.
-- `Typical paid starting point`: `$33/mo` billed annually ($390 a year) for Creator with 1,000 subscribers. Checked 26 December 2026.
-- `Interpretation`: attractive when you want one tool that handles newsletter plus automation without jumping to a heavier platform.
-
-## Verdict
-
-Kit is the best “adjacent winner” in this comparison. It belongs on the shortlist when the business is course-first, creator-first, or membership-first.
-
-## Sources
-
-- [Pricing](https://kit.com/pricing)
-- [Product](https://kit.com/features)
+Compare it with the others: [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms). Prices are before tax, read on 1 January 2027.

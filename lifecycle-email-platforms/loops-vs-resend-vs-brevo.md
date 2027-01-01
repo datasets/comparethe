@@ -4,7 +4,6 @@ date: 2026-07-29
 description: Compare Loops, Resend, and Brevo pricing, signup forms, APIs, webhooks, AI tooling, and CRM routing for teams with up to 10,000 contacts.
 website: "https://loops.so/"
 category: lifecycle-email
-quality: 4.5
 free_tier: yes
 entry_price_usd_month: 49
 best_for: AI-friendly email capture and CRM routing
@@ -12,14 +11,14 @@ best_for: AI-friendly email capture and CRM routing
 
 If you have fewer than 10,000 contacts, send about 5,000 emails a month, and want new signups routed quickly into a CRM, **Loops is the strongest fit**. Resend is better as a developer-first transactional email API. Brevo is broad and inexpensive, but its workflow and interface can feel cumbersome.
 
-*Prices, limits and links on this page were re-checked on 26 December 2026 by an AI agent against the makers' own pages; a few cells and links were corrected. Not reflected: Resend now includes automations on every plan (10,000 runs a month) and Loops has an MCP server, so read "developer-first transactional email API" for Resend as the position when this page was written. The scores and judgements were not re-checked.*
+*Prices, limits and links on this page were re-checked on 26 December 2026 by an AI agent against the makers' own pages; a few cells and links were corrected. Since this page was written, Resend has added automations to every plan and Loops an MCP server. For onboarding email at 5,000 contacts, with prices and scores from January 2027, see [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms).*
 
 ## Quick Comparison
 
 | Tool | Free plan | 1,000–5,000 contacts | 5,000–10,000 contacts | Best fit |
 | --- | --- | ---: | ---: | --- |
 | [Loops](loops.md) | 1,000 subscribers, 4,000 sends per 30 days | `$49/mo` | `$99/mo` | Fast forms, lists, lifecycle email, and AI-assisted workflows |
-| Resend | 1,000 marketing contacts | `$40/mo` | `$80/mo` | Developer-led marketing and transactional email |
+| [Resend](resend.md) | 1,000 marketing contacts | `$40/mo` | `$80/mo` | Developer-led marketing and transactional email |
 | [Brevo](brevo.md) | 100,000 stored contacts, 300 emails/day | Tiered pricing | Tiered pricing | Broad email marketing and CRM-adjacent tools |
 
 Prices are monthly USD prices before tax. Resend Marketing is priced by contacts. Loops is priced by subscribed contacts and includes unlimited sends on paid plans. Brevo pricing depends on both monthly email volume and the contact-storage limit selected. [Loops pricing](https://loops.so/pricing), [Resend pricing](https://resend.com/docs/knowledge-base/what-is-resend-pricing), [Brevo pricing](https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans)

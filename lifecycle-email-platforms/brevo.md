@@ -1,49 +1,43 @@
 ---
-title: Brevo
-date: 2026-04-18
+title: "Brevo: price, limits and score"
+description: "Brevo for lifecycle and onboarding email: what it costs for 5,000 contacts, what it does, our score and what to watch out for."
+date: 2027-01-01
+app: "Brevo"
+category: "lifecycle-email-platforms"
 website: https://www.brevo.com/
-category: email-marketing-automation
-quality: 3.5
-free_tier: yes
-entry_price_usd_month: 9
-best_for: affordable SMB email automation
-broadcasts: strong
-event_based_automation: moderate
-transactional_overlap: strong
+price_plan: "Brevo Standard"
+price_usd_month_paid_yearly: 71.08
+our_score: 92.5
+open_source: false
+score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
+screenshot: assets/screens/brevo.jpg
 ---
 
-![Brevo homepage screenshot](https://screenshotit.app/brevo.com)
+Brevo charges mostly by emails sent, so it suits a big list that you write to rarely.
 
-## Snapshot
+![Brevo's website, January 2027](assets/screens/brevo.jpg)
 
-- `Best for`: Small businesses that want marketing email, automations, and transactional sending in one affordable platform.
-- `Positioning`: Broad email marketing and CRM-adjacent platform with automation and transactional capabilities.
-- `Why it stands out`: Very accessible pricing and broad feature coverage.
+| | Brevo |
+|---|---|
+| **Price a month, up to 30,000 emails** | $71 paid yearly, $79 paid monthly |
+| **Contacts** | Up to 500,000 at this level |
+| **Free plan** | 300 emails a day, too few for this job |
+| **Our score** | 93 out of 100 |
 
-## Assessment
+[Website](https://www.brevo.com/) · [Prices](https://www.brevo.com/pricing/)
 
-Brevo is broader and less category-pure than the other core tools here. It is not as clearly centered on product-led lifecycle messaging, but it covers enough of the surface area that it remains relevant, especially for smaller teams with budget pressure.
+## Good for
 
-Its strength is value and breadth. A team can use Brevo for campaigns, basic lifecycle automations, forms, and transactional email without stitching together multiple vendors. The trade-off is that it feels more like a general SMB marketing platform than a sharp lifecycle-email specialist.
+- [App emails](https://www.brevo.com/pricing/) are included on every plan.
+- Room for very large lists.
 
-## Trade-offs
+## Watch out for
 
-- Cheapest serious option in this set.
-- Broader than Loops or Userlist.
-- Better transactional overlap than Kit.
-- Less focused on product journeys than Loops or Customer.io.
+- The [$18 price](https://www.brevo.com/pricing/) buys only 5,000 emails and 500 contacts.
+- It offers [conversion reports](https://www.brevo.com/products/marketing-platform/), but does not say on which plan, so it gets half marks for goals.
 
-## Pricing
+## How it scored
 
-- `Free tier`: Yes.
-- `Typical paid starting point`: `$9/mo` for Starter; marketing automation is listed from Standard at `$18/mo`. Checked 26 December 2026.
-- `Interpretation`: good entry point when cost matters more than having the cleanest lifecycle-email product.
+93 out of 100: 40 of 40 for reacting to what people do, 30 of 30 for handling all your email, 23 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
 
-## Verdict
-
-Brevo is a value pick, not a category leader. It makes sense when budget and breadth matter more than best-in-class lifecycle depth.
-
-## Sources
-
-- [Pricing](https://www.brevo.com/pricing/)
-- [Marketing automation](https://www.brevo.com/features/automation/)
+Compare it with the others: [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms). Prices are before tax, read on 1 January 2027.

@@ -1,49 +1,44 @@
 ---
-title: Loops
-date: 2026-04-18
+title: "Loops: price, limits and score"
+description: "Loops for lifecycle and onboarding email: what it costs for 5,000 contacts, what it does, our score and what to watch out for."
+date: 2027-01-01
+app: "Loops"
+category: "lifecycle-email-platforms"
 website: https://loops.so/
-category: lifecycle-email
-quality: 4.5
-free_tier: yes
-entry_price_usd_month: 49
-best_for: modern SaaS startups
-broadcasts: good
-event_based_automation: good
-transactional_overlap: moderate
+price_plan: "Loops Growth"
+price_usd_month_paid_yearly: 49
+our_score: 92.5
+open_source: false
+score_source: https://github.com/datasets/comparethe/blob/main/lifecycle-email-platforms/data/scores.csv
+screenshot: assets/screens/loops.jpg
 ---
 
-![Loops homepage screenshot](https://screenshotit.app/loops.so)
+Loops puts newsletters, sequences and app emails in one plan at one price, with no limit on emails.
 
-## Snapshot
+![Loops's website, January 2027](assets/screens/loops.jpg)
 
-- `Best for`: Startups that want lifecycle email, product updates, and occasional newsletters in one modern tool.
-- `Positioning`: Lifecycle email platform with a lightweight, product-friendly feel.
-- `Why it stands out`: Strong default fit for signup flows, onboarding sequences, behavior-triggered messaging, and simple broadcasts.
+| | Loops |
+|---|---|
+| **Price a month, 5,000 contacts** | $49 |
+| **Emails** | Unlimited |
+| **Next step up** | $99 for 10,000 contacts |
+| **Free plan** | 1,000 contacts and 4,000 emails a month |
+| **Our score** | 93 out of 100 |
 
-## Assessment
+[Website](https://loops.so/) · [Prices](https://loops.so/pricing)
 
-Loops looks like the cleanest default in this set for a small or mid-sized product team. It sits in the sweet spot between newsletter tools that added automations later and heavier customer engagement platforms that assume a more mature data stack.
+## Good for
 
-Its main strength is focus. It is easier to grasp than a larger marketing suite, but it still covers the flows most founders actually need: welcome emails, drip sequences, behavior-based nudges, and one-off sends to selected segments.
+- [One price](https://loops.so/pricing) for every kind of email.
+- Unsubscribed people never count towards the price.
+- A free plan for your first 1,000 contacts.
 
-## Trade-offs
+## Watch out for
 
-- Better lifecycle fit than a general email marketing tool.
-- Easier to adopt than Customer.io.
-- Less depth and enterprise headroom than Customer.io.
-- More product-centric than Kit or Brevo.
+- [Goals](https://loops.so/goals) work on newsletters only, and [A/B tests](https://loops.so/resources/email-ab-testing) in sequences only.
 
-## Pricing
+## How it scored
 
-- `Free tier`: Yes (1,000 subscribed contacts, 4,000 sends per 30 days). Checked 26 December 2026.
-- `Typical paid starting point`: `$49/mo` (Growth, up to 5,000 subscribed contacts). Checked 26 December 2026.
-- `Interpretation`: attractive for startups that have outgrown a free plan but are not ready for enterprise-style pricing.
+93 out of 100: 40 of 40 for reacting to what people do, 30 of 30 for handling all your email, 23 of 30 for showing what works. [How the score works](https://datahub.io/compare/lifecycle-email-platforms#about-the-scores).
 
-## Verdict
-
-If the use case is “someone signs up, send a welcome series, follow up based on activity, and occasionally broadcast to segments,” Loops is one of the strongest default picks.
-
-## Sources
-
-- [Pricing](https://loops.so/pricing)
-- [Docs](https://loops.so/docs)
+Compare it with the others: [lifecycle email platforms compared](https://datahub.io/compare/lifecycle-email-platforms). Prices are before tax, read on 1 January 2027.
