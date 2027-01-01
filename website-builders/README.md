@@ -1,82 +1,130 @@
 ---
-title: "Website builders compared: WordPress.com, Squarespace, Wix and more"
-description: "Our pick for a small site with a blog: WordPress.com Personal, $9 a month. Squarespace, Wix, Webflow, Framer, Ghost and Hostinger compared on price, page limits, editors and export. Checked 26 December 2026."
-date: 2026-12-26
+title: "Website builders compared: WordPress.com, Wix, Squarespace and more"
+description: "WordPress.com, Wix, Squarespace, Webflow, Framer, Ghost, Hostinger and Weebly on one chart: price, real-visitor speed and our score, for a small site with a blog. January 2027."
+date: 2027-01-01
+created: 2026-12-26
 source: https://github.com/datasets/comparethe/tree/main/website-builders
 hero_image: assets/hero.jpg
 hero_image_alt: "Rows of men at Linotype typesetting machines in the composing room of the New York Herald, 1902"
 hero_image_source: "https://commons.wikimedia.org/wiki/File:Herald-composing-1902.jpg"
 ---
 
-Hosted website builders let you make and run a site without a server of your own. This page is for one or two people setting up a small business or project site, a few pages and a blog on their own domain, who want to keep the bill low.
+A website builder lets you make and run a site without a server of your own. For a few pages and a blog on your own domain, they cost from $2 to $29 a month, paid yearly.
 
-## Our pick
+<Iframe data={{ url: "price-vs-quality.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "max(550px, min(614px, (1250px - 100vw) * 999))", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-**[WordPress.com](https://wordpress.com/pricing/)**, Personal plan, $9 a month billed monthly, or $4 a month billed yearly. It is the only plan here whose maker promises "no limits on pages, posts, users, or visitors", it shows no WordPress.com ads, and its $4 is the lowest yearly rate in the table that is not a four-year prepayment. The domain is extra: a .com registered at WordPress.com is $13 a year, the same at renewal (on yearly billing the first year is free), or you can connect one bought elsewhere at no charge. It does not give you more than 6 GB of storage, backups you can run yourself, or the payment buttons and fuller statistics of the Premium plan.
+Above $4 a month, paying more buys no better score. WordPress.com at $4 is level with Squarespace at $19 and Ghost at $29, and above Webflow at $25.
 
-- **If you want it free:** WordPress.com's Free plan has unlimited pages and posts and 1 GB of storage, but sits on a wordpress.com address and shows ads to visitors.
-- **If you want open source or to self-host:** WordPress itself is [GPL software](https://wordpress.org/about/license/) you can run on any host. [Ghost](https://ghost.org/pricing/) is also open source, and is sold hosted as Ghost(Pro).
-- **If you would rather have no storage cap and can pay more:** Squarespace Basic, $19 a month billed yearly; its pricing page promises "no caps on your bandwidth or storage usage".
+<Iframe data={{ url: "scores-and-prices.html" }} style={{ width: "max(100%, min(100% + 300px, 100% + 21vw, 100% + (100vw - 1023px) * 999))", maxWidth: "none", height: "470px", border: "1px solid #dde1e4", borderRadius: "10px" }} />
 
-What would change the pick: selling online. Personal has no payment buttons, several of these plans limit or charge extra for payments, and we did not compare store fees, so this page does not name a pick for a shop.
+<div style={{ overflowX: "auto", maxWidth: "calc(100vw - 40px)" }}>
 
-## What we compared on
+| Builder and plan | Price a month, paid yearly | Our score | Sites that pass the speed test | Can blog posts be exported? | Second editor included? |
+|---|---|---|---|---|---|
+| **<span style={{ whiteSpace: "nowrap" }}>[WordPress.com Personal](wordpress-com.md)</span>** | **$4** | **87** | 73% | Yes | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[Ghost(Pro) Publisher](ghost.md)</span> | $29 | 87 | 74% | Yes | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[Squarespace Basic](squarespace.md)</span> | $19 | 86 | 73% | Yes | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[Ghost(Pro) Starter](ghost.md)</span> | $15 | 67 | 74% | Yes | Costs extra |
+| <span style={{ whiteSpace: "nowrap" }}>[Webflow Premium](webflow.md)</span> | $25 | 67 | 75% | Yes | Costs extra |
+| <span style={{ whiteSpace: "nowrap" }}>[Framer Basic](framer.md)</span> | $10 | 66 | 73% | Yes | Costs extra |
+| <span style={{ whiteSpace: "nowrap" }}>[Wix Light](wix.md)</span> | $17 | 61 | 82% | No | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[Hostinger Premium](hostinger.md)</span> | $2 for 4 years, then $11 | 60 | 49% | Partly | Yes |
+| <span style={{ whiteSpace: "nowrap" }}>[Weebly Professional](weebly.md)</span> | $15 | 40 | 41% | No | Yes |
 
-1. **Price** for one site on your own domain with the maker's ads removed, billed monthly, with the yearly rate beside it.
-2. **Room to grow** (the key one): how many pages and blog posts the plan allows, since a blog only gets bigger.
-3. **Who can edit:** whether a second person can log in without paying more.
-4. **Taking it elsewhere:** what the maker says about exporting the site if you leave.
+</div>
 
-## WordPress.com vs Squarespace vs Wix
+The speed test is Google's [Core Web Vitals](https://web.dev/articles/vitals): does a page load fast, react fast and hold still? The figure is the share of each builder's sites that passed for people on phones in November 2026.
 
-| | WordPress.com Personal | Squarespace Basic | Wix Light |
-|---|---|---|---|
-| **Price, billed monthly** | $9 | $25 ❓ | $24 |
-| **Price, billed yearly** | $4 a month | $19 a month | $17 a month |
-| **Pages and posts** | No limits | Up to 1,000 pages; no limit on blog posts | Up to 100 static pages, 298 in all; blog posts are counted separately |
-| **Storage** | 6 GB | No cap | 2 GB |
-| **Who can edit** | Unlimited users | 2 contributors | 2 collaborators |
-| **Taking it elsewhere** | Exports posts, pages and comments | Exports some content as a WordPress file | Must stay on Wix's servers |
+## Which one?
 
-**Deciding factor: price and limits together.** WordPress.com Personal costs less than half of either rival on both billing periods, and it is the only one of the three with no cap on pages or people.
+- **For a small site with a blog:** [WordPress.com](https://wordpress.com/pricing/), $4 a month paid yearly. It has no limit on pages or editors, and you can take your posts to any other WordPress host. Your domain is free for the first year. The plan has 6 GB of storage, and on desktop computers only 65% of its sites pass.
+- **If you want it to look designed without much work:** [Squarespace](https://www.squarespace.com/pricing), $19. It scores level, and we like its templates more, which is not in the score.
+- **If speed matters most and you don't blog:** [Jimdo](https://www.jimdo.com/pricing/), $12, where 93% of sites pass, or [Wix](https://www.wix.com/plans), $17, where 82% do. Jimdo has no score here, because we could not confirm how you get your content out.
+- **If you write a newsletter:** [Ghost](https://ghost.org/pricing/), $15 for one editor, $29 for three.
+- **To pay nothing:** Google Sites is free, even [on your own domain](https://support.google.com/sites/answer/9068867?hl=en). It is plain, with no blog.
 
-## All options
+Be careful with [Hostinger](https://www.hostinger.com/website-builder). Its $2 a month is $96 paid today for four years; after that it is $11.
 
-✅ meets the need · 🟡 meets it, with the limit named · ❌ does not · ❓ not confirmed on a maker's page. Prices are for one site, billed monthly, in US dollars, before tax; the yearly rate is in brackets. The price column carries no marks, except ❓ where a price is not confirmed. Each row is the maker's cheapest plan that puts a site with a blog on your own domain. Under Pages and posts, ✅ means room for a few pages and a blog that keeps growing; under Who can edit, that two people can (🟡 where only one can without paying more); under Taking it elsewhere, that the maker says you can export the site.
+## About the scores
 
-| Tool | Price | Pages and posts | Who can edit | Taking it elsewhere |
-|---|---|---|---|---|
-| **[WordPress.com](https://wordpress.com/pricing/) Personal** | $9 ($4 billed yearly) | ✅ No limits; 6 GB storage | ✅ Unlimited users | ✅ Content export; open-source software |
-| [Squarespace](https://www.squarespace.com/pricing) Basic | $25 ❓ ($19 billed yearly) | ✅ 1,000 pages; no limit on posts | ✅ 2 contributors | 🟡 Partial export, in WordPress format |
-| [Hostinger](https://www.hostinger.com/website-builder) Premium | $143.52 paid at once for 48 months | ✅ No limit on pages; 20 GB | ❓ Not stated | 🟡 Copy by hand, or a WordPress export |
-| [Ghost(Pro)](https://ghost.org/pricing/) Starter | $18 ($15 billed yearly) | ❓ No page limit stated; 1,000 members | 🟡 1 staff user | ✅ Open source, can be self-hosted |
-| [Webflow](https://webflow.com/pricing) Premium | $39 ($25 billed yearly) | ✅ 20,000 CMS items | 🟡 1 full seat | 🟡 Code export on paid Workspace plans only |
-| [Wix](https://www.wix.com/plans) Light | $24 ($17 billed yearly) | ✅ 100 static pages, 298 in all, blog posts counted separately; 2 GB | ✅ 2 collaborators | ❌ Must stay on Wix's servers |
-| [Framer](https://www.framer.com/pricing) Basic | ❓ Monthly rate not shown ($10 billed yearly) | 🟡 30 pages; 1,000 CMS items | 🟡 Owner; $20 a month per extra editor | ❓ Framer's help pages disagree |
+We did not build a site with each one. The score joins one measurement to two facts from the makers' own pages (for Weebly's export, Square's forum):
 
-Left out: [Carrd](https://carrd.com/pro) (from $19 a year, but it makes one-page sites), [Weebly](https://www.weebly.com/pricing), Google Sites and Shopify (not looked at), [Divhunt](https://divhunt.com/pricing) (now AI-built sites) and [Swipe Pages](https://swipepages.com/pricing/) (landing pages).
+- **Speed for real visitors (50 points):** the share of sites that pass, from the [HTTP Archive Technology Report](https://httparchive.org/reports/techreport/landing), which uses Google's [Chrome UX Report](https://developer.chrome.com/docs/crux/methodology) (CC BY 4.0). It measures what people built, so their pictures count as much as the builder.
+- **You can take your blog posts with you (30):** a tool from the maker saves them as a file or sends them to another host. Hostinger gets half, because its help says some posts may need copying by hand. Wix gets none: it has only [another company's app](https://www.wix.com/app-market/builds-by-luke-site-data-backup-export) for this.
+- **A second person can edit at no extra cost (20).**
 
-### Fine print
+Gaps of two or three points are too small to matter. With equal weights, or 70 points for speed, WordPress.com, Squarespace and Ghost's $29 plan still lead. On speed alone Wix is first. On desktop computers Wix and Framer are at the top.
 
-- **WordPress.com:** the pricing page says every paid plan includes plugin installation and ad-free sites, and that "monthly plans do not include a free domain name". [Export](https://wordpress.com/support/export/) covers posts, pages and comments. Its [domain price list](https://wordpress.com/support/domains/domain-pricing-and-available-tlds/?currency=USD) gives .com at $13.00 for one year and says "Pricing is the same for domain registrations and renewals"; its [domains guide](https://wordpress.com/support/domains/) says you can "connect a domain name from another provider for free with any paid plan".
-- **Squarespace:** the dollar figures are from [Squarespace's own cost guide](https://www.squarespace.com/blog/how-much-does-a-website-cost) of 21 December 2026: "$19 to $99 per month when billed annually, or $25 to $139 per month when billed monthly". We infer that $25 is Basic, hence the ❓. Basic adds a 2% fee on store sales. [Page limits](https://support.squarespace.com/hc/en-us/articles/206543087-Page-limits); [export](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content).
-- **Wix:** dollar prices are from [Wix's plans guide](https://www.wix.com/blog/wix-premium-plans) of 16 December 2026. Light cannot accept payments. [Page limits](https://support.wix.com/en/article/cms-creating-unlimited-site-pages-with-a-dynamic-page); [hosting](https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere): a site "needs to be hosted and operated on Wix's servers".
-- **Hostinger:** its page prices only a 48-month term, paid at once. $143.52 for 48 months works out at $2.99 a month, then "renews at $10.99/mo for 12 months". Its help pages now call the product Hostinger AI Builder. [Moving content](https://www.hostinger.com/support/11767392-hostinger-ai-builder-manual-mode-moving-your-content/).
-- **Ghost(Pro):** the pricing page gives both rates, $18 billed monthly and $15 billed yearly; Ghost's [comparison with WordPress](https://ghost.org/vs/wordpress/) also says $15. Starter has one built-in theme; custom themes start at the Publisher plan.
-- **Webflow:** the $15 Basic plan ($25 billed monthly) is "for simple sites that don't need a CMS", so a blog needs Premium. The monthly rates are on the pricing page, behind its billing switch. Exported code leaves CMS content out.
-- **Framer:** [Framer's comparison page](https://www.framer.com/compare/framer-vs-webflow) gives Basic as "$10 per month billed yearly". One help page says Framer "does not offer [HTML export](https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/) for self-hosting"; [another](https://www.framer.com/help/articles/porting-your-data-from-framer/) says you can download a site's files and move them.
+Not counted: looks, ease of use, shops and support. These builders' free plans are not shown, because they don't let you use your own domain.
 
-## What we did not check
+Left out: Jimdo, as said above; GoDaddy, whose prices we could not confirm; and WordPress on a host of your own, where price and speed depend on the host.
 
-- Ease of use, templates, speed, search ranking and support: nothing was tested.
-- Month-to-month dollar prices for Squarespace Basic and Framer Basic.
-- How many people can edit a Hostinger site, whether Ghost limits pages, and which of Framer's two export statements is right.
-- Whether WordPress.com's Free plan may be used for a business.
-- Webflow's export terms beyond what its pricing page says.
-- Store and payment fees, domain prices at the other makers, and taxes.
+Prices are for one site on your own domain without the maker's ads, in US dollars before tax, from the makers' pages on 1 January 2027: the yearly plan divided by 12, except Hostinger's four-year one. Download the [scores, prices and sources](https://github.com/datasets/comparethe/blob/main/website-builders/data/scores.csv).
 
-See also: [AI website builders](https://datahub.io/compare/ai-website-builders).
+## The builders, one by one
 
-## Checked 26 Dec 2026
+Best score first.
 
-Every figure comes from the makers' own pages linked on this page, read on this date.
+### WordPress.com
+
+[![WordPress.com's website, January 2027](assets/screens/wordpress-com.jpg)](wordpress-com.md)
+
+WordPress.com runs the open source WordPress software for you, so you can move your site to another host and carry on. **Watch out:** The domain is free for the first year only, and only if you pay yearly.
+
+[More on WordPress.com: prices, limits and score](wordpress-com.md)
+
+### Squarespace
+
+[![Squarespace's website, January 2027](assets/screens/squarespace.jpg)](squarespace.md)
+
+Squarespace is the one people choose for its templates. It scores level with WordPress.com and costs nearly five times as much. **Watch out:** There is no free plan, only a trial.
+
+[More on Squarespace: prices, limits and score](squarespace.md)
+
+### Ghost
+
+[![Ghost's website, January 2027](assets/screens/ghost.jpg)](ghost.md)
+
+Ghost is built for writing: a blog, a newsletter and paid members in one. It is open source, so you can also run it on your own server. **Watch out:** The $15 plan is for one person.
+
+[More on Ghost: prices, limits and score](ghost.md)
+
+### Webflow
+
+[![Webflow's website, January 2027](assets/screens/webflow.jpg)](webflow.md)
+
+Webflow gives designers close control over every part of a page. It takes more learning than the others here. **Watch out:** The $15 plan has no blog, so a site with one costs $25.
+
+[More on Webflow: prices, limits and score](webflow.md)
+
+### Framer
+
+[![Framer's website, January 2027](assets/screens/framer.jpg)](framer.md)
+
+Framer is a design tool that publishes websites, good for a striking small site. **Watch out:** A second editor costs $20 a month, twice the price of the plan.
+
+[More on Framer: prices, limits and score](framer.md)
+
+### Wix
+
+[![Wix's website, January 2027](assets/screens/wix.jpg)](wix.md)
+
+Wix is the fastest of the eight for real visitors: 82% of its sites pass. You place things on the page by dragging. **Watch out:** Wix says you can't export your blog posts.
+
+[More on Wix: prices, limits and score](wix.md)
+
+### Hostinger
+
+[![Hostinger's website, January 2027](assets/screens/hostinger.jpg)](hostinger.md)
+
+Hostinger is the cheapest to start, at $2 a month, if you pay for four years at once. **Watch out:** The $2 means $96 today; then it renews at $11 a month.
+
+[More on Hostinger: prices, limits and score](hostinger.md)
+
+### Weebly
+
+[![Weebly's website, January 2027](assets/screens/weebly.jpg)](weebly.md)
+
+Weebly belongs to Square, the payments company. It is the slowest of the eight for real visitors. **Watch out:** Only 41% of its sites pass the speed test.
+
+[More on Weebly: prices, limits and score](weebly.md)
