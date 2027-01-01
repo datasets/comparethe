@@ -17,7 +17,7 @@ The PX701-4K is a bright, plain projector for someone who already has a streamin
 
 | | ViewSonic PX701-4K |
 |---|---|
-| **Price** | $979.99 |
+| **Price** | $980 |
 | **Brightness** | 3,200 ANSI lumens |
 | **Light** | Lamp, rated 6,000 hours in normal use |
 | **Speakers** | 10 W |

@@ -40,7 +40,7 @@
           {
             "name": "brightness_points_of_50",
             "type": "number",
-            "description": "2,500 lumens or more: 50. 1,200 to 2,499: 30. Less: 10. Wide bands because ISO and ANSI lumens differ a little"
+            "description": "The maker's lumens divided by 3,000, times 50, and never more than 50. ISO and ANSI lumens are treated alike"
           },
           {
             "name": "netflix_points_of_30",
@@ -57,7 +57,7 @@
           {
             "name": "lumen_unit",
             "type": "string",
-            "description": "As the maker writes it. JMGO does not name the standard behind its ISO lumens"
+            "description": "As the maker writes it. JMGO and Dangbei do not name the standard behind their ISO lumens"
           },
           {
             "name": "netflix_built_in",

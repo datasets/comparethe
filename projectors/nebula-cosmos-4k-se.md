@@ -11,13 +11,13 @@ score_source: https://github.com/datasets/comparethe/blob/main/projectors/data/s
 screenshot: assets/screens/nebula-cosmos-4k-se.jpg
 ---
 
-The Nebula Cosmos 4K SE is Anker's projector, with the strongest speakers here: two of 15 watts.
+The Nebula Cosmos 4K SE is Anker's projector, with two 15-watt speakers, the most powerful here of those that give a figure.
 
 ![Nebula Cosmos 4K SE's website, January 2027](assets/screens/nebula-cosmos-4k-se.jpg)
 
 | | Nebula Cosmos 4K SE |
 |---|---|
-| **Price** | $1,099.99 with the coupon on its page, then $1,299.99 |
+| **Price** | $1,100 with the coupon on its page, then $1,300 |
 | **Brightness** | 1,800 ANSI lumens |
 | **Light** | Laser and LED, rated 30,000 hours |
 | **Speakers** | 2 x 15 W |
@@ -27,14 +27,14 @@ The Nebula Cosmos 4K SE is Anker's projector, with the strongest speakers here: 
 
 ## Good for
 
-- The strongest [speakers](https://www.soundcore.com/cosmos-4k-se-home-projector-specs) here, if you have no sound system.
+- The most powerful [speakers](https://www.soundcore.com/cosmos-4k-se-home-projector-specs) here, of those that give a figure.
 - Netflix is built in, with Google TV.
 - No lamp to replace.
 
 ## Watch out for
 
 - The coupon ends on 3 January 2027.
-- The pages we read do not give the length of the warranty.
+- Its pages do not give the length of the warranty.
 
 ## How it scored
 
