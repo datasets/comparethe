@@ -1,0 +1,79 @@
+{
+  "name": "habit-tracking-apps",
+  "title": "Habit tracker apps compared: privacy, export, goals and price",
+  "description": "Features and prices read from the makers' own pages and code on 1 January 2027, and our score made from them.",
+  "created": "2027-01-01",
+  "homepage": "https://datahub.io/compare/habit-tracking-apps",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "app",
+            "type": "string"
+          },
+          {
+            "name": "price_for_five_habits",
+            "type": "string",
+            "description": "US$ before tax. Streaks' price is from its US App Store listing, seen on 26 December 2026; HabitKit's and HabitNow's are the top of the range of in-app prices Google Play shows; their own sites give none"
+          },
+          {
+            "name": "our_score",
+            "type": "number"
+          },
+          {
+            "name": "privacy_points_of_40",
+            "type": "number",
+            "description": "All: no account and the maker says nothing is collected. Two thirds: no account, but use or crash reports are collected. One third: an account, or data kept on the maker's servers. None: any version shows ads"
+          },
+          {
+            "name": "export_points_of_30",
+            "type": "number",
+            "description": "All: to a file. Half: a backup whose format is not stated"
+          },
+          {
+            "name": "goals_points_of_30",
+            "type": "number",
+            "description": "Half for a schedule you set, such as three times a week or on chosen days, half for goals with an amount or a time"
+          },
+          {
+            "name": "runs_on",
+            "type": "string"
+          },
+          {
+            "name": "free_habits",
+            "type": "string"
+          },
+          {
+            "name": "score_if_weights_34_33_33",
+            "type": "number"
+          },
+          {
+            "name": "score_if_privacy_counts_60",
+            "type": "number"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          }
+        ],
+        "primaryKey": "app"
+      }
+    }
+  ]
+}
